@@ -1,0 +1,6 @@
+[submodule "lafia-app"]
+	path = lafia-app
+	url = git@github.com:Jorgo69/lafia-mobile.git
+[submodule "lafia-api"]
+	path = lafia-api
+	url = git@github.com:Jorgo69/lafia-server.git
