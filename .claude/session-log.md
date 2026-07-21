@@ -27,10 +27,10 @@ tout le contexte Claude Code (TASKS.md, DECISIONS.md, etc.) a jour.
   a committer/pousser avant de changer de machine.
 
 ### Setup Mac (a faire une fois la-bas)
+Depuis le 2026-07-21, lafia-app et lafia-api sont montes en **submodules
+git** dans lafia-meta (voir README.md a la racine pour les commandes
+detaillees) :
 ```bash
-git clone https://github.com/Jorgo69/lafia-meta.git Lafia
-cd Lafia
-git clone https://github.com/Jorgo69/lafia-mobile.git lafia-app
-git clone https://github.com/Jorgo69/lafia-server.git lafia-api
+git clone --recurse-submodules git@github.com:Jorgo69/lafia-meta.git Lafia
 ```
 Puis lire TASKS.md (etat d'avancement) et ce fichier avant de reprendre.
