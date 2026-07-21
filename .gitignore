@@ -1,0 +1,7 @@
+# lafia-app et lafia-api sont des repos git separes (Jorgo69/lafia-mobile, Jorgo69/lafia-server)
+# Ce repo racine ne versionne QUE les fichiers meta/contexte Claude Code
+lafia-app/
+lafia-api/
+
+# divers
+.DS_Store

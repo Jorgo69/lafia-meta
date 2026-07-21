@@ -1,0 +1,161 @@
+# Suivi du projet
+
+## A faire
+
+### App (prochaines etapes)
+- [ ] Enregistrer les vrais fichiers audio .mp3 (Fon, Dendi, FR simplifie)
+- [ ] Dockeriser lafia-api (Dockerfile + docker-compose)
+
+### A tester sur Android (APK compile — ADB reconnexion necessaire)
+- [ ] Verifier USSD : clic sur code → ouvre le clavier d'appel (plus d'increment inutile)
+- [ ] Tester "Appel direct" : activer dans Parametres → clic 118 → appel immediat (demande permission CALL_PHONE au 1er usage)
+- [ ] Verifier dark mode persist : toggle → changer d'onglet → reste en dark
+- [ ] Verifier donnees offline : urgences, USSD, pharmacies visibles sans connexion
+
+### Cercle de Confiance (UX a refaire — gardien = verrou humain)
+- [ ] Ajouter gardien : nom + telephone + email (optionnel). Plus d'alias seul.
+- [ ] Fragment chiffre cote client → stocke sur lafia-api (coffre aveugle)
+- [ ] Notifier le gardien (SMS/WhatsApp/email/notif Lafia) : "Vous etes gardien de X" → [Accepter]
+- [ ] Supprimer/revoquer un gardien + re-decoupage Shamir
+- [ ] Recuperation : user demande → les 3 gardiens recoivent notif → [Confirmer] en 1 tap
+- [ ] Canaux de confirmation : in-app Lafia, SMS avec lien+token, WhatsApp, email
+- [ ] Token unique par gardien par demande, expire 30 min, impossible a deviner
+- [ ] 2/3 confirmations → API libere les blobs → nouveau device dechiffre localement
+- [ ] Ecran gardien dans Lafia : "Vous etes gardien de X" + historique des demandes
+
+### Navigation (termine — routes completes)
+- [x] /coffre, /plus, /conseils, /citoyen routes enregistrees
+- [x] Legacy /profil-vital et /cercle conserves
+
+### Contributions communautaires (priorite haute)
+- [ ] Module Proposals (lafia-api) : table proposals (type, data JSON, status, proposer_id, trust_score) + table proposal_votes (proposal_id, voter_id, vote, GPS)
+- [ ] Consensus sur propositions : 3 validations ponderees par Trust Score = auto-approve, hash chain apres approbation
+- [ ] Formulaire "Proposer" dans l'app : bouton "+" sur Pharmacies/USSD/Urgences, GPS auto-detecte, offline-first (SQLite queue)
+- [ ] Section "A valider pres de chez vous" : propositions proches (rayon GPS), swipe confirm/deny, seuls les utilisateurs proches peuvent valider
+- [ ] Gardes-fous : GPS obligatoire (proposer + valider), Trust Score pondere, proximite geographique
+
+### Module 229 Citoyen (signalements civiques)
+- [ ] Nouveau module Citizen : signaler un probleme (route cassee, inondation, coupure eau/electricite, insecurite, dechets...)
+- [ ] Categories de signalement : infrastructure, securite, sante publique, environnement, services publics
+- [ ] Photo optionnelle + GPS auto + description
+- [ ] Confirmation communautaire (meme systeme Trust Score + consensus)
+- [ ] Carte des signalements actifs pres de chez soi
+- [ ] Historique : probleme signale -> confirme -> resolu (signalement de resolution par la communaute)
+
+### Partenariats institutionnels
+- [ ] Contacter ONPB pour acces officiel aux listes de garde hebdomadaires
+- [ ] Contacter operateurs (MTN, Moov, Celtiis) pour partenariat codes USSD
+- [ ] Contacter SBEE/SONEB pour acces API ou autorisation
+- [ ] En attendant : saisie manuelle + communaute (systeme deja en place)
+
+### Deploiement
+- [ ] AGPL-3.0 + CONTRIBUTING.md sur les 2 repos
+- [ ] Heberger lafia-api (Railway/Fly.io/VPS) via Docker
+- [ ] Connecter lafia-app en production vers l'API hebergee
+
+## Termine
+- [x] Android : bug DB connection (NativeServiceProvider override) — fix AppServiceProvider::booted()
+- [x] Android : seeding automatique au 1er lancement (AppServiceProvider verifie emergency_centers vide)
+- [x] Dark mode : fix persistance cross-navigation (localStorage + script livewire:navigated, hors Alpine)
+- [x] USSD : fix lancement codes (window.open → window.location.href)
+- [x] Feature "Appel direct" : setting call_mode, tel-direct: scheme, CALL_PHONE permission, WebViewManager
+- [x] Tab-bar refactorise : 5 onglets SOS|USSD|Pharma|Coffre|Plus, multi-route matching, indicateurs actifs
+- [x] Page /coffre : onglets Sante/Gardiens avec CoffreTab enum, embeds ProfilVital + CercleConfiance
+- [x] Page /plus : menu hub (229 Citoyen, Conseils, Parametres)
+- [x] Page /conseils : liste tips avec filtres categorie (accordeon, chips)
+- [x] Page /citoyen : stub "bientot disponible" avec categories prevues
+- [x] Bug root tag Livewire corrige (profil-vital + cercle-confiance embedded)
+- [x] Enum CoffreTab (label/icon/activeColor), Coffre.php mis a jour
+- [x] minSdk 33->26 (Android 8+ compatible)
+- [x] Installation Laravel 12 + NativePHP + Halite
+- [x] Architecture CQRS (CommandBus/QueryBus) — lafia-app ET lafia-api
+- [x] Service Crypto libsodium (independant APP_KEY)
+- [x] Module Emergency complet (4 endpoints, 26 centres, 5 numeros courts)
+- [x] Module Vault complet (Zero-Knowledge, DB::transaction)
+- [x] Module Identity complet (Shamir Secret Sharing, Social Recovery, DB::transaction)
+- [x] Module Sync (RemoteConfigService, SyncManager, 5 handlers, protection crowdsource)
+- [x] Module USSD Guide (36 codes, 3 modes: liste/guide/favoris)
+- [x] Module Pharmacies de garde (28 pharmacies, 12 zones, 3 modes, GPS Haversine)
+- [x] Module Tips pratiques (13 infos, 6 categories)
+- [x] Paiement factures SBEE/SONEB (integre USSD, flows guides)
+- [x] lafia-api : Modules/Datasets + Modules/Community, CQRS complet
+- [x] API protegee : Form Requests, Enum, UUID, XSS, rate limiting, CORS, ForceJSON
+- [x] Trust Score + Consensus (auto-moderation, 3 reports = auto-approve)
+- [x] Hash chain blockchain-like (SHA-256, tamper detection, ChainVerificationService)
+- [x] Dashboard contributeurs (5 pages Livewire, 9 composants reutilisables)
+- [x] Auth dashboard : login Livewire, middleware auth, admin seeder, logout
+- [x] Connexion lafia-app <-> lafia-api (SyncManager, formats alignes)
+- [x] DB::transaction + try-catch + Log::error dans TOUS les Handlers
+- [x] i18n : 6 langues, 9 fichiers/langue (nav, dashboard, ussd, pharma, vault, circle, common, audio, emergency)
+- [x] i18n complete : 140 cles ajoutees (yo, fon, ddn, bba) — toutes les pages traduites
+- [x] Selecteur de langue persistant SQLite + detection Accept-Language
+- [x] Separation donnees publiques vs personnelles documentee
+- [x] UX mobile : x-mobile-page, x-mobile-header, x-tab-bar, x-bottom-sheet, x-scroll-row, x-chip, x-segment
+- [x] Page Settings : langue, dark mode, securite (lock toggle+intervalle), donnees (rollback), a propos
+- [x] CSS mobile : safe areas, press-feedback, page-enter, sheet, scroll-hide, list-fade-in, animate-shake, x-cloak
+- [x] File d'attente offline (PendingReport, OfflineReportQueue, FlushPendingReportsJob)
+- [x] Report : bottom sheet global unique (x-report-sheet) + bouton flag sur pharmacies ET urgences
+- [x] Toast unifie : Alpine event bus, 4 variantes (success/error/warning/info), stackable, auto-dismiss
+- [x] Rollback local : snapshot avant sync, validation (ratio min 50%), undo toast, Settings > Donnees
+- [x] Dark mode : instant via Alpine x-bind sur html, transition fluide, theme-color dynamique
+- [x] Persistance UI SQLite : operateur, categorie, onglet, zone, viewMode — l'app se souvient
+- [x] Auth locale : biometrie systeme (NativePHP promptTouchID) + toggle/intervalle dans Settings
+- [x] Back navigation : history.back() natif (comme mobile)
+- [x] Enums enrichis : label() i18n, icon(), color(), badgeClass() — source unique de verite
+- [x] Filtres avec reset "Tous" : Dashboard categories, USSD categories
+- [x] 60+ icones SVG inline dans x-icon (star, flag, cog, chevron, alert, etc.)
+- [x] Tests : 133 tests / 284 assertions / 0 fails (lafia-app 88 + lafia-api 45)
+- [x] Packaging NativePHP Android : APK debug build OK (83 Mo)
+- [x] Init 2 repos Git : lafia-mobile (Jorgo69) + lafia-server (Jorgo69) — push OK
+- [x] BUILD.md : guide build Android + iOS
+
+---
+
+## Historique des sessions
+
+### Session 2026-05-17 (Android debug + fixes UX)
+- Fix critique DB Android : NativeServiceProvider override database.default → fix AppServiceProvider::booted()
+- Seeding automatique au premier lancement (AppServiceProvider → runMigrationsIfNeeded)
+- Fix dark mode persistance : suppression Alpine sur html, script pur localStorage + livewire:navigated
+- Fix USSD lancement : window.open → window.location.href (meme pattern que Dashboard)
+- Feature "Appel direct" : setting call_mode (dial/direct), scheme tel-direct:, CALL_PHONE permission Android, WebViewManager gere ACTION_CALL vs ACTION_VIEW
+- APK compile, en attente installation (ADB no permissions → reconnexion USB requise)
+
+### Session 2026-05-17 (Navigation complete + bug fixes)
+- Tab-bar 5 onglets avec indicateurs actifs (multi-route matching)
+- Page Coffre (onglets Sante/Gardiens via CoffreTab enum)
+- Page Plus (hub menu), Conseils (tips filtres), Citoyen (stub)
+- Bug root tag Livewire embedded corrige (profil-vital + cercle-confiance)
+- Partials extraits pour les vues embedded
+- minSdk 33->26 pour APK compatible Android 8+
+
+### Session 2026-05-15 (UX polish + auth + enums + i18n complete)
+- Report button refait en bottom sheet global (x-report-sheet) — plus de dropdown web
+- Fix backdrop blur qui cassait toute la page (x-cloak + composant global unique)
+- i18n complete : 140 cles ajoutees dans yo/fon/ddn/bba, 0 texte hardcoded restant
+- Fichier emergency.php cree dans les 6 langues (categories + types centres)
+- Enums enrichis avec label() i18n + icon() + color() + badgeClass()
+- Back navigation : history.back() au lieu de url()->previous()
+- Dark mode : fix instant Alpine + fix valeur incohérente ('1' vs 'true')
+- Persistance UI SQLite : tous les filtres memorises
+- Auth locale : biometrie systeme NativePHP (promptTouchID) + fallback, pas de PIN custom
+- Rollback local + auth dashboard API + report sur urgences
+
+### Session 2026-05-15 (UX mobile + offline queue + i18n)
+- Refactorisation UX mobile complete : 7 composants core, CSS centralise, Settings page.
+- File d'attente offline : PendingReport, OfflineReportQueue, FlushPendingReportsJob, HandlesReports trait.
+- Bouton signalement 1-tap integre sur pharmacies puis urgences.
+- Toast unifie (Alpine event bus). i18n 6 langues.
+
+### Session 2026-05-15 (API + dashboard + hash chain)
+- lafia-api complete : CQRS, Form Requests, protections, hash chain, dashboard 5 pages.
+- Connexion lafia-app <-> lafia-api validee. Separation donnees publiques vs personnelles.
+
+### Session 2026-05-15 (architecture communautaire)
+- Architecture communautaire : Trust Score, consensus, offline reports, AGPL-3.0.
+
+### Session 2026-05-14
+- Pivot vision : app du quotidien beninois. USSD + Sync + Design System.
+
+### Session 2026-05-13
+- Installation + Emergency + Vault + Identity + UI + AudioGuide + GPS.
