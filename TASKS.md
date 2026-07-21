@@ -28,8 +28,8 @@
 - [x] Legacy /profil-vital et /cercle conserves
 
 ### Contributions communautaires (priorite haute)
-- [ ] Module Proposals (lafia-api) : table proposals (type, data JSON, status, proposer_id, trust_score) + table proposal_votes (proposal_id, voter_id, vote, GPS)
-- [ ] Consensus sur propositions : 3 validations ponderees par Trust Score = auto-approve, hash chain apres approbation
+- [x] Module Proposals (lafia-api) : table proposals (type, data JSON, status, proposer_id, trust_score) + table proposal_votes (proposal_id, voter_id, vote, GPS)
+- [x] Consensus sur propositions : 3 validations ponderees par Trust Score = auto-approve (ProposalConsensusService), hash chain apres approbation (incrementVersion)
 - [ ] Formulaire "Proposer" dans l'app : bouton "+" sur Pharmacies/USSD/Urgences, GPS auto-detecte, offline-first (SQLite queue)
 - [ ] Section "A valider pres de chez vous" : propositions proches (rayon GPS), swipe confirm/deny, seuls les utilisateurs proches peuvent valider
 - [ ] Gardes-fous : GPS obligatoire (proposer + valider), Trust Score pondere, proximite geographique
@@ -54,6 +54,8 @@
 - [ ] Connecter lafia-app en production vers l'API hebergee
 
 ## Termine
+- [x] i18n : 7e langue arabe ajoutee (RTL, police Noto Sans Arabic, 10 fichiers de traduction)
+- [x] Community : systeme de vote sur propositions (SubmitVoteCommand/Handler, GetNearbyProposalsQuery, ProposalConsensusService)
 - [x] Android : bug DB connection (NativeServiceProvider override) — fix AppServiceProvider::booted()
 - [x] Android : seeding automatique au 1er lancement (AppServiceProvider verifie emergency_centers vide)
 - [x] Dark mode : fix persistance cross-navigation (localStorage + script livewire:navigated, hors Alpine)
@@ -112,6 +114,12 @@
 ---
 
 ## Historique des sessions
+
+### Session 2026-07-21 (sync multi-machine + i18n arabe + votes communautaires)
+- Creation repo Jorgo69/lafia-meta (prive) : versionne CLAUDE.md/TASKS.md/DECISIONS.md/PATTERNS.md/ERRORS.md/.claude/ a la racine Lafia/, pour continuite Linux <-> Mac (boulot)
+- lafia-app : commit+push langue arabe (RTL, Noto Sans Arabic, 10 fichiers lang/ar/)
+- lafia-api : commit+push module vote/consensus sur propositions (Trust Score pondere, hash chain)
+- Voir .claude/session-log.md pour la procedure de setup sur une nouvelle machine
 
 ### Session 2026-05-17 (Android debug + fixes UX)
 - Fix critique DB Android : NativeServiceProvider override database.default → fix AppServiceProvider::booted()
