@@ -32,6 +32,29 @@ git pull                              # fichiers meta (TASKS.md, etc.)
 git submodule update --remote --merge # dernier commit de lafia-app/lafia-api
 ```
 
+## Travailler et pousser (workflow submodules)
+
+Dans `lafia-app/` ou `lafia-api/`, tu commit/push normalement (`git add`,
+`git commit`, `git push origin main`). Ça pousse directement vers
+`lafia-mobile`/`lafia-server`, exactement comme avant les submodules.
+
+Le piege : `lafia-meta` ne stocke qu'un **pointeur** (un SHA de commit) vers
+chaque submodule — pas le code. Quand tu push dans `lafia-app`, ce pointeur
+reste fige sur l'ancien commit tant que tu ne le mets pas a jour cote
+`lafia-meta`. Donc apres un push dans `lafia-app`/`lafia-api`, il faut aussi :
+
+```bash
+cd Lafia          # racine, repo lafia-meta
+git add lafia-app lafia-api
+git commit -m "chore(meta): bump submodules"
+git push
+```
+
+Si tu oublies cette etape, ce n'est pas grave — le code est bien sur
+`lafia-mobile`/`lafia-server`. Sur une autre machine,
+`git submodule update --remote --merge` (voir plus haut) va chercher le
+dernier commit de chaque submodule independamment du pointeur fige.
+
 ## Avant de reprendre le travail
 
 1. Lire `TASKS.md` (etat d'avancement, a jour a chaque fin de session)
