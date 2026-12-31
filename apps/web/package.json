@@ -1,0 +1,31 @@
+{
+  "name": "@lafia/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site public de Lafia : urgences, droits, services. Sans compte.",
+  "scripts": {
+    "dev": "nuxi dev",
+    "dev:telephone": "nuxi dev --host 0.0.0.0",
+    "build": "nuxi build",
+    "preview": "PORT=${PORT:-3300} node .output/server/index.mjs",
+    "typecheck": "tsc -p worker && nuxi prepare && nuxi typecheck",
+    "generate:texts": "node --experimental-strip-types scripts/build-texts.ts",
+    "generate:contract": "node --experimental-strip-types scripts/build-contract.ts",
+    "test": "vitest run --maxWorkers=2",
+    "test:e2e": "playwright test --workers=2"
+  },
+  "dependencies": {
+    "@lafia/ui": "*",
+    "@resvg/resvg-js": "2.6.2",
+    "nuxt": "4.6.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@types/node": "24.10.0",
+    "ts-json-schema-generator": "3.0.0",
+    "typescript": "6.0.3",
+    "vitest": "5.0.5",
+    "vue-tsc": "3.3.13"
+  }
+}
