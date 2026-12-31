@@ -1,0 +1,259 @@
+/*
+ * @ Author: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Create Time: Jeudi 31 Décembre 2026 11:45
+ * @ Description: Tailwind CSS v4 branché sur les jetons de Lafia. Les couleurs,
+ *   tailles, rayons et graisses par défaut de Tailwind sont retirés : une valeur
+ *   hors du design system n'a tout simplement pas de classe.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 17:00 (anneau des champs, animations du panneau et des listes, espace sûr du bas ; mesures déplacées dans measures.css ; lot 4 : tailles nommées ; lot 5 : retours et fenêtres ; lot 6 : navigation)
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 18:20 (écrans, lot C)
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 19:36 (lot F)
+ */
+
+@import 'tailwindcss';
+
+/* Retrait des valeurs par défaut AVANT les jetons, sinon elles effaceraient les nôtres. */
+@theme {
+  --color-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --text-*: initial;
+  --font-*: initial;
+  --font-weight-*: initial;
+  --breakpoint-*: initial;
+  --container-*: initial;
+}
+
+@import './tokens.css';
+@import './measures.css';
+@import './motion.css';
+
+/* Tailwind ne parcourt d'office que l'application lancée, pas une couche Nuxt étendue. */
+@source '../../';
+
+/* Trois états dessinés une seule fois ; `data-force` les fige pour la page /design-system. */
+@custom-variant hov {
+  @media (hover: hover) {
+    &:hover {
+      @slot;
+    }
+  }
+  &[data-force='hover'] {
+    @slot;
+  }
+}
+@custom-variant foc {
+  &:focus-visible {
+    @slot;
+  }
+  &[data-force='focus'] {
+    @slot;
+  }
+}
+/* Cadre d'un champ : l'anneau suit la saisie à l'intérieur, pas les petits boutons du champ. */
+@custom-variant foc-in {
+  &:has(:is(input, textarea):focus-visible),
+  &:is(textarea, button):focus-visible {
+    @slot;
+  }
+  &[data-force='focus'] {
+    @slot;
+  }
+}
+/* Carte ou ligne menée par un lien étiré : l'anneau et l'appui suivent ce lien, pas les boutons posés dessus. */
+@custom-variant foc-link {
+  &:has(.cover-link:focus-visible) {
+    @slot;
+  }
+  &[data-force='focus'] {
+    @slot;
+  }
+}
+@custom-variant press-link {
+  &:has(.cover-link:active) {
+    @slot;
+  }
+  &[data-force='press'] {
+    @slot;
+  }
+}
+@custom-variant press {
+  &:active {
+    @slot;
+  }
+  &[data-force='press'] {
+    @slot;
+  }
+}
+
+@theme {
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Panneau et liste : montent en apparaissant, s'effacent en partant. */
+  --animate-rise: la-rise 200ms var(--ease-out);
+  --animate-appear: la-appear 200ms var(--ease-out);
+  --animate-vanish: la-appear 120ms var(--ease-out) reverse forwards;
+
+  /* Chargement : n'apparaît que s'il dure, puis respire doucement. */
+  --animate-late: la-appear 200ms var(--ease-out) 250ms backwards;
+  --animate-breathe: la-breathe 1600ms ease-in-out infinite;
+
+  @keyframes la-breathe {
+    50% {
+      opacity: 0.55;
+    }
+  }
+  @keyframes la-rise {
+    from {
+      opacity: 0;
+      transform: translateY(var(--spacing-stack));
+    }
+  }
+  @keyframes la-appear {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+/* Durées : fast (appui, survol), base (menu, message), slow (panneau, page). */
+@utility duration-fast {
+  transition-duration: 120ms;
+}
+@utility duration-base {
+  transition-duration: 200ms;
+}
+@utility duration-slow {
+  transition-duration: 300ms;
+}
+
+/* Contour des boutons et des cartes : absent en clair et sombre, noir et épais en plein soleil. */
+@utility stroke-sun {
+  border: var(--la-stroke) solid var(--la-line);
+}
+
+/* Contour d'une carte ou d'une liste : fin d'habitude, noir et épais en plein soleil. */
+@utility stroke-surface {
+  border: max(var(--border-width-hair), var(--la-stroke)) solid var(--la-line);
+}
+
+/* Contour d'un message posé sur la page : de la couleur de son texte, pour s'en détacher. */
+@utility stroke-message {
+  border: max(var(--border-width-frame), var(--la-stroke)) solid currentcolor;
+}
+
+/* Bas d'un panneau : reste au-dessus de la barre de gestes du téléphone. */
+@utility pb-safe {
+  padding-bottom: max(var(--spacing-inner), env(safe-area-inset-bottom));
+}
+
+/* Messages : au-dessus de la barre du bas et de la barre de gestes. */
+@utility bottom-message {
+  bottom: max(calc(var(--la-dock) + var(--spacing-item)), env(safe-area-inset-bottom));
+}
+
+/* Bas de page : le dernier contenu reste au-dessus de la barre du bas. */
+@utility pb-dock {
+  padding-bottom: calc(var(--la-bar) + var(--la-page-end));
+}
+
+/* Barre d'enregistrement : posée sur le menu du bas, jamais dessous. */
+@utility above-tabbar {
+  bottom: var(--la-bar);
+}
+
+/* Barre du bas : ses textes restent au-dessus de la barre de gestes. */
+@utility pb-gesture {
+  padding-bottom: calc(var(--spacing-near) + env(safe-area-inset-bottom));
+}
+
+/* Haut d'un en-tête : sous l'heure et la batterie quand l'application est installée. */
+@utility pt-status {
+  padding-top: calc(var(--spacing-near) + env(safe-area-inset-top));
+}
+
+/* Ligne de texte attendue : exactement la hauteur d'une vraie ligne, quelle que soit la taille du texte. */
+@utility skeleton-line {
+  display: flex;
+  align-items: center;
+  height: 1lh;
+
+  &::before {
+    content: '';
+    width: 100%;
+    height: 0.8em;
+    border-radius: var(--radius-sm);
+    background: var(--la-skeleton);
+  }
+}
+
+/* Lien étiré sur toute sa carte (parent en `relative`) : grande zone à toucher, un seul lien lu. */
+@utility cover-link {
+  outline: none;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+}
+
+/* Couture des illustrations. */
+@utility stitch {
+  stroke-width: 2.5;
+  stroke-dasharray: 6 5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+@font-face {
+  font-family: 'Lafia Sans';
+  src: url('../fonts/lafia-sans-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lafia Sans';
+  src: url('../fonts/lafia-sans-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    background: var(--la-page);
+    color: var(--la-ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Tailwind v4 remet la flèche sur les boutons. */
+  button:not([aria-disabled='true']):not([aria-busy='true']) {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0ms !important;
+  }
+  [data-state]:not(.animate-spin) {
+    animation-duration: 1ms !important;
+  }
+  .animate-breathe {
+    animation: none;
+  }
+  .animate-spin {
+    animation-duration: 2400ms;
+  }
+}

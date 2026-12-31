@@ -1,0 +1,158 @@
+/**
+ * @ Author: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Create Time: Jeudi 31 Décembre 2026 18:20
+ * @ Description: Mouvement d'un écran à l'autre : on entre dans une page par la droite, on en sort vers la droite, le menu reste en place et son rond glisse. Navigateur trop ancien ou mouvements réduits : le changement est immédiat.
+ */
+
+/* Réglages du mouvement, tous ici. */
+:root {
+  /* Durée d'un passage d'écran, effacement de l'ancien, dépliage d'une réponse */
+  --la-move: 260ms;
+  --la-move-leave: 120ms;
+  --la-unfold: 200ms;
+  /* Écran recouvert : de combien il recule, et sa lumière restante */
+  --la-under-shift: 25%;
+  --la-under-light: 0.6;
+}
+
+/* Le menu ne bouge pas : il est pris à part de la page. */
+@utility stay-bar {
+  view-transition-name: la-bar;
+}
+@utility stay-rail {
+  view-transition-name: la-rail;
+}
+/* Rond jaune de l'entrée allumée : le navigateur le fait glisser de l'une à l'autre. */
+@utility glide-bubble {
+  view-transition-name: la-bubble;
+}
+
+/* Un appui pendant le mouvement compte quand même. */
+::view-transition {
+  background: var(--la-page);
+  pointer-events: none;
+}
+
+::view-transition-group(*) {
+  animation-duration: var(--la-move);
+  animation-timing-function: var(--ease-out);
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--la-move);
+  animation-timing-function: var(--ease-out);
+  animation-fill-mode: both;
+  mix-blend-mode: normal;
+}
+
+/* Menu et rond : la nouvelle image tout de suite, sans fondu qui clignote. */
+::view-transition-old(la-bar),
+::view-transition-old(la-rail),
+::view-transition-old(la-bubble) {
+  display: none;
+}
+::view-transition-new(la-bar),
+::view-transition-new(la-rail),
+::view-transition-new(la-bubble) {
+  animation: none;
+}
+::view-transition-group(la-bar),
+::view-transition-group(la-rail) {
+  z-index: 1;
+}
+::view-transition-group(la-bubble) {
+  z-index: 2;
+}
+
+/* Entrée du menu, ou grand écran : l'ancien écran s'efface, le nouveau monte un peu. */
+::view-transition-old(root) {
+  animation-name: la-leave;
+  animation-duration: var(--la-move-leave);
+}
+::view-transition-new(root) {
+  animation-name: la-enter;
+}
+
+/* Téléphone : la page glisse par-dessus l'autre, comme dans une application. */
+@media (width < 1024px) {
+  /* En-tête collé en haut : s'il montait, un liseré vide apparaîtrait au-dessus */
+  ::view-transition-new(root) {
+    animation-name: la-show;
+  }
+  [data-move='forward']::view-transition-old(root) {
+    animation-name: la-under;
+    animation-duration: var(--la-move);
+  }
+  [data-move='forward']::view-transition-new(root) {
+    animation-name: la-over;
+  }
+  /* Retour : le même mouvement à l'envers, l'écran quitté repasse devant */
+  [data-move='back']::view-transition-old(root) {
+    z-index: 1;
+    animation-name: la-away;
+    animation-duration: var(--la-move);
+  }
+  [data-move='back']::view-transition-new(root) {
+    animation-name: la-return;
+  }
+}
+
+@keyframes la-leave {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes la-enter {
+  from {
+    opacity: 0;
+    transform: translateY(var(--spacing-near));
+  }
+}
+@keyframes la-show {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes la-away {
+  to {
+    transform: translateX(100%);
+  }
+}
+@keyframes la-return {
+  from {
+    opacity: var(--la-under-light);
+    transform: translateX(calc(-1 * var(--la-under-shift)));
+  }
+}
+@keyframes la-over {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes la-under {
+  to {
+    opacity: var(--la-under-light);
+    transform: translateX(calc(-1 * var(--la-under-shift)));
+  }
+}
+
+/* Réponse qui se déplie : elle s'ouvre au lieu d'apparaître d'un coup. */
+@supports (interpolate-size: allow-keywords) {
+  :root {
+    interpolate-size: allow-keywords;
+  }
+  details::details-content {
+    height: 0;
+    overflow: clip;
+    transition: height var(--la-unfold) var(--ease-out), content-visibility var(--la-unfold) allow-discrete;
+  }
+  details[open]::details-content {
+    height: auto;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    details::details-content {
+      transition: none;
+    }
+  }
+}

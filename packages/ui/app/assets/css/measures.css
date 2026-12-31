@@ -1,0 +1,166 @@
+/*
+ * @ Author: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Create Time: Jeudi 31 Décembre 2026 14:44
+ * @ Description: Toutes les mesures de Lafia, nommées par rôle : espacements, tailles, traits, arrondis, textes, largeurs.
+ *   Un composant ne connaît que ces noms. La grille chiffrée de Tailwind est retirée : `h-14` ou `p-4` ne font plus rien.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 17:10 (lot 5 : retours et fenêtres ; lot 6 : navigation ; lot 7 : admin)
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 19:36 (lot F)
+ */
+
+/* `static` : chaque mesure reste lisible par le code (useWideScreen), même sans classe qui l'utilise. */
+@theme static {
+  --spacing: initial;
+  --spacing-0: 0px;
+
+  /*
+   * Espacements.
+   * Règle : ce qui va ensemble est proche, ce qui change de sujet est au moins deux fois plus loin.
+   */
+  --spacing-tight: 4px; /* un titre et sa précision */
+  --spacing-near: 12px; /* icône et texte, libellé et champ, deux boutons */
+  --spacing-item: 16px; /* deux cartes ou deux lignes d'une liste */
+  --spacing-inner: 20px; /* marge intérieure d'un champ, d'une carte, d'un panneau */
+  --spacing-stack: 28px; /* deux champs, un titre et son contenu */
+  --spacing-group: 40px; /* deux petits ensembles */
+  --spacing-part: var(--la-space-part); /* deux parties d'un écran ; jamais « block » : Tailwind y lirait inline-block */
+  --spacing-gutter: var(--la-space-gutter); /* bord de l'écran */
+
+  /* Tailles : ce qui se touche. Jamais moins de 44 px. */
+  --spacing-touch: 44px; /* bouton dans une carte, pastille */
+  --spacing-square: 52px; /* bouton icône, pastille d'icône d'une carte */
+  --spacing-control: 56px; /* bouton, champ, ligne d'une liste */
+  --spacing-tall: 64px; /* urgence, réponse à choisir */
+  --spacing-finder: 72px; /* recherche de l'accueil, bouton d'écoute et son anneau */
+  --spacing-sos: 104px; /* panneau SOS */
+
+  /* Tailles : petites pièces d'un composant */
+  --spacing-dot: 12px; /* point d'un choix fait */
+  --spacing-mark: 24px; /* rond d'un choix, curseur d'un interrupteur, ligne réservée à l'erreur */
+  --spacing-check: 28px; /* case à cocher */
+  --spacing-track: 36px; /* hauteur d'un interrupteur, numéro d'une étape */
+  --spacing-slide: 28px; /* course du curseur d'un interrupteur */
+  --spacing-icon-sm: 20px;
+  --spacing-icon-md: 24px;
+  --spacing-icon-lg: 28px;
+  --spacing-icon-xl: 32px;
+
+  /* Tailles : navigation */
+  --spacing-bar: 72px; /* barre du bas, sans la barre de gestes */
+  --spacing-rail: 112px; /* menu de gauche */
+  --spacing-bubble: 48px; /* rond de la page affichée */
+  --spacing-rise: 22px; /* ce rond dépasse de la barre */
+  --spacing-notch: 88px; /* encoche : longueur */
+  --spacing-notch-deep: 40px; /* encoche : profondeur */
+
+  /* Tailles : zones */
+  --spacing-phone: 720px; /* téléphone montré dans le catalogue */
+  --spacing-handle: 44px; /* poignée d'un panneau */
+  --spacing-picture: 112px; /* illustration d'une carte */
+  --spacing-picture-lg: 160px; /* illustration d'accueil */
+  --spacing-lines: 128px; /* texte long, au départ */
+  --spacing-lines-max: 240px; /* texte long, avant de défiler */
+  --spacing-list: 400px; /* liste ouverte sous un champ, place des numéros d'urgence */
+  --spacing-sheet: 84%; /* hauteur du panneau : l'écran derrière reste visible */
+
+  --container-narrow: 280px;
+  --container-phone: 360px; /* téléphone montré dans le catalogue */
+  --container-message: 400px;
+  --container-text: 640px;
+  --container-content: 1280px;
+  --grid-template-columns-lead: 1fr 320px; /* en-tête, puis urgence, sur grand écran */
+  --grid-template-columns-named: 180px 1fr; /* un nom, puis son contenu */
+
+  --breakpoint-tablet: 640px;
+  --breakpoint-desktop: 1024px;
+  --breakpoint-wide: 1440px;
+
+  /* Traits */
+  --border-width-hair: 1px; /* carte, liste */
+  --border-width-frame: 2px; /* champ, case, pointillés */
+  --border-width-edge: 6px; /* bord coloré d'un encadré */
+  --ring-width-frame: 2px; /* double le bord de la réponse choisie */
+  --outline-width-halo: 3px; /* focus au clavier */
+  --outline-offset-halo: 3px;
+  --text-decoration-thickness-thin: 1px;
+  --text-decoration-thickness-thick: 3px;
+  --text-underline-offset-line: 4px;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Effets */
+  --scale-press: 0.97; /* un bouton s'enfonce */
+  --scale-press-round: 0.94; /* un rond, plus petit, s'enfonce plus */
+  --opacity-veil: 60%; /* fond derrière un panneau */
+  --z-index-raised: 10; /* au-dessus de ses voisins */
+  --z-index-docked: 30; /* barre du bas, menu de gauche */
+  --z-index-floating: 40; /* liste ouverte */
+  --z-index-overlay: 50; /* panneau */
+  --z-index-message: 60; /* message, au-dessus d'un panneau */
+
+  --font-sans: 'Lafia Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+
+  /* Interlignes généreux : les tons du fon et du yoruba montent haut et descendent bas. */
+  --text-display: 30px;
+  --text-display--line-height: 38px;
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 46px;
+  --text-title: 28px;
+  --text-title--line-height: 38px;
+  --text-section: 20px;
+  --text-section--line-height: 28px;
+  --text-body: 17px;
+  --text-body--line-height: 26px;
+  --text-label: 15px;
+  --text-label--line-height: 20px;
+  --text-support: 15px;
+  --text-support--line-height: 22px;
+  --text-caption: 13px;
+  --text-caption--line-height: 18px;
+}
+
+/* Seuls ces deux espacements dépendent de l'écran */
+@layer base {
+  :root {
+    --la-space-part: 56px;
+    --la-space-gutter: 20px;
+    --la-bar: 0px; /* place prise par le menu du bas, quand il est là */
+    --la-savebar: 0px; /* place prise par la barre d'enregistrement de l'admin */
+    --la-dock: calc(var(--la-bar) + var(--la-savebar)); /* les deux : les messages passent au-dessus */
+    --la-page-end: var(--la-space-part); /* air sous le dernier contenu */
+
+    @variant tablet {
+      --la-space-gutter: 32px;
+    }
+    @variant desktop {
+      --la-space-part: 80px;
+      --la-space-gutter: 48px;
+    }
+  }
+
+  :root:has([data-dock]) {
+    @variant max-desktop {
+      --la-bar: calc(var(--spacing-bar) + var(--spacing-rise) + env(safe-area-inset-bottom));
+    }
+  }
+
+  /* Barre d'enregistrement de l'admin : deux étages au téléphone, un seul au-delà. */
+  :root:has([data-savebar]) {
+    --la-page-end: 0px; /* la barre ferme déjà la page */
+    --la-savebar: calc(var(--spacing-control) + var(--spacing-control) + var(--la-space-part));
+
+    @variant tablet {
+      --la-savebar: calc(var(--spacing-control) + var(--la-space-part));
+    }
+  }
+}

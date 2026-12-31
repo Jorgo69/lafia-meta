@@ -1,0 +1,26 @@
+{
+  "name": "lafia",
+  "private": true,
+  "description": "Lafia : espaces de travail npm du front. L'API Laravel est dans apps/api (Composer).",
+  "workspaces": [
+    "packages/*",
+    "apps/web",
+    "apps/admin"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:web": "npm run dev -w @lafia/web",
+    "dev:web:telephone": "npm run dev:telephone -w @lafia/web",
+    "dev:admin": "npm run dev -w @lafia/admin",
+    "dev:ui": "npm run dev -w @lafia/ui",
+    "dev:ui:telephone": "npm run dev:telephone -w @lafia/ui"
+  },
+  "overrides": {
+    "vite": "8.3.8",
+    "glob": "15.0.20",
+    "minimatch": "11.0.31",
+    "tar": "8.2.3"
+  }
+}

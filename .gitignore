@@ -2,3 +2,17 @@
 
 # divers
 .DS_Store
+
+# Front (packages/ui) : dependances, constructions, resultats de tests
+node_modules/
+.nuxt/
+.output/
+test-results/
+playwright-report/
+
+# Sessions ouvertes par les parcours de l'admin
+apps/admin/e2e/.sessions/
+
+# Serveur : secrets et base
+deploy/.env
+deploy/data/
