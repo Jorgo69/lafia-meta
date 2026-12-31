@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 19:36 (lot F)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { SHARE_SIZE } from '#shared/utils/app-icons';
@@ -15,8 +18,14 @@ defineSlots<{ header?: () => unknown; aside?: () => unknown; default?: () => unk
 const site = await useSite();
 const language = useLanguage();
 const texts = useWebTexts();
-/** Langue choisie mais pas encore traduite ; vide sinon. */
-const missing = computed(() => (language.value === site.value.language ? '' : site.value.languages.find((item) => item.value === language.value)?.label ?? ''));
+/** Où en est la langue choisie ; vide : traduite et relue, rien à dire. */
+const progress = computed(() => {
+  const chosen = site.value.languages.find((item) => item.value === language.value);
+  if (!chosen || chosen.reviewed) return '';
+  if (language.value !== site.value.language) return fillText(texts.value.notTranslated, { language: chosen.label });
+
+  return chosen.progress < 100 ? fillText(texts.value.translationOngoing, { percent: chosen.progress }) : texts.value.translationUnreviewed;
+});
 
 // Image montrée quand le lien est partagé ; une adresse complète est exigée
 const route = useRoute();
@@ -29,7 +38,8 @@ useSeoMeta({ ogImage: shared, ogImageWidth: SHARE_SIZE.width, ogImageHeight: SHA
   <LaPage>
     <template #header><slot name="header" /></template>
     <template v-if="$slots.aside" #aside><slot name="aside" /></template>
-    <LaMessage v-if="missing" tone="info" :title="fillText(texts.notTranslated, { language: missing })" />
+    <LaMessage v-if="progress" tone="info" :title="progress" />
     <slot />
+    <HelpLink />
   </LaPage>
 </template>

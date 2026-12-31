@@ -18,6 +18,9 @@ Contenu, langue, textes et recherche du site.
 | `useKeptGuides.ts` | Fiches gardées par la personne. La liste vit dans le téléphone seulement : le serveur ne la voit jamais. | Ibra Le Jorgo | 31/12/2026 |
 | `useInstall.ts` | Installer Lafia sur le téléphone : ce que le navigateur permet, et la demande elle-même. | Ibra Le Jorgo | 31/12/2026 |
 | `useSiteLook.ts` | Applique au site ce que l'admin règle : textes, couleurs, nom dans l'onglet. À appeler une fois, dans le cadre du site. | Ibra Le Jorgo | 31/12/2026 |
+| `useCommunity.ts` | Envoie l'aide d'une personne : traduction, avis, erreur signalée. Le téléphone tire un numéro au hasard, pour ne pas compter deux fois. | Ibra Le Jorgo | 31/12/2026 |
+| `useFrenchShown.ts` | Le français reste-t-il sous une traduction pas encore relue ? Oui, tant que la personne ne le cache pas. | Ibra Le Jorgo | 31/12/2026 |
+| `useLanguageOptions.ts` | Langues à choisir, avec où en est chacune : la personne sait à quoi s'attendre avant de toucher. | Ibra Le Jorgo | 31/12/2026 |
 
 ## Historique
 
@@ -26,6 +29,7 @@ Contenu, langue, textes et recherche du site.
 - **31/12/2026** : lot D des écrans (codes USSD, pharmacies, conseils).
 - **31/12/2026** : lot E des écrans (Plus, fiches gardées, information).
 - **31/12/2026** : lot F (application installable, API Laravel, admin, mise en ligne).
+- **31/12/2026** : sept langues et aide des visiteurs.
 
 ## Décisions
 

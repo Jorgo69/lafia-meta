@@ -14,6 +14,8 @@ Le site construit, dans de vrais navigateurs.
 | `services.spec.ts` | Services du quotidien : codes USSD, pharmacies, conseils. | Ibra Le Jorgo | 31/12/2026 |
 | `more.spec.ts` | Page « Plus » : réglages, fiches gardées, tout effacer, pages d'information. | Ibra Le Jorgo | 31/12/2026 |
 | `pwa.spec.ts` | Application installée : hors ligne, contenu gardé, manifeste, icônes, image de partage, installation. | Ibra Le Jorgo | 31/12/2026 |
+| `community.spec.ts` | Aider : signaler une erreur, traduire, confirmer, sans compte ; et ce qui se passe quand l'envoi échoue. | Ibra Le Jorgo | 31/12/2026 |
+| `languages.spec.ts` | Langues : arabe de droite à gauche, traductions pas relues avec le français à côté, langue pas commencée. | Ibra Le Jorgo | 31/12/2026 |
 
 ## Historique
 
@@ -23,6 +25,7 @@ Le site construit, dans de vrais navigateurs.
 - **31/12/2026** : lot D des écrans (codes USSD, pharmacies, conseils).
 - **31/12/2026** : lot E des écrans (Plus, fiches gardées, information).
 - **31/12/2026** : lot F (application installable, API Laravel, admin, mise en ligne).
+- **31/12/2026** : sept langues et aide des visiteurs.
 
 ## Décisions
 

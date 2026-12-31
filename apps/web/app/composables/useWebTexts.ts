@@ -15,6 +15,9 @@
  * @ Modified by: Ibra Le Jorgo
  * @ Email: ibralejorgo@gmail.com
  * @ Modified time: Jeudi 31 Décembre 2026 19:36 (lot F)
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 export const FRENCH_WEB_TEXTS = {
@@ -22,6 +25,14 @@ export const FRENCH_WEB_TEXTS = {
   allNumbers: 'Tous les numéros',
   numbersUnconfirmed: 'Version d\'essai : numéros à confirmer.',
   notTranslated: 'Pas encore traduit en {language}. Tu lis le français.',
+  translationOngoing: 'Traduction en cours : {percent} %. Le reste est en français.',
+  translationUnreviewed: 'Traduction pas encore relue. En cas de doute, lis le français.',
+  languageOngoing: 'En cours, {percent} %',
+  languageEmpty: 'À traduire',
+  languageUnreviewed: 'À relire',
+  inFrench: 'En français',
+  hideFrench: 'Cacher le français',
+  showFrench: 'Voir le français',
   searchTitle: 'Rechercher',
   searchPlaceholder: 'Un mot suffit',
   results: '{count} réponses',
@@ -84,6 +95,40 @@ export const FRENCH_WEB_TEXTS = {
   installApple2: 'Choisis « Sur l\'écran d\'accueil »',
   installApple3: 'Touche « Ajouter »',
   pageTrial: 'Page d\'essai, à compléter et à relire.',
+  helpLink: 'Une erreur ? Une meilleure traduction ? Dis-le ici',
+  helpTitle: 'Aider Lafia',
+  helpReport: 'Signaler une erreur',
+  helpUrgent: 'Personne ne répond ici en urgence. En danger, appelle le 117.',
+  helpPage: 'Sur quelle page ?',
+  helpReason: 'Qu\'est-ce qui ne va pas ?',
+  reasonNumber: 'Le numéro ou le code est faux',
+  reasonClosed: 'Le lieu est fermé ou n\'existe plus',
+  reasonMistake: 'L\'information est fausse',
+  reasonTranslation: 'La traduction est mauvaise',
+  reasonOther: 'Autre chose',
+  helpNote: 'Explique',
+  helpNoteHint: 'N\'écris ni ton nom ni ton histoire.',
+  helpSend: 'Envoyer',
+  helpSent: 'Envoyé, merci !',
+  helpThanks: 'Merci !',
+  helpFailed: 'L\'envoi n\'a pas marché. Vérifie ta connexion, puis réessaie.',
+  helpTooMany: 'Trop d\'envois. Attends une minute.',
+  helpClosed: 'Les propositions sont fermées pour le moment.',
+  helpTranslate: 'Traduire',
+  helpTranslateOpen: 'Traduire Lafia dans ta langue',
+  helpTranslateHint: 'Une phrase suffit déjà',
+  helpAnonymous: 'Pas de compte. Lafia ne garde ni ton nom ni ton numéro.',
+  translateTitle: 'Traduire Lafia',
+  translateHelp: 'Écris comme on parle chez toi. D\'autres confirment, puis l\'équipe relit.',
+  translateLanguage: 'Quelle langue parles-tu ?',
+  translateCurrent: 'Sur le site en ce moment',
+  translateAgreed: 'Accords : {count}',
+  translateRight: 'C\'est juste',
+  translateWrong: 'C\'est faux',
+  translateYours: 'Ta version en {language}',
+  translateWrite: 'Écris d\'abord ta traduction.',
+  translateNone: 'Plus rien à traduire ici. Merci !',
+  translateNext: 'D\'autres textes',
 };
 
 export type WebTexts = typeof FRENCH_WEB_TEXTS;

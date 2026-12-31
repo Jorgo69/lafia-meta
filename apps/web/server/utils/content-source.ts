@@ -3,6 +3,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: D'où vient le contenu : l'API d'abord, sinon sa dernière bonne réponse, sinon la copie embarquée. Une panne de l'API ne vide jamais le site.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 /** Au-delà, l'API est traitée comme en panne : la page n'attend pas plus. */
@@ -66,22 +69,24 @@ function readSnapshot(): Promise<Record<string, unknown>> {
   return snapshot;
 }
 
-async function fromSnapshot(path: string): Promise<Served> {
-  const page = (await readSnapshot())[path];
+/** La langue demandée si la copie l'a, sinon l'original. */
+async function fromSnapshot(path: string, language: string): Promise<Served> {
+  const pages = await readSnapshot();
+  const page = pages[`${path}?language=${language}`] ?? pages[path];
   if (page === undefined) throw createError({ statusCode: 404 });
 
   return { body: JSON.stringify(page), saved: true };
 }
 
 /** Ce qui reste quand l'API ne répond pas. */
-function fallback(path: string, last: Kept | undefined): Promise<Served> | Served {
+function fallback(path: string, language: string, last: Kept | undefined): Promise<Served> | Served {
   // Réponse d'une version passée : marquée, pour qu'un téléphone ne la range pas avec les nouvelles
   if (last) return { body: last.body, saved: !isCurrent(last) };
   if (gone.has(path)) throw createError({ statusCode: 404 });
   // La liste d'une vieille copie ferait remplacer, dans les téléphones, un contenu plus récent
   if (path === 'offline') throw createError({ statusCode: 503 });
 
-  return fromSnapshot(path);
+  return fromSnapshot(path, language);
 }
 
 /**
@@ -90,12 +95,12 @@ function fallback(path: string, last: Kept | undefined): Promise<Served> | Serve
  * @param asked - langue demandée ; vide : l'original
  */
 export async function openContent(origin: string, path: string, asked: string): Promise<Served> {
-  if (!origin) return { ...await fromSnapshot(path), saved: false };
+  if (!origin) return { ...await fromSnapshot(path, asked), saved: false };
   const language = await knownLanguage(origin, asked);
   const key = `${path}?language=${language}`;
   const last = kept.get(key);
   if (last && isCurrent(last) && Date.now() - last.at < FRESH_MS) return { body: last.body, saved: false };
-  if (Date.now() < restUntil) return fallback(path, last);
+  if (Date.now() < restUntil) return fallback(path, language, last);
 
   // L'heure du départ : une publication pendant la réponse la rend déjà ancienne
   const at = Date.now();
@@ -105,7 +110,7 @@ export async function openContent(origin: string, path: string, asked: string): 
   } catch {
     restUntil = Date.now() + REST_MS;
 
-    return fallback(path, last);
+    return fallback(path, language, last);
   }
   if (answer.status === 304 && last) {
     keep(key, { ...last, at });
@@ -116,7 +121,7 @@ export async function openContent(origin: string, path: string, asked: string): 
     forget(path, last !== undefined || path in await readSnapshot());
     throw createError({ statusCode: 404 });
   }
-  if (!answer.ok) return fallback(path, last);
+  if (!answer.ok) return fallback(path, language, last);
 
   const body = await answer.text();
   gone.delete(path);

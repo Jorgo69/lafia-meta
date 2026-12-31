@@ -3,6 +3,9 @@
  @ Email: ibralejorgo@gmail.com
  @ Create Time: Jeudi 31 Décembre 2026 20:10
  @ Description: Conseils du quotidien, par thème. Chacun se déplie et mène, s'il le faut, à la page utile.
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 const content = await useContent('tips');
@@ -27,6 +30,7 @@ useSeoMeta({ title: () => advice.value?.title, ogTitle: () => advice.value?.titl
         <li v-for="tip in shown" :key="tip.id">
           <LaDisclosure :title="tip.title">
             <p>{{ tip.text }}</p>
+            <LaOriginal v-if="tip.original" :label="texts.inFrench"><p class="font-bold">{{ tip.original.title }}</p><p>{{ tip.original.text }}</p></LaOriginal>
             <LaLink v-if="tip.to && tip.linkText" :to="tip.to">{{ tip.linkText }}</LaLink>
           </LaDisclosure>
         </li>

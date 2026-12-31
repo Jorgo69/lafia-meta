@@ -3,6 +3,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Panne de l'API : le site garde sa dernière réponse, sinon sa copie ; il ne fait jamais revenir une fiche retirée.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
@@ -17,7 +20,7 @@ beforeEach(async () => {
   vi.resetModules();
   vi.useFakeTimers();
   vi.stubGlobal('fetch', answers.mockReset());
-  vi.stubGlobal('useStorage', () => ({ getItem: async () => ({ home: { title: 'copie' }, site: { languages: [{ value: 'fr' }, { value: 'fon' }] }, 'guides/retiree': 'vieille copie', offline: { version: '1' } }) }));
+  vi.stubGlobal('useStorage', () => ({ getItem: async () => ({ home: { title: 'copie' }, 'home?language=en': { title: 'copy' }, site: { languages: [{ value: 'fr' }, { value: 'fon' }] }, 'guides/retiree': 'vieille copie', offline: { version: '1' } }) }));
   vi.stubGlobal('createError', (issue: { statusCode: number }) => Object.assign(new Error('refus'), issue));
   ({ openContent: open } = await import('../server/utils/content-source'));
 });
@@ -30,6 +33,8 @@ const live = (text: string) => new Response(text, { headers: { etag: '"a"' } });
 
 it('sans API réglée, la copie sert de contenu', async () => {
   expect(await open('', 'home', '')).toEqual({ body: '{"title":"copie"}', saved: false });
+  expect((await open('', 'home', 'en')).body).toBe('{"title":"copy"}');
+  expect((await open('', 'home', 'ddn')).body).toBe('{"title":"copie"}');
   expect(answers).not.toHaveBeenCalled();
 });
 

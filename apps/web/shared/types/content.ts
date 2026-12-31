@@ -18,6 +18,9 @@
  * @ Modified by: Ibra Le Jorgo
  * @ Email: ibralejorgo@gmail.com
  * @ Modified time: Jeudi 31 Décembre 2026 19:36 (lot F)
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 import type { Block } from '@lafia/ui/app/utils/blocks';
@@ -46,6 +49,8 @@ export interface EmergencyNumber extends Checked {
   label: string;
   /** Quand l'appeler, en peu de mots. */
   hint?: string;
+  /** Nom français, à côté d'une traduction pas encore relue. */
+  original?: string;
 }
 
 /** Centre de pompiers : chaque réseau a son numéro. */
@@ -66,17 +71,30 @@ export interface Emergency {
   groups: { title: string; numbers: EmergencyNumber[] }[];
   fireStations: { title: string; hint: string; source: string; stations: FireStation[] };
   /** Quoi dire au téléphone. */
-  call: { title: string; steps: { title: string; text?: string }[] };
+  call: { title: string; steps: { title: string; text?: string }[]; original: { title: string; text?: string }[] };
   source: SourceInfo;
+}
+
+/** Langue proposée, même pas finie : le français comble les trous. */
+export interface SiteLanguage {
+  value: string;
+  label: string;
+  rightToLeft: boolean;
+  /** Part des textes traduits, de 0 à 100. */
+  progress: number;
+  /** Tout est traduit et relu par l'équipe. */
+  reviewed: boolean;
 }
 
 /** Ce que tous les écrans partagent, réglé dans l'admin. */
 export interface Site {
   name: string;
   menu: NavEntry[];
+  /** Les visiteurs peuvent proposer et corriger. */
+  community: boolean;
   /** Langues visibles ; la première est celle de l'original. */
-  languages: { value: string; label: string }[];
-  /** Langue réellement servie : l'original tant que la traduction manque. */
+  languages: SiteLanguage[];
+  /** Langue réellement servie : l'original tant que rien n'est traduit. */
   language: string;
   emergency: Emergency;
   /** Textes changés dans l'admin, par nom ; les autres gardent ceux du site. */
@@ -140,6 +158,8 @@ export interface Guide {
   topic: { to: string; title: string };
   /** Vide : la fiche s'écrit encore ; seuls les numéros utiles s'affichent. */
   blocks: Block[];
+  /** Les mêmes blocs en français, si la traduction n'est pas encore relue ; sinon vide. */
+  original: Block[];
   /** Qui appeler pour cette situation. */
   numbers: EmergencyNumber[];
   /** Relue par un juriste. */
@@ -213,6 +233,8 @@ export interface Tip {
   /** Page qui aide à aller plus loin. */
   to?: string;
   linkText?: string;
+  /** Le conseil en français, si la traduction n'est pas encore relue. */
+  original?: { title: string; text: string };
 }
 
 export interface TipsContent extends Checked {
@@ -234,6 +256,8 @@ export interface PageContent extends Checked {
   title: string;
   illustration: IllustrationName;
   blocks: Block[];
+  /** Les mêmes blocs en français, si la traduction n'est pas encore relue ; sinon vide. */
+  original: Block[];
 }
 
 /** Ce que le téléphone garde pour lire sans internet. */

@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 19:36 (lot F)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 const [site, content] = await Promise.all([useSite(), useContent('more')]);
@@ -14,6 +17,7 @@ const { waiting, failure, retry } = useContentState(content);
 const texts = useWebTexts();
 const ui = useUiTexts();
 const language = useLanguage();
+const languages = useLanguageOptions(site);
 const { paths } = useKeptGuides();
 // Le nom du menu tient le titre pendant le chargement
 const title = computed(() => more.value?.title ?? site.value.menu.find((entry) => entry.to === '/plus')?.label ?? '');
@@ -29,7 +33,7 @@ useSeoMeta({ title, ogTitle: title });
     <div class="grid items-start gap-group desktop:grid-cols-2">
       <section class="flex flex-col gap-stack">
         <h2 class="text-section font-bold">{{ texts.settings }}</h2>
-        <LaField v-if="site.languages.length > 1" :label="ui.language" bare><LaSelect v-model="language" :options="site.languages" /></LaField>
+        <LaField v-if="site.languages.length > 1" :label="ui.language" bare><LaSelect v-model="language" :options="languages" /></LaField>
         <LaField :label="ui.themeLabel" :help="texts.themeHint" bare group><LaThemeSwitcher /></LaField>
       </section>
       <section class="flex flex-col gap-inner">

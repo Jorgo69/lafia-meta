@@ -9,6 +9,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 20:10 (lot F)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 const route = useRoute('citoyen-topic-guide');
@@ -42,7 +45,7 @@ useSeoMeta({ title, ogTitle: title, ogType: 'article' });
         <template v-if="guide.blocks.length > 0">
           <div v-if="!guide.sensitive"><KeepGuide :path="route.path" /></div>
           <LaMessage v-if="!guide.verified" tone="warning" :title="texts.guideTrial" />
-          <LaBlockView v-for="block in guide.blocks" :key="block.id" :block="block" />
+          <BlockList :blocks="guide.blocks" :original="guide.original" />
         </template>
         <LaEmpty v-else :title="texts.guideComing" :text="texts.guideComingText" illustration="work" />
       </article>

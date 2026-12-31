@@ -18,6 +18,9 @@
  * @ Modified by: Ibra Le Jorgo
  * @ Email: ibralejorgo@gmail.com
  * @ Modified time: Jeudi 31 Décembre 2026 19:36 (lot F)
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:07 (langues)
  */
 
 import { describe, expect, it } from 'vitest';
@@ -147,7 +150,8 @@ describe('services', () => {
 describe('plus', () => {
   it('chaque page d\'information a son lien, et chaque lien sa page', () => {
     const links = MORE.groups.flatMap((group) => group.links).map((link) => link.to).filter((to) => to.startsWith('/plus/'));
-    expect(links.map((to) => to.replace('/plus/', '')).sort()).toEqual(Object.keys(PAGES).sort());
+    // « Aider » est un écran, pas une page écrite dans l'admin
+    expect(links.map((to) => to.replace('/plus/', '')).sort()).toEqual(['aider', ...Object.keys(PAGES)].sort());
     for (const page of Object.values(PAGES)) expect(page.blocks.every(blockComplete), page.title).toBe(true);
   });
 

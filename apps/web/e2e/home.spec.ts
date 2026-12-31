@@ -3,6 +3,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 17:30
  * @ Description: Parcours du socle et de l'accueil : recherche, secours, langue, pannes, accessibilité.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:07 (langues)
  */
 
 import { expect, test } from '@playwright/test';
@@ -82,11 +85,11 @@ test('SOS : à deux appuis depuis n\'importe quel écran', async ({ page }) => {
 test('langue : le choix reste après rechargement, et on dit que la traduction manque', async ({ page }) => {
   await open(page, 'light', '/');
   await page.getByRole('button', { name: /^Langue/ }).click();
-  await page.getByRole('dialog').getByText('Fɔngbè').click();
-  await expect(page.getByText('Pas encore traduit en Fɔngbè. Tu lis le français.')).toBeVisible();
+  await page.getByRole('dialog').getByText('Dendi').click();
+  await expect(page.getByText('Pas encore traduit en Dendi. Tu lis le français.')).toBeVisible();
   await page.reload();
-  await expect(page.getByText('Pas encore traduit en Fɔngbè. Tu lis le français.')).toBeVisible();
-  await expect(page.getByRole('button', { name: /^Langue/ })).toContainText('Fɔngbè');
+  await expect(page.getByText('Pas encore traduit en Dendi. Tu lis le français.')).toBeVisible();
+  await expect(page.getByRole('button', { name: /^Langue/ })).toContainText('Dendi');
 });
 
 test('contenu en panne : les secours et le menu restent, « Réessayer » marche', async ({ page }) => {

@@ -3,6 +3,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Tire des types TypeScript le contrat OpenAPI de l'API (npm run generate:contract). Laravel est testé dessus : une réponse qui s'en écarte fait échouer ses tests.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -46,6 +49,8 @@ const paths = {
   '/admin/entries': read('Éléments d\'une nature', list('EntryRow'), [{ name: 'type', in: 'query', required: true, schema: { type: 'string' } }]),
   '/admin/entries/{id}': read('Un élément', ref('Entry'), [id]),
   '/admin/texts': read('Textes à traduire', list('TextToTranslate'), [{ ...language, required: true }]),
+  '/community/texts': read('Textes à traduire par les visiteurs', ref('TextsToHelp'), [{ ...language, required: true }]),
+  '/admin/proposals': read('Propositions des visiteurs', list('Proposal')),
   '/admin/laws': read('Lois repérées', list('LawAlert')),
   '/admin/team': read('Équipe et rôles', ref('Team')),
 };
@@ -56,5 +61,5 @@ writeFileSync(root('apps/api/contract/openapi.json'), `${JSON.stringify({
   info: { title: 'API de Lafia', version: '1' },
   servers: [{ url: '/api/v1' }],
   paths,
-  components: { schemas: { ...schemas('apps/web/shared/types/content.ts'), ...schemas('apps/admin/shared/types/admin.ts') } },
+  components: { schemas: { ...schemas('apps/web/shared/types/content.ts'), ...schemas('apps/web/shared/types/community.ts'), ...schemas('apps/admin/shared/types/admin.ts') } },
 }, null, 2)}\n`);

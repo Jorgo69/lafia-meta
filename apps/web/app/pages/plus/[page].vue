@@ -3,6 +3,9 @@
  @ Email: ibralejorgo@gmail.com
  @ Create Time: Jeudi 31 Décembre 2026 21:00
  @ Description: Page écrite dans l'admin : à propos, vie privée, mentions légales.
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 const route = useRoute('plus-page');
@@ -22,7 +25,7 @@ useSeoMeta({ title, ogTitle: title });
     <template #header><LaHeader back="/plus" :title="title" :illustration="page?.illustration"><template #actions><SosButton /></template></LaHeader></template>
     <article v-if="page" class="flex max-w-text flex-col gap-group">
       <LaMessage v-if="!page.checkedOn" tone="warning" :title="texts.pageTrial" />
-      <LaBlockView v-for="block in page.blocks" :key="block.id" :block="block" />
+      <BlockList :blocks="page.blocks" :original="page.original" />
     </article>
     <LaLoading v-else-if="waiting" kind="guide" />
     <LaError v-else-if="failure" :kind="failure" :retry="retry" />

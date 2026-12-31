@@ -3,6 +3,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Contenu embarqué dans le site, lu comme le ferait le serveur. Écrit par php artisan lafia:snapshot.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:07 (langues)
  */
 
 import saved from '../server/assets/content.json';
@@ -19,4 +22,4 @@ export const TIPS = pages.tips as TipsContent;
 export const MORE = pages.more as MoreContent;
 export const OFFLINE = pages.offline as OfflineContent;
 export const guideOf = (slug: string) => pages[`guides/${slug}`] as Guide | undefined;
-export const PAGES = Object.fromEntries(Object.entries(pages).filter(([path]) => path.startsWith('pages/')).map(([path, page]) => [path.replace('pages/', ''), page as PageContent]));
+export const PAGES = Object.fromEntries(Object.entries(pages).filter(([path]) => path.startsWith('pages/') && !path.includes('?')).map(([path, page]) => [path.replace('pages/', ''), page as PageContent]));
