@@ -72,6 +72,12 @@
           "text": "Les mots que tu écris ne quittent pas ton téléphone."
         },
         {
+          "id": "help",
+          "kind": "text",
+          "title": "Quand tu aides",
+          "text": "Si tu proposes une traduction ou signales une erreur, Lafia garde ton texte, sans ton nom ni ton numéro. Un code tiré au hasard dans ton téléphone évite de compter deux fois ton avis. « Effacer mes traces » le supprime."
+        },
+        {
           "id": "sensitive",
           "kind": "text",
           "title": "Les sujets difficiles",

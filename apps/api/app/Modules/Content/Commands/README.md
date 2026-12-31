@@ -16,7 +16,9 @@ Ce qu'on peut faire : contenus et traductions.
 | `ReorderEntries.php` | Changer l'ordre des éléments d'une même nature. | Ibra Le Jorgo | 31/12/2026 |
 | `SaveDraft.php` | Enregistrer des changements sans les montrer aux visiteurs. | Ibra Le Jorgo | 31/12/2026 |
 | `SaveTranslation.php` | Écrire la traduction d'un texte, et peut-être la valider. | Ibra Le Jorgo | 31/12/2026 |
+| `ImportTranslations.php` | Reprendre des traductions de départ dans une langue. | Ibra Le Jorgo | 31/12/2026 |
 
 ## Historique
 
 - **31/12/2026** : création, lot F (application installable, API Laravel, admin, mise en ligne).
+- **31/12/2026** : sept langues et aide des visiteurs.

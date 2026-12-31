@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Textes à traduire.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -32,7 +35,7 @@ final readonly class TextController
 
     public function update(SaveTranslationRequest $request, string $entry): Response
     {
-        $this->bus->run(new SaveTranslation($entry, $request->validated('language'), $request->validated('path'), $request->validated('source'), $request->validated('text') ?? '', $request->boolean('validated'), $request->user()->id));
+        $this->bus->run(new SaveTranslation($entry, $request->validated('language'), $request->validated('path'), $request->validated('source'), $request->validated('text') ?? '', $request->boolean('validated'), $request->user()->id, $request->boolean('shown')));
 
         return new Response(status: 204);
     }

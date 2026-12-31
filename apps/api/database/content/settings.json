@@ -25,7 +25,9 @@
           "label": "Plus",
           "icon": "menu"
         }
-      ]
+      ],
+      "communityOpen": true,
+      "communityShows": true
     }
   }
 ]

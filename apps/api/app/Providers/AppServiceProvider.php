@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Règles communes : rien ne passe en silence, mots de passe solides, essais de connexion limités.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -49,6 +52,8 @@ final class AppServiceProvider extends ServiceProvider
         // Une liste est une liste : pas d'enveloppe « data » autour
         JsonResource::withoutWrapping();
         Password::defaults(fn (): Password => Password::min(self::PASSWORD_LENGTH));
+        // Large : au Bénin, beaucoup de téléphones partagent la même adresse
+        RateLimiter::for('community', fn (Request $request): Limit => Limit::perMinute((int) config('lafia.community.per_minute'))->by($request->ip()));
         RateLimiter::for('login', fn (Request $request): Limit => Limit::perMinute(self::LOGIN_TRIES)->by(Str::lower($request->string('email')->toString()).'|'.$request->ip()));
     }
 }

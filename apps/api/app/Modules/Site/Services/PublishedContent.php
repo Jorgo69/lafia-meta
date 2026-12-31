@@ -4,7 +4,10 @@
  * @ Author: Ibra Le Jorgo
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
- * @ Description: Contenu publié, dans la langue demandée. Une traduction ne sert que si elle est validée et que l'original n'a pas changé ; sinon le français reste.
+ * @ Description: Contenu publié, dans la langue demandée. Une traduction se montre même avant relecture, avec le français à côté ; si l'original a changé, le français revient.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -12,7 +15,6 @@ declare(strict_types=1);
 namespace App\Modules\Site\Services;
 
 use App\Modules\Content\Enums\ContentType;
-use App\Modules\Content\Enums\TextStatus;
 use App\Modules\Content\Models\Entry;
 use App\Modules\Content\Models\Translation;
 use App\Modules\Content\Schema\ContentSchema;
@@ -27,14 +29,18 @@ final class PublishedContent
 
     private string $language = '';
 
+    /** Au moins un texte de cette langue est montré. */
+    private bool $served = false;
+
     public function __construct(private readonly ContentSchema $schema, private readonly TranslatableTexts $texts) {}
 
     /** Charge tout le contenu d'une langue ; rien n'est gardé d'une demande à l'autre. */
     public function open(string $language): self
     {
         $this->language = $language;
+        $this->served = false;
         $this->entries = Entry::query()->whereNotNull('data')->where('archived', false)->orderBy('position')
-            ->with(['translations' => fn ($found) => $found->where('language', $language)->whereNotNull('validated_at')])->get()
+            ->with(['translations' => fn ($found) => $found->where('language', $language)->whereNotNull('shown_text')])->get()
             ->groupBy(fn (Entry $entry): string => $entry->type->value)
             ->map(fn (Collection $list): Collection => $list->map($this->translate(...))->keyBy('slug'));
 
@@ -55,16 +61,13 @@ final class PublishedContent
     /** Élément unique : son repère est le nom de sa nature. */
     public function single(ContentType $type): PublishedEntry
     {
-        return $this->find($type, $type->value) ?? new PublishedEntry($type->value, [], '', false);
+        return $this->find($type, $type->value) ?? new PublishedEntry($type->value, [], '');
     }
 
-    /** Langue réellement lue : celle demandée si l'accueil et le menu y sont, sinon l'original. */
+    /** Langue réellement lue : celle demandée dès qu'un seul de ses textes est montré, sinon l'original. */
     public function servedLanguage(): string
     {
-        $original = (string) ($this->all(ContentType::Language)->keys()->first() ?? 'fr');
-        $translated = $this->single(ContentType::Home)->translated && $this->single(ContentType::Settings)->translated;
-
-        return $translated ? $this->language : $original;
+        return $this->served ? $this->language : (string) ($this->all(ContentType::Language)->keys()->first() ?? 'fr');
     }
 
     private function translate(Entry $entry): PublishedEntry
@@ -72,11 +75,14 @@ final class PublishedContent
         $definition = $this->schema->of($entry->type);
         $data = $entry->data ?? [];
         if ($entry->translations->isEmpty()) {
-            return new PublishedEntry($entry->slug, $data, $entry->checkedDay(), false);
+            return new PublishedEntry($entry->slug, $data, $entry->checkedDay());
         }
         $originals = $this->texts->list($definition, $data);
-        $ready = $entry->translations->filter(fn (Translation $one): bool => isset($originals[$one->path]) && $one->statusFor($originals[$one->path]['text']) === TextStatus::Valid)->pluck('text', 'path')->all();
+        $ready = $entry->translations->filter(fn (Translation $one): bool => isset($originals[$one->path]) && $one->isShownFor($originals[$one->path]['text']));
+        $this->served = $this->served || $ready->isNotEmpty();
+        // Pas relue : la personne doit pouvoir comparer, une erreur sur un délai ou un geste peut nuire
+        $unreviewed = $ready->contains(fn (Translation $one): bool => ! $one->shown_reviewed);
 
-        return new PublishedEntry($entry->slug, $this->texts->apply($definition, $data, $ready), $entry->checkedDay(), count($ready) === count($originals));
+        return new PublishedEntry($entry->slug, $this->texts->apply($definition, $data, $ready->pluck('shown_text', 'path')->all()), $entry->checkedDay(), $unreviewed ? $data : []);
     }
 }

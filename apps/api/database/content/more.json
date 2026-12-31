@@ -36,6 +36,13 @@
           "title": "Lafia",
           "links": [
             {
+              "to": "/plus/aider",
+              "title": "Aider Lafia",
+              "hint": "Traduire, corriger",
+              "icon": "languages",
+              "tint": "yellow"
+            },
+            {
               "to": "/plus/a-propos",
               "title": "À propos",
               "hint": "À quoi sert Lafia",

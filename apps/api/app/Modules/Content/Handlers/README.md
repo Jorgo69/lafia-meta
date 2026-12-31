@@ -20,7 +20,9 @@ Un par commande ou question : contenus et traductions.
 | `ReorderEntriesHandler.php` | Range les éléments dans l'ordre reçu. | Ibra Le Jorgo | 31/12/2026 |
 | `SaveDraftHandler.php` | Range les changements à côté du contenu publié. | Ibra Le Jorgo | 31/12/2026 |
 | `SaveTranslationHandler.php` | Garde une traduction avec l'original du moment. Vide, elle s'efface. | Ibra Le Jorgo | 31/12/2026 |
+| `ImportTranslationsHandler.php` | Pose les traductions de départ, montrées mais pas relues. Ne touche jamais à une traduction qui existe : le travail de l'équipe passe avant. | Ibra Le Jorgo | 31/12/2026 |
 
 ## Historique
 
 - **31/12/2026** : création, lot F (application installable, API Laravel, admin, mise en ligne).
+- **31/12/2026** : sept langues et aide des visiteurs.

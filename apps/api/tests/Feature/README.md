@@ -12,7 +12,9 @@ Un fichier par module, par les vraies adresses.
 | `SiteTest.php` | Contenu public : forme du contrat, traductions, mémoire, adresses inconnues. | Ibra Le Jorgo | 31/12/2026 |
 | `TeamTest.php` | Entrer dans l'admin, gérer l'équipe et les rôles. | Ibra Le Jorgo | 31/12/2026 |
 | `TextTest.php` | Traduire depuis l'admin. | Ibra Le Jorgo | 31/12/2026 |
+| `CommunityTest.php` | Aide des visiteurs : proposer, confirmer, signaler, puis décision de l'équipe. | Ibra Le Jorgo | 31/12/2026 |
 
 ## Historique
 
 - **31/12/2026** : création, lot F (application installable, API Laravel, admin, mise en ligne).
+- **31/12/2026** : sept langues et aide des visiteurs.

@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Compose chaque contenu du site, dans la forme fixée par le contrat (apps/web/shared/types/content.ts).
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -22,7 +25,7 @@ final readonly class SitePages
 
     private const int RELATED = 3;
 
-    public function __construct(private ContentVersion $version, private EmergencyPage $emergency, private SearchIndex $search) {}
+    public function __construct(private ContentVersion $version, private EmergencyPage $emergency, private SearchIndex $search, private LanguageProgress $languages) {}
 
     /** @return array<string, mixed>|list<mixed>|null vide : cette adresse n'existe pas */
     public function page(PublishedContent $content, string $path): ?array
@@ -53,7 +56,9 @@ final readonly class SitePages
 
         return [
             ...$content->single(T::Settings)->only('name', 'menu'),
-            'languages' => $content->all(T::Language)->filter(fn (PublishedEntry $one): bool => $one->data['visible'])->map(fn (PublishedEntry $one): array => ['value' => $one->slug, 'label' => $one->text('label')])->values()->all(),
+            // Réglage plus récent que certaines bases : ouvert tant que l'équipe ne ferme pas
+            'community' => (bool) ($content->single(T::Settings)->data['communityOpen'] ?? true),
+            'languages' => $this->languages->build($content),
             'language' => $content->servedLanguage(),
             'emergency' => $this->emergency->build($content),
             // Objets même vides : le contrat attend des clés, pas une liste
@@ -116,6 +121,7 @@ final readonly class SitePages
             'illustration' => $topic->text('illustration'),
             'topic' => ['to' => self::RIGHTS.$topic->slug, 'title' => $topic->text('title')],
             'blocks' => $guide->data['blocks'],
+            'original' => $guide->original['blocks'] ?? [],
             'numbers' => collect($guide->data['numbers'])->map(fn (string $number): ?PublishedEntry => $content->find(T::EmergencyNumber, $number))->filter()->map($this->emergency->number(...))->values()->all(),
             // Confirmer une fiche, c'est dire qu'un juriste l'a relue
             'verified' => $guide->checkedOn !== '',
@@ -175,7 +181,7 @@ final readonly class SitePages
             ...$page->data,
             'checkedOn' => $page->checkedOn,
             'categories' => $content->all(T::TipCategory)->map(fn (PublishedEntry $one): array => ['value' => $one->slug, ...$one->data])->values()->all(),
-            'tips' => $content->all(T::Tip)->map(fn (PublishedEntry $tip): array => ['id' => $tip->slug, ...$tip->only('category', 'title', 'text'), ...array_filter($tip->only('to', 'linkText'), fn (string $text): bool => $text !== '')])->values()->all(),
+            'tips' => $content->all(T::Tip)->map(fn (PublishedEntry $tip): array => ['id' => $tip->slug, ...$tip->only('category', 'title', 'text'), ...array_filter($tip->only('to', 'linkText'), fn (string $text): bool => $text !== ''), ...($tip->original === [] ? [] : ['original' => array_intersect_key($tip->original, ['title' => 1, 'text' => 1])])])->values()->all(),
         ];
     }
 
@@ -184,7 +190,7 @@ final readonly class SitePages
     {
         $page = $content->find(T::Page, $slug);
 
-        return $page === null ? null : [...$page->data, 'checkedOn' => $page->checkedOn];
+        return $page === null ? null : [...$page->data, 'original' => $page->original['blocks'] ?? [], 'checkedOn' => $page->checkedOn];
     }
 
     /** @return array{version: string, savedOn: string, paths: list<string>} */

@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Garde une traduction avec l'original du moment. Vide, elle s'efface.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -50,7 +53,10 @@ final readonly class SaveTranslationHandler
             if (($word = OriginalTexts::missingWord($original['text'], $command->text)) !== null) {
                 throw new RuleBroken("Garde {$word} dans la traduction : le site le remplace.");
             }
-            Translation::query()->updateOrCreate($key, ['text' => trim($command->text), 'source' => $original['text'], 'validated_at' => $command->validated ? Carbon::now() : null, 'user_id' => $command->userId]);
+            [$text, $source] = [trim($command->text), $original['text']];
+            // Sans demande de montrer, le site garde ce qu'il montrait : on peut écrire tranquille
+            $shown = $command->validated || $command->shown ? ['shown_text' => $text, 'shown_source' => $source, 'shown_reviewed' => $command->validated] : [];
+            Translation::query()->updateOrCreate($key, ['text' => $text, 'source' => $source, 'validated_at' => $command->validated ? Carbon::now() : null, 'user_id' => $command->userId, ...$shown]);
         }
         $this->version->advance();
 

@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Met face à face chaque texte publié et sa traduction.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -39,7 +42,7 @@ final readonly class ListTextsHandler
                     $translation = $known->get($path);
                     $status = $translation?->statusFor($text['text']) ?? TextStatus::Missing;
                     if ($query->status === null || $query->status === $status) {
-                        $list[] = new TextToTranslate($entry->id, $definition->type, $path, "{$name}, {$text['label']}", $text['text'], $translation->text ?? '', $status);
+                        $list[] = new TextToTranslate($entry->id, $definition->type, $path, "{$name}, {$text['label']}", $text['text'], $translation->text ?? '', $status, $translation?->isShownFor($text['text']) ?? false);
                     }
                 }
             }

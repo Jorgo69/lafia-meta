@@ -5,10 +5,16 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Adresses de l'API : le site public, puis l'admin.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
 
+use App\Modules\Community\Controllers\HelpController;
+use App\Modules\Community\Controllers\ProposalController;
+use App\Modules\Community\Middleware\CommunityOpen;
 use App\Modules\Content\Controllers\EntryController;
 use App\Modules\Content\Controllers\OverviewController;
 use App\Modules\Content\Controllers\TextController;
@@ -45,6 +51,10 @@ Route::middleware('web')->prefix('admin')->group(function (): void {
         });
         Route::post('entries/confirm', [EntryController::class, 'confirm'])->middleware('allow:confirm');
 
+        // Chacun ne voit que ce que son rôle lui permet de décider
+        Route::get('proposals', [ProposalController::class, 'index']);
+        Route::post('proposals/{proposal}', [ProposalController::class, 'decide'])->whereUuid('proposal');
+
         Route::middleware('allow:translate')->group(function (): void {
             Route::get('texts', [TextController::class, 'index']);
             Route::put('texts/{entry}', [TextController::class, 'update'])->whereUuid('entry');
@@ -62,6 +72,14 @@ Route::middleware('web')->prefix('admin')->group(function (): void {
             Route::delete('team/roles/{role}', [TeamController::class, 'deleteRole'])->whereUuid('role');
         });
     });
+});
+
+// Ouvert à tous, sans compte : limité par connexion
+Route::middleware(['throttle:community', CommunityOpen::class])->prefix('community')->group(function (): void {
+    Route::get('texts', [HelpController::class, 'texts']);
+    Route::post('translations', [HelpController::class, 'propose']);
+    Route::post('corrections', [HelpController::class, 'report']);
+    Route::post('proposals/{proposal}/vote', [HelpController::class, 'vote'])->whereUuid('proposal');
 });
 
 // En dernier : prend toute autre adresse

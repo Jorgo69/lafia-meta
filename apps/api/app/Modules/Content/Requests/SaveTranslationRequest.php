@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Traduction d'un texte.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -24,6 +27,7 @@ final class SaveTranslationRequest extends FormRequest
             'source' => ['required', 'string', 'max:5000'],
             'text' => ['present', 'nullable', 'string', 'max:5000'],
             'validated' => ['required', 'boolean'],
+            'shown' => ['sometimes', 'boolean'],
         ];
     }
 }

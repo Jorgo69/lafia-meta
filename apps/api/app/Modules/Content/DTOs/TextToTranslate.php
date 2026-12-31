@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Un texte, sa traduction et où elle en est.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -25,5 +28,7 @@ final readonly class TextToTranslate
         public string $source,
         public string $text,
         public TextStatus $status,
+        /** Le site montre une traduction de ce texte, relue ou non. */
+        public bool $shown,
     ) {}
 }

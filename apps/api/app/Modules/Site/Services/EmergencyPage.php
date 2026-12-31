@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Compose les urgences : numéros, pompiers, quoi dire.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -34,7 +37,7 @@ final class EmergencyPage
                 'source' => $page->text('fireSource'),
                 'stations' => $content->all(T::FireStation)->map(fn (PublishedEntry $station): array => [...$station->data, 'checkedOn' => $station->checkedOn])->values()->all(),
             ],
-            'call' => ['title' => $page->text('callTitle'), 'steps' => $page->data['callSteps'] ?? []],
+            'call' => ['title' => $page->text('callTitle'), 'steps' => $page->data['callSteps'] ?? [], 'original' => $page->original['callSteps'] ?? []],
             'source' => $this->source($page),
         ];
     }
@@ -42,7 +45,10 @@ final class EmergencyPage
     /** @return array<string, string> */
     public function number(PublishedEntry $one): array
     {
-        return [...array_filter($one->only('number', 'label', 'hint'), fn (string $text): bool => $text !== ''), 'checkedOn' => $one->checkedOn];
+        // Le nom français reste à côté d'une traduction pas encore relue : c'est lui qu'on entend au téléphone
+        $original = (string) ($one->original['label'] ?? '');
+
+        return array_filter([...$one->only('number', 'label', 'hint'), 'original' => $original === $one->text('label') ? '' : $original], fn (string $text): bool => $text !== '') + ['checkedOn' => $one->checkedOn];
     }
 
     /** @return array<string, string> d'où vient une page */

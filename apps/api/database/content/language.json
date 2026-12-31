@@ -1,31 +1,9 @@
 [
-  {
-    "slug": "fr",
-    "checkedOn": "",
-    "data": {
-      "label": "Français",
-      "visible": true,
-      "letters": []
-    }
-  },
-  {
-    "slug": "fon",
-    "checkedOn": "",
-    "data": {
-      "label": "Fɔngbè",
-      "visible": true,
-      "letters": [
-        "ɖ",
-        "ɔ",
-        "ɛ",
-        "Ɖ",
-        "Ɔ",
-        "Ɛ",
-        "́",
-        "̀",
-        "̌",
-        "̂"
-      ]
-    }
-  }
+  { "slug": "fr", "checkedOn": "", "data": { "label": "Français", "visible": true, "rightToLeft": false, "letters": [] } },
+  { "slug": "fon", "checkedOn": "", "data": { "label": "Fɔngbè", "visible": true, "rightToLeft": false, "letters": ["ɖ", "ɔ", "ɛ", "Ɖ", "Ɔ", "Ɛ", "́", "̀", "̌", "̂"] } },
+  { "slug": "en", "checkedOn": "", "data": { "label": "English", "visible": true, "rightToLeft": false, "letters": [] } },
+  { "slug": "ar", "checkedOn": "", "data": { "label": "العربية", "visible": true, "rightToLeft": true, "letters": [] } },
+  { "slug": "yo", "checkedOn": "", "data": { "label": "Yorùbá", "visible": true, "rightToLeft": false, "letters": ["ẹ", "ọ", "ṣ", "Ẹ", "Ọ", "Ṣ", "́", "̀"] } },
+  { "slug": "ddn", "checkedOn": "", "data": { "label": "Dendi", "visible": true, "rightToLeft": false, "letters": ["ɛ", "ɔ", "ŋ", "ɲ", "Ɛ", "Ɔ", "Ŋ", "Ɲ", "̃"] } },
+  { "slug": "bba", "checkedOn": "", "data": { "label": "Baatɔnum", "visible": true, "rightToLeft": false, "letters": ["ɛ", "ɔ", "Ɛ", "Ɔ", "́", "̀", "̃"] } }
 ]

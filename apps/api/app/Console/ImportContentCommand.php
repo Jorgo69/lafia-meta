@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Ajoute les contenus de départ qui manquent. Peut se relancer : rien d'existant n'est touché.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -12,6 +15,7 @@ declare(strict_types=1);
 namespace App\Console;
 
 use App\Modules\Content\Commands\ImportContent;
+use App\Modules\Content\Commands\ImportTranslations;
 use App\Modules\Content\Enums\ContentType;
 use App\Shared\Bus\Bus;
 use App\Shared\Exceptions\RuleBroken;
@@ -42,6 +46,13 @@ final class ImportContentCommand extends Command
 
                 return self::FAILURE;
             }
+        }
+
+        // Après les contenus : une traduction se pose sur un texte qui existe
+        foreach (glob(config('lafia.content_path').'/translations/*.json') ?: [] as $file) {
+            $language = basename($file, '.json');
+            $added = $bus->run(new ImportTranslations($language, json_decode((string) file_get_contents($file), true, flags: JSON_THROW_ON_ERROR)));
+            $this->line("traductions {$language} : {$added}");
         }
 
         return self::SUCCESS;

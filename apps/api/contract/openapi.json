@@ -504,6 +504,55 @@
         }
       }
     },
+    "/community/texts": {
+      "get": {
+        "summary": "Textes à traduire par les visiteurs",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français.",
+            "required": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TextsToHelp"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/proposals": {
+      "get": {
+        "summary": "Propositions des visiteurs",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Proposal"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/admin/laws": {
       "get": {
         "summary": "Lois repérées",
@@ -606,6 +655,10 @@
           "hint": {
             "type": "string",
             "description": "Quand l'appeler, en peu de mots."
+          },
+          "original": {
+            "type": "string",
+            "description": "Nom français, à côté d'une traduction pas encore relue."
           }
         },
         "required": [
@@ -735,11 +788,30 @@
                   ],
                   "additionalProperties": false
                 }
+              },
+              "original": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "title"
+                  ],
+                  "additionalProperties": false
+                }
               }
             },
             "required": [
               "title",
-              "steps"
+              "steps",
+              "original"
             ],
             "additionalProperties": false,
             "description": "Quoi dire au téléphone."
@@ -759,6 +831,37 @@
         "additionalProperties": false,
         "description": "Tout ce qu'il faut pour demander de l'aide."
       },
+      "SiteLanguage": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "rightToLeft": {
+            "type": "boolean"
+          },
+          "progress": {
+            "type": "number",
+            "description": "Part des textes traduits, de 0 à 100."
+          },
+          "reviewed": {
+            "type": "boolean",
+            "description": "Tout est traduit et relu par l'équipe."
+          }
+        },
+        "required": [
+          "value",
+          "label",
+          "rightToLeft",
+          "progress",
+          "reviewed"
+        ],
+        "additionalProperties": false,
+        "description": "Langue proposée, même pas finie : le français comble les trous."
+      },
       "Site": {
         "type": "object",
         "properties": {
@@ -771,29 +874,20 @@
               "$ref": "#/components/schemas/NavEntry"
             }
           },
+          "community": {
+            "type": "boolean",
+            "description": "Les visiteurs peuvent proposer et corriger."
+          },
           "languages": {
             "type": "array",
             "items": {
-              "type": "object",
-              "properties": {
-                "value": {
-                  "type": "string"
-                },
-                "label": {
-                  "type": "string"
-                }
-              },
-              "required": [
-                "value",
-                "label"
-              ],
-              "additionalProperties": false
+              "$ref": "#/components/schemas/SiteLanguage"
             },
             "description": "Langues visibles ; la première est celle de l'original."
           },
           "language": {
             "type": "string",
-            "description": "Langue réellement servie : l'original tant que la traduction manque."
+            "description": "Langue réellement servie : l'original tant que rien n'est traduit."
           },
           "emergency": {
             "$ref": "#/components/schemas/Emergency"
@@ -832,6 +926,7 @@
         "required": [
           "name",
           "menu",
+          "community",
           "languages",
           "language",
           "emergency",
@@ -1182,6 +1277,13 @@
             },
             "description": "Vide : la fiche s'écrit encore ; seuls les numéros utiles s'affichent."
           },
+          "original": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Block"
+            },
+            "description": "Les mêmes blocs en français, si la traduction n'est pas encore relue ; sinon vide."
+          },
           "numbers": {
             "type": "array",
             "items": {
@@ -1209,6 +1311,7 @@
           "illustration",
           "topic",
           "blocks",
+          "original",
           "numbers",
           "verified",
           "sensitive",
@@ -1802,6 +1905,23 @@
           },
           "linkText": {
             "type": "string"
+          },
+          "original": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "text"
+            ],
+            "additionalProperties": false,
+            "description": "Le conseil en français, si la traduction n'est pas encore relue."
           }
         },
         "required": [
@@ -1939,12 +2059,20 @@
             "items": {
               "$ref": "#/components/schemas/Block"
             }
+          },
+          "original": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Block"
+            },
+            "description": "Les mêmes blocs en français, si la traduction n'est pas encore relue ; sinon vide."
           }
         },
         "required": [
           "blocks",
           "checkedOn",
           "illustration",
+          "original",
           "title"
         ],
         "additionalProperties": false,
@@ -1980,6 +2108,97 @@
       "SearchEntry": {
         "$ref": "#/components/schemas/ChoiceOption",
         "description": "Page trouvable par la recherche ; `value` est son adresse."
+      },
+      "OpenProposal": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "confirmations": {
+            "type": "number",
+            "description": "Combien de personnes la trouvent juste."
+          }
+        },
+        "required": [
+          "id",
+          "text",
+          "confirmations"
+        ],
+        "additionalProperties": false,
+        "description": "Traduction proposée par quelqu'un, qui attend des avis."
+      },
+      "TextToHelp": {
+        "type": "object",
+        "properties": {
+          "entryId": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string",
+            "description": "Où se trouve ce texte (« Accueil, Grand titre »)."
+          },
+          "source": {
+            "type": "string"
+          },
+          "current": {
+            "type": "string",
+            "description": "Traduction montrée en ce moment ; vide : le français."
+          },
+          "proposals": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OpenProposal"
+            }
+          }
+        },
+        "required": [
+          "entryId",
+          "path",
+          "label",
+          "source",
+          "current",
+          "proposals"
+        ],
+        "additionalProperties": false,
+        "description": "Texte que la personne peut traduire ou confirmer."
+      },
+      "TextsToHelp": {
+        "type": "object",
+        "properties": {
+          "total": {
+            "type": "number",
+            "description": "Textes qui attendent encore dans cette langue."
+          },
+          "texts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TextToHelp"
+            },
+            "description": "Quelques-uns, les plus utiles d'abord."
+          }
+        },
+        "required": [
+          "total",
+          "texts"
+        ],
+        "additionalProperties": false
+      },
+      "CorrectionReason": {
+        "type": "string",
+        "enum": [
+          "wrongNumber",
+          "closed",
+          "mistake",
+          "translation",
+          "other"
+        ]
       },
       "Permission": {
         "type": "string",
@@ -2449,6 +2668,10 @@
           },
           "status": {
             "$ref": "#/components/schemas/TextStatus"
+          },
+          "shown": {
+            "type": "boolean",
+            "description": "Le site montre une traduction de ce texte, relue ou non."
           }
         },
         "required": [
@@ -2458,7 +2681,8 @@
           "label",
           "source",
           "text",
-          "status"
+          "status",
+          "shown"
         ],
         "additionalProperties": false
       },
@@ -2545,13 +2769,18 @@
           "laws": {
             "type": "number",
             "description": "Textes officiels qui attendent une décision."
+          },
+          "proposals": {
+            "type": "number",
+            "description": "Propositions de visiteurs que cette personne peut décider."
           }
         },
         "required": [
           "unconfirmed",
           "waiting",
           "languages",
-          "laws"
+          "laws",
+          "proposals"
         ],
         "additionalProperties": false
       },
@@ -2591,6 +2820,108 @@
           "foundAt"
         ],
         "additionalProperties": false
+      },
+      "Proposal": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "translation",
+              "correction"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "new",
+              "shown",
+              "accepted",
+              "refused"
+            ],
+            "description": "`shown` : déjà sur le site grâce aux confirmations."
+          },
+          "language": {
+            "type": "string",
+            "description": "Traduction : langue et texte français."
+          },
+          "source": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "page": {
+            "type": "string",
+            "description": "Correction : page et souci."
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "wrongNumber",
+              "closed",
+              "mistake",
+              "translation",
+              "other",
+              null
+            ]
+          },
+          "entry": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "id"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Contenu à corriger, quand la page en est un."
+          },
+          "confirmations": {
+            "type": "number"
+          },
+          "objections": {
+            "type": "number"
+          },
+          "createdAt": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "status",
+          "language",
+          "source",
+          "text",
+          "page",
+          "reason",
+          "entry",
+          "confirmations",
+          "objections",
+          "createdAt"
+        ],
+        "additionalProperties": false,
+        "description": "Proposition d'un visiteur : une traduction, ou une erreur signalée."
       },
       "Refusal": {
         "type": "object",

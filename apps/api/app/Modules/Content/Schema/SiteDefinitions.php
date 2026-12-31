@@ -5,6 +5,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Champs des droits, des pages et des réglages du site.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 declare(strict_types=1);
@@ -59,8 +62,8 @@ final class SiteDefinitions
             new Definition(T::More, self::PAGES, 'Plus', [Field::text('title', 'Titre'), Field::of(K::Illustration, 'illustration', 'Image'), Field::rows('groups', 'Groupes de liens', [Field::text('title', 'Titre'), Field::rows('links', 'Liens', self::service())])], single: true),
             new Definition(T::Page, self::PAGES, 'Pages d\'information', [Field::text('title', 'Titre'), Field::of(K::Illustration, 'illustration', 'Image'), Field::of(K::Blocks, 'blocks', 'Contenu')], confirmed: true),
 
-            new Definition(T::Settings, self::SITE, 'Nom et menu', [Field::name('name', 'Nom du site'), Field::rows('menu', 'Menu', [Field::text('label', 'Nom'), Field::of(K::Path, 'to', 'Page'), Field::of(K::Icon, 'icon', 'Icône')], 'Quatre entrées tiennent au téléphone')], single: true),
-            new Definition(T::Language, self::SITE, 'Langues', [Field::name('label', 'Nom, dans sa langue'), Field::of(K::Boolean, 'visible', 'Proposée aux visiteurs', required: false), Field::of(K::Lines, 'letters', 'Lettres et tons absents du clavier', 'Proposés en un appui pendant la traduction', required: false)], help: 'La première est celle de l\'original.'),
+            new Definition(T::Settings, self::SITE, 'Nom et menu', [Field::name('name', 'Nom du site'), Field::rows('menu', 'Menu', [Field::text('label', 'Nom'), Field::of(K::Path, 'to', 'Page'), Field::of(K::Icon, 'icon', 'Icône')], 'Quatre entrées tiennent au téléphone'), Field::of(K::Boolean, 'communityOpen', 'Les visiteurs peuvent aider', 'Proposer une traduction, signaler une erreur', required: false), Field::of(K::Boolean, 'communityShows', 'Montrer seule une traduction assez confirmée', 'Titres, menus et boutons seulement. Les secours, les droits et les codes attendent toujours l\'équipe', required: false)], single: true),
+            new Definition(T::Language, self::SITE, 'Langues', [Field::name('label', 'Nom, dans sa langue'), Field::of(K::Boolean, 'visible', 'Proposée aux visiteurs', 'Même incomplète : le français comble les trous', required: false), Field::of(K::Boolean, 'rightToLeft', 'S\'écrit de droite à gauche', 'Comme l\'arabe', required: false), Field::of(K::Lines, 'letters', 'Lettres et tons absents du clavier', 'Proposés en un appui pendant la traduction', required: false)], help: 'La première est celle de l\'original.'),
             new Definition(T::Texts, self::SITE, 'Textes des boutons et messages', [Field::of(K::Map, 'site', 'Textes du site', required: false), Field::of(K::Map, 'components', 'Boutons et messages communs', required: false)], single: true, help: 'Garde les mots entre accolades : {count} devient un nombre.'),
             new Definition(T::Theme, self::SITE, 'Couleurs', [Field::rows('colors', 'Couleurs changées', [Field::of(K::Choice, 'name', 'Couleur'), Field::of(K::Color, 'light', 'Clair'), Field::of(K::Color, 'dark', 'Sombre'), Field::of(K::Color, 'sun', 'Plein soleil')], 'Les autres gardent la valeur du design system', required: false)], single: true),
         ];

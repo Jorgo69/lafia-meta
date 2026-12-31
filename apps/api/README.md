@@ -22,6 +22,7 @@ Laravel 13, PHP 8.3. Elle garde les contenus, les sert au site, et reçoit l'adm
 | `app/Modules/Site` | Contenu public, prêt à afficher |
 | `app/Modules/Laws` | Veille du site officiel des lois |
 | `app/Modules/Team` | Personnes, rôles, connexion |
+| `app/Modules/Community` | Aide des visiteurs : proposer, confirmer, signaler |
 | `app/Shared` | Bus des commandes et refus communs |
 | `contract/` | `openapi.json`, écrit depuis les types du site (`npm run generate:contract -w @lafia/web`) ; `texts.json`, textes d'origine (`generate:texts`). Ne pas modifier à la main |
 | `database/content` | Contenus de départ, un fichier par nature |
