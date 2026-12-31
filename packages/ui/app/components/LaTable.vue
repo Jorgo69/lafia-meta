@@ -3,6 +3,9 @@
  @ Email: ibralejorgo@gmail.com
  @ Create Time: Jeudi 31 Décembre 2026 17:10
  @ Description: Tableau de l'admin : tri, choix de lignes, chargement, rien à montrer. Au téléphone, chaque ligne devient une carte, jamais un tableau qui défile de côté.
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts" generic="Row">
 import { IconSize } from '../enums/IconSize';
@@ -62,9 +65,9 @@ function openRow(row: Row, event: MouseEvent): void {
 
 <template>
   <div class="flex flex-col gap-item">
-    <div v-if="selectable && selected.length > 0" role="status" class="stroke-sun flex flex-wrap items-center gap-near rounded-lg bg-soft py-near pr-inner pl-near text-on-soft">
+    <div v-if="selectable && selected.length > 0" role="status" class="stroke-sun flex flex-wrap items-center gap-near rounded-lg bg-soft py-near pe-inner ps-near text-on-soft">
       <LaIconButton icon="x" size="sm" :label="texts.clearSelection" @click="selected = []" />
-      <p class="mr-auto font-bold">{{ fillText(texts.selected, { count: selected.length }) }}</p>
+      <p class="me-auto font-bold">{{ fillText(texts.selected, { count: selected.length }) }}</p>
       <slot name="bulk" />
     </div>
 
@@ -74,12 +77,12 @@ function openRow(row: Row, event: MouseEvent): void {
     <template v-else>
       <!-- Grand écran. Les deux formes existent dans la page, le CSS montre la bonne -->
       <div class="hidden overflow-hidden desktop:block" :class="SURFACE">
-        <table class="w-full border-collapse text-left">
+        <table class="w-full border-collapse text-start">
           <caption class="sr-only">{{ caption }}</caption>
           <thead class="border-b border-line text-support">
             <tr>
-              <td v-if="selectable" class="w-square pl-near"><LaCheckbox :model-value="allChosen" :partial="someChosen" :label="texts.selectAll" hide-label @update:model-value="toggleAll" /></td>
-              <th v-for="column in columns" :key="column.key" scope="col" :aria-sort="direction(column)" class="px-inner py-near font-bold" :class="{ 'text-right': column.numeric }">
+              <td v-if="selectable" class="w-square ps-near"><LaCheckbox :model-value="allChosen" :partial="someChosen" :label="texts.selectAll" hide-label @update:model-value="toggleAll" /></td>
+              <th v-for="column in columns" :key="column.key" scope="col" :aria-sort="direction(column)" class="px-inner py-near font-bold" :class="{ 'text-end': column.numeric }">
                 <button v-if="column.sortable" type="button" class="inline-flex min-h-touch items-center gap-near rounded-md font-bold outline-focus hov:underline foc:outline-halo foc:outline-solid" @click="sort = nextSort(sort, column.key)">
                   {{ column.label }}<LaIcon :name="SORT_ICONS[direction(column) ?? 'none']" :size="IconSize.Small" />
                 </button>
@@ -89,8 +92,8 @@ function openRow(row: Row, event: MouseEvent): void {
           </thead>
           <tbody class="divide-y divide-line">
             <tr v-for="row in rows" :key="rowKey(row)" class="transition-colors duration-fast" :class="{ 'cursor-pointer hov:bg-sunken': rowTo, 'bg-soft text-on-soft': selected.includes(rowKey(row)) }" @click="openRow(row, $event)">
-              <td v-if="selectable" class="pl-near"><LaCheckbox :model-value="selected.includes(rowKey(row))" :label="fillText(texts.selectRow, { name: name(row) })" hide-label @update:model-value="toggle(rowKey(row), $event)" /></td>
-              <td v-for="(column, index) in columns" :key="column.key" class="h-control px-inner py-near" :class="{ 'text-right tabular-nums': column.numeric, 'font-bold': index === 0 }">
+              <td v-if="selectable" class="ps-near"><LaCheckbox :model-value="selected.includes(rowKey(row))" :label="fillText(texts.selectRow, { name: name(row) })" hide-label @update:model-value="toggle(rowKey(row), $event)" /></td>
+              <td v-for="(column, index) in columns" :key="column.key" class="h-control px-inner py-near" :class="{ 'text-end tabular-nums': column.numeric, 'font-bold': index === 0 }">
                 <slot :name="`cell-${column.key}`" :row="row">
                   <LaAnchor v-if="index === 0 && rowTo" :to="rowTo(row)" class="rounded-sm outline-focus hov:underline foc:outline-halo foc:outline-solid">{{ column.value(row) }}</LaAnchor>
                   <template v-else>{{ column.value(row) }}</template>
@@ -109,7 +112,7 @@ function openRow(row: Row, event: MouseEvent): void {
           </button>
         </div>
         <ul role="list" :aria-label="caption" class="divide-y divide-line overflow-hidden" :class="SURFACE">
-          <li v-for="row in rows" :key="rowKey(row)" class="flex items-start gap-near py-near pr-inner" :class="[selectable ? 'pl-near' : 'pl-inner', { 'bg-soft text-on-soft': selected.includes(rowKey(row)) }]" @click="openRow(row, $event)">
+          <li v-for="row in rows" :key="rowKey(row)" class="flex items-start gap-near py-near pe-inner" :class="[selectable ? 'ps-near' : 'ps-inner', { 'bg-soft text-on-soft': selected.includes(rowKey(row)) }]" @click="openRow(row, $event)">
             <LaCheckbox v-if="selectable" :model-value="selected.includes(rowKey(row))" :label="fillText(texts.selectRow, { name: name(row) })" hide-label @update:model-value="toggle(rowKey(row), $event)" />
             <div class="min-w-0 flex-1">
               <LaAnchor v-if="rowTo" :to="rowTo(row)" class="flex min-h-square items-center py-near font-bold outline-focus foc:outline-halo foc:outline-solid">{{ name(row) }}</LaAnchor>
@@ -117,7 +120,7 @@ function openRow(row: Row, event: MouseEvent): void {
               <dl class="flex flex-col gap-near pb-near text-support">
                 <div v-for="column in others" :key="column.key" class="flex flex-wrap items-center justify-between gap-near">
                   <dt>{{ column.label }}</dt>
-                  <dd class="text-right font-bold"><slot :name="`cell-${column.key}`" :row="row">{{ column.value(row) }}</slot></dd>
+                  <dd class="text-end font-bold"><slot :name="`cell-${column.key}`" :row="row">{{ column.value(row) }}</slot></dd>
                 </div>
               </dl>
             </div>

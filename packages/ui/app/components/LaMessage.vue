@@ -3,6 +3,9 @@
  @ Email: ibralejorgo@gmail.com
  @ Create Time: Jeudi 31 Décembre 2026 16:30
  @ Description: Message court : réussite, à savoir, attention, erreur. Icône et texte disent la même chose que la couleur. Sert sous un bouton, en bandeau et dans LaToaster.
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { IconSize } from '../enums/IconSize';
@@ -40,6 +43,6 @@ const ICONS: Record<MessageTone, IconName> = {
       <div v-if="$slots.action" class="mt-near"><slot name="action" /></div>
     </div>
     <!-- Marges négatives : la croix garde ses 44 px sans grandir le message, au niveau de la première ligne -->
-    <div v-if="$slots.close" class="-my-near -mr-near"><slot name="close" /></div>
+    <div v-if="$slots.close" class="-my-near -me-near"><slot name="close" /></div>
   </div>
 </template>

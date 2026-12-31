@@ -3,6 +3,9 @@
  @ Email: ibralejorgo@gmail.com
  @ Create Time: Jeudi 31 Décembre 2026 17:10
  @ Description: Éditeur d'une fiche : ses blocs dans l'ordre. On les tire par la poignée ou on les monte, on les copie, on les retire (avec « Annuler »), un seul ouvert à la fois.
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { BlockKind } from '../enums/BlockKind';
@@ -96,7 +99,7 @@ function update(block: Block): void {
         <LaBadge v-if="!blockComplete(block)" class="self-start" :label="texts.incomplete" :tone="BadgeTone.Warning" icon="triangle-alert" />
         <LaBlockForm v-if="opened === block.id" :model-value="block" @update:model-value="update" />
         <div class="flex flex-wrap items-center gap-near">
-          <LaButton class="mr-auto max-tablet:w-full" size="sm" variant="secondary" :icon="opened === block.id ? 'check' : 'pencil'" :aria-expanded="opened === block.id" :aria-label="`${opened === block.id ? texts.fold : texts.edit} ${name(block)}`" @click="opened = opened === block.id ? '' : block.id">{{ opened === block.id ? texts.fold : texts.edit }}</LaButton>
+          <LaButton class="me-auto max-tablet:w-full" size="sm" variant="secondary" :icon="opened === block.id ? 'check' : 'pencil'" :aria-expanded="opened === block.id" :aria-label="`${opened === block.id ? texts.fold : texts.edit} ${name(block)}`" @click="opened = opened === block.id ? '' : block.id">{{ opened === block.id ? texts.fold : texts.edit }}</LaButton>
           <div class="flex gap-near max-tablet:w-full max-tablet:justify-between">
             <LaIconButton icon="arrow-up" size="sm" :label="`${texts.moveUp} ${name(block)}`" :disabled="index === 0" @click="moveAndFollow(index, index - 1, $event)" />
             <LaIconButton icon="arrow-down" size="sm" :label="`${texts.moveDown} ${name(block)}`" :disabled="index === blocks.length - 1" @click="moveAndFollow(index, index + 1, $event)" />
@@ -112,7 +115,7 @@ function update(block: Block): void {
     <LaSheet v-model:open="adding" :title="texts.addBlock">
       <ul role="list" class="grid gap-near tablet:grid-cols-2">
         <li v-for="kind in Object.values(BlockKind)" :key="kind">
-          <button type="button" class="stroke-surface flex size-full min-h-tall items-center gap-item rounded-lg p-near text-left outline-focus transition-colors duration-fast hov:bg-soft hov:text-on-soft foc:outline-halo foc:outline-solid press:bg-soft-press" @click="add(kind)">
+          <button type="button" class="stroke-surface flex size-full min-h-tall items-center gap-item rounded-lg p-near text-start outline-focus transition-colors duration-fast hov:bg-soft hov:text-on-soft foc:outline-halo foc:outline-solid press:bg-soft-press" @click="add(kind)">
             <LaIconTile :icon="ICONS[kind]" />
             <span><span class="block font-bold">{{ texts.blocks[kind].name }}</span><span class="mt-tight block text-support">{{ texts.blocks[kind].hint }}</span></span>
           </button>

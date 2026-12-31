@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 14:44 (lot 4 : tailles nommées)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { IconSize } from '../enums/IconSize';
@@ -68,7 +71,7 @@ function clear(): void {
 </script>
 
 <template>
-  <div :class="fieldClass({ invalid: field.invalid.value, disabled })" class="flex h-control items-center gap-near pr-tight pl-inner">
+  <div :class="fieldClass({ invalid: field.invalid.value, disabled })" class="flex h-control items-center gap-near pe-tight ps-inner">
     <LaIcon v-if="icon" :name="icon" :size="IconSize.Small" class="text-muted" />
     <input
       :id="field.id"

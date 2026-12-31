@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 17:30 (lot 4 : tailles nommées ; écrans, lot A)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { IconSize } from '../enums/IconSize';
@@ -74,7 +77,7 @@ function clear(): void {
 
 <template>
   <form role="search" class="relative" @submit.prevent="submit">
-    <div :class="fieldClass({ invalid: false, disabled: false })" class="flex h-finder items-center gap-near rounded-xl pr-near pl-inner">
+    <div :class="fieldClass({ invalid: false, disabled: false })" class="flex h-finder items-center gap-near rounded-xl pe-near ps-inner">
       <input
         :id="id"
         ref="input"

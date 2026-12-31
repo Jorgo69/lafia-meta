@@ -3,6 +3,9 @@
  @ Email: ibralejorgo@gmail.com
  @ Create Time: Jeudi 31 Décembre 2026 14:44
  @ Description: Encadré d'une fiche : ce que dit la loi, bon à savoir, attention, danger. Titre et icône suivent la nature.
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { NoteKind } from '../enums/NoteKind';
@@ -22,7 +25,7 @@ const face = computed(() => FACES[props.kind]);
 </script>
 
 <template>
-  <div class="flex items-start gap-item rounded-md border-l-edge p-inner" :class="NOTE[kind]">
+  <div class="flex items-start gap-item rounded-md border-s-edge p-inner" :class="NOTE[kind]">
     <LaIcon :name="face.icon" />
     <div class="min-w-0 flex-1">
       <component :is="`h${level}`" class="font-bold">{{ title || texts[face.text] }}</component>

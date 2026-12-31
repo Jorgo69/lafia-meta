@@ -6,6 +6,9 @@
  * @ Modified by: Ibra Le Jorgo
  * @ Email: ibralejorgo@gmail.com
  * @ Modified time: Jeudi 31 Décembre 2026 17:00 (lot 4 : tailles nommées ; lot 5 : retours et fenêtres ; lot 6 : navigation)
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 import { extendTailwindMerge, type ClassNameValue } from 'tailwind-merge';
@@ -28,7 +31,7 @@ const merge = extendTailwindMerge({
     // Sans ces noms, `border-frame` (épaisseur) passerait pour une couleur et effacerait la vraie
     classGroups: {
       'border-w': [{ border: ['hair', 'frame', 'edge'] }],
-      'border-w-l': [{ 'border-l': ['frame', 'edge'] }],
+      'border-w-s': [{ 'border-s': ['frame', 'edge'] }],
       'inset-ring-w': [{ 'inset-ring': ['frame'] }],
       'outline-w': [{ outline: ['halo'] }],
       'outline-offset': [{ 'outline-offset': ['halo'] }],

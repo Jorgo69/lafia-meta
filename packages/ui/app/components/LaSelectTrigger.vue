@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 14:44 (lot 4 : tailles nommées)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import type { ChoiceOption } from '../utils/choice-option';
@@ -29,7 +32,7 @@ const valueId = `${field.id}-value`;
     :aria-invalid="field.invalid.value || undefined"
     :disabled="disabled"
     :class="fieldClass({ invalid: field.invalid.value, disabled })"
-    class="flex min-h-control items-center gap-near px-inner py-near text-left"
+    class="flex min-h-control items-center gap-near px-inner py-near text-start"
   >
     <LaIcon v-if="option?.icon" :name="option.icon" />
     <span :id="valueId" class="min-w-0 flex-1" :class="{ 'text-muted': !option }">{{ option?.label ?? placeholder ?? texts.choose }}</span>

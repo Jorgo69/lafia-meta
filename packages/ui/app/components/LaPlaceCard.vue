@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 20:10 (écrans, lot D)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { BadgeTone } from '../enums/BadgeTone';
@@ -39,7 +42,7 @@ const texts = useUiTexts();
     </template>
     <template v-if="phones.length > 0 || mapTo" #actions>
       <!-- Le nom du lieu est lu avec l'action : dix boutons « Appeler » ne se distinguent pas à l'oreille -->
-      <LaButton v-for="phone in phones" :key="phone" :to="`tel:${phone.replace(/\s/g, '')}`" icon="phone" :size="ButtonSize.Small" :variant="ButtonVariant.Secondary"><template v-if="phones.length > 1"><span class="sr-only">{{ texts.call }} </span>{{ phone }}</template><template v-else>{{ texts.call }}</template><span class="sr-only"> {{ name }}</span></LaButton>
+      <LaButton v-for="phone in phones" :key="phone" :to="`tel:${phone.replace(/\s/g, '')}`" icon="phone" :size="ButtonSize.Small" :variant="ButtonVariant.Secondary"><template v-if="phones.length > 1"><span class="sr-only">{{ texts.call }} </span><bdi dir="ltr">{{ phone }}</bdi></template><template v-else>{{ texts.call }}</template><span class="sr-only"> {{ name }}</span></LaButton>
       <LaButton v-if="mapTo" :to="mapTo" icon="map-pin" :size="ButtonSize.Small" :variant="ButtonVariant.Secondary">{{ texts.goThere }}<span class="sr-only"> {{ name }}</span></LaButton>
     </template>
   </LaCard>

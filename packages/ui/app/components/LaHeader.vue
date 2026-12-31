@@ -3,6 +3,9 @@
  @ Email: ibralejorgo@gmail.com
  @ Create Time: Jeudi 31 Décembre 2026 17:00
  @ Description: En-tête indigo d'un écran : nom de la rubrique ou flèche de retour, actions, grand titre avec son image cousue. Bord à bord au téléphone, en carte sur grand écran.
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { ButtonVariant } from '../enums/ButtonVariant';
@@ -31,11 +34,11 @@ const goBack = useAppBack();
     <div v-if="back || name || $slots.actions" class="flex min-h-control items-center justify-between gap-near px-gutter">
       <LaIconButton v-if="back" icon="arrow-left" :label="texts.back" :variant="ButtonVariant.Brand" @click="goBack(back)" />
       <p v-if="name" class="min-w-0 flex-1 text-section font-bold desktop:hidden">{{ name }}</p>
-      <div v-if="$slots.actions" class="ml-auto flex items-center gap-near"><slot name="actions" /></div>
+      <div v-if="$slots.actions" class="ms-auto flex items-center gap-near"><slot name="actions" /></div>
     </div>
     <div v-if="title || illustration" class="mt-auto flex items-end justify-between gap-item px-gutter pt-item">
       <h1 v-if="title" class="min-w-0 flex-1 self-center pb-inner text-display font-bold desktop:text-display-lg">{{ title }}</h1>
-      <LaIllustration v-if="illustration" :name="illustration" on-brand class="ml-auto w-picture shrink-0 desktop:w-picture-lg" />
+      <LaIllustration v-if="illustration" :name="illustration" on-brand class="ms-auto w-picture shrink-0 desktop:w-picture-lg" />
     </div>
     <div v-if="$slots.default" class="relative px-gutter pb-stack text-ink"><slot /></div>
     <!-- Au téléphone, la page monte sur l'en-tête avec ses coins ronds -->

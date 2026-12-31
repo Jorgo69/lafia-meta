@@ -6,6 +6,9 @@
  * @ Modified by: Ibra Le Jorgo
  * @ Email: ibralejorgo@gmail.com
  * @ Modified time: Jeudi 31 Décembre 2026 14:44 (lot 4 : tailles nommées)
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -60,7 +63,7 @@ describe('aucune valeur en dur', () => {
 
   it('aucune classe chiffrée : seulement les noms de measures.css', () => {
     // Restent permis : zéro, un nombre de colonnes, un partage égal (flex-1), un quart de tour, un retournement
-    const allowed = /^-?(.*-0|(grid-cols|col-span)-\d|flex-1|rotate-90|scale-y-100)$/;
+    const allowed = /^-?(.*-0|(grid-cols|col-span)-\d|flex-1|rotate-90|scale-[xy]-100)$/;
     const offenders = drawn.flatMap((path) => (code(path).replace(/\sd="[^"]*"/g, '').match(/(?<![\w-])-?[a-z][a-z-]*-(\d[\d./]*|\[[^\]]*\d[^\]]*\])(?![\w-])/g) ?? [])
       .filter((name) => !allowed.test(name) && !(name in ICONS) && !(DRAWINGS.test(path) && name.startsWith('stroke-')))
       .map((name) => `${path} ${name}`));
@@ -86,8 +89,15 @@ describe('aucune valeur en dur', () => {
   });
 
   it('un écart ou une marge porte un des huit rôles, jamais une taille de bouton', () => {
-    const offenders = drawn.flatMap((path) => [...code(path).matchAll(/(?<![\w-])-?(?:gap|[mp][trblxy]?)-(?:[xy]-)?([a-z][a-z-]*)/g)]
+    const offenders = drawn.flatMap((path) => [...code(path).matchAll(/(?<![\w-])-?(?:gap|[mp][trblxyse]?)-(?:[xy]-)?([a-z][a-z-]*)/g)]
       .filter((match) => ![...ROLES, 'auto', 'px', 'safe', 'dock', 'gesture', 'status'].includes(match[1] ?? '')).map((match) => `${path} ${match[0]}`));
+
+    expect(offenders).toEqual([]);
+  });
+
+  it('aucun côté écrit « gauche » ou « droite » : l\'arabe se lit dans l\'autre sens', () => {
+    const offenders = drawn.flatMap((path) => (code(path).match(/(?<![\w-])-?(?:[mp][lr]|left|right|border-[lr]|rounded-[lr]|rounded-[tb][lr]|text-(?:left|right))(?:-[a-z0-9]+)*(?=[\s"'`])/g) ?? [])
+      .filter((name) => /^-?([mp][lr]|left|right|border-[lr]|rounded-)-|^text-/.test(name)).map((name) => `${path} ${name}`));
 
     expect(offenders).toEqual([]);
   });

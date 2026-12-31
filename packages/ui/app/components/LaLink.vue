@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 14:44 (lot 4 : tailles nommées)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { IconSize } from '../enums/IconSize';
@@ -19,6 +22,6 @@ const LOOK = 'rounded-sm font-bold text-link underline decoration-thin underline
 
 <template>
   <LaAnchor v-slot="{ kind }" :to="to" :class="linkKind(to) === 'unsafe' ? undefined : LOOK">
-    <slot /><template v-if="kind === 'external'"><LaIcon name="external-link" :size="IconSize.Small" class="ml-tight inline-block align-text-bottom" /><span class="sr-only"> ({{ texts.newTab }})</span></template>
+    <slot /><template v-if="kind === 'external'"><LaIcon name="external-link" :size="IconSize.Small" class="ms-tight inline-block align-text-bottom" /><span class="sr-only"> ({{ texts.newTab }})</span></template>
   </LaAnchor>
 </template>

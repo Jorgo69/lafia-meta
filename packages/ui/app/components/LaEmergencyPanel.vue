@@ -6,9 +6,12 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 17:55 (lot 6 : navigation ; écrans, lot A ; écrans, lot B)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
-defineProps<{ numbers: readonly { number: string; label: string; hint?: string }[] }>();
+defineProps<{ numbers: readonly { number: string; label: string; hint?: string; original?: string }[] }>();
 /** Sous les numéros : lien vers tous les autres. */
 defineSlots<{ default?: () => unknown }>();
 

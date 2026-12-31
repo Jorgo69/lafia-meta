@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 19:36 (lot F)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts" generic="T">
 const props = defineProps<{
@@ -33,7 +36,7 @@ const label = (index: number): string => fillText(texts.value.item, { name: prop
 
 <template>
   <div role="group" :aria-label="name" class="flex flex-col gap-item">
-    <div v-for="(item, index) in items" :key="index" class="flex flex-col gap-near border-l-frame border-line-strong pl-item">
+    <div v-for="(item, index) in items" :key="index" class="flex flex-col gap-near border-s-frame border-line-strong ps-item">
       <div class="flex flex-wrap items-center justify-between gap-near">
         <p class="font-bold">{{ label(index) }}</p>
         <div class="flex gap-near">

@@ -76,6 +76,7 @@ Les composants de Lafia. Les écrans n'utilisent que ceux-ci. Le dossier `ds/` c
 | `LaTopicCard.vue` | Carte d'un thème (police, maison, travail) : grande image cousue, pour choisir sans lire. | Ibra Le Jorgo | 31/12/2026 |
 | `LaTranslation.vue` | Un texte à traduire : l'original d'un côté, la traduction de l'autre, son état et sa validation. Dit quand l'original a changé. | Ibra Le Jorgo | 31/12/2026 |
 | `LaPage.vue` | Un écran, posé dans LaShell : en-tête, panneau à côté ou dessous, puis le contenu. C'est lui qui change ; le menu reste. | Ibra Le Jorgo | 31/12/2026 |
+| `LaOriginal.vue` | Texte d'origine posé sous une traduction pas encore relue : la personne compare et repère une erreur. | Ibra Le Jorgo | 31/12/2026 |
 
 ## Historique
 
@@ -88,6 +89,7 @@ Les composants de Lafia. Les écrans n'utilisent que ceux-ci. Le dossier `ds/` c
 - **31/12/2026** : ajustements pour les écrans du site (lot A).
 - **31/12/2026** : lot B des écrans (urgences).
 - **31/12/2026** : lot C des écrans (229 Citoyen, pompiers, transitions).
+- **31/12/2026** : sept langues et aide des visiteurs.
 
 ## Décisions
 

@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 20:10 (écrans, lot D)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { BadgeTone } from '../../enums/BadgeTone';
@@ -47,7 +50,7 @@ const kept = ref(false);
       <h3 class="mb-inner text-section font-bold">Carte de fiche, dans ses états</h3>
       <ul class="grid gap-x-item gap-y-stack tablet:grid-cols-2">
         <li v-for="state in STATES" :key="state.name" class="flex flex-col gap-near text-center text-caption text-muted">
-          <LaCard class="text-left" :data-force="state.force" title="Mon propriétaire veut me chasser" hint="Ce qu'il peut faire, et ce qu'il n'a pas le droit de faire" icon="key-round" :tint="Tint.Yellow" to="#fiche" :level="4" />{{ state.name }}
+          <LaCard class="text-start" :data-force="state.force" title="Mon propriétaire veut me chasser" hint="Ce qu'il peut faire, et ce qu'il n'a pas le droit de faire" icon="key-round" :tint="Tint.Yellow" to="#fiche" :level="4" />{{ state.name }}
         </li>
       </ul>
     </div>

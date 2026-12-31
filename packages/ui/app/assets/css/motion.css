@@ -3,6 +3,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 18:20
  * @ Description: Mouvement d'un écran à l'autre : on entre dans une page par la droite, on en sort vers la droite, le menu reste en place et son rond glisse. Navigateur trop ancien ou mouvements réduits : le changement est immédiat.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 /* Réglages du mouvement, tous ici. */
@@ -98,6 +101,14 @@
   }
 }
 
+/* Sens de lecture : la page suivante arrive du côté où l'on va. */
+:root {
+  --la-way: 1;
+}
+:root[dir='rtl'] {
+  --la-way: -1;
+}
+
 @keyframes la-leave {
   to {
     opacity: 0;
@@ -116,24 +127,24 @@
 }
 @keyframes la-away {
   to {
-    transform: translateX(100%);
+    transform: translateX(calc(100% * var(--la-way)));
   }
 }
 @keyframes la-return {
   from {
     opacity: var(--la-under-light);
-    transform: translateX(calc(-1 * var(--la-under-shift)));
+    transform: translateX(calc(-1 * var(--la-way) * var(--la-under-shift)));
   }
 }
 @keyframes la-over {
   from {
-    transform: translateX(100%);
+    transform: translateX(calc(100% * var(--la-way)));
   }
 }
 @keyframes la-under {
   to {
     opacity: var(--la-under-light);
-    transform: translateX(calc(-1 * var(--la-under-shift)));
+    transform: translateX(calc(-1 * var(--la-way) * var(--la-under-shift)));
   }
 }
 

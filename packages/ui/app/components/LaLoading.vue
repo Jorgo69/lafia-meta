@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 17:00 (lot 6 : navigation)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { LoadingKind } from '../enums/LoadingKind';
@@ -35,7 +38,7 @@ onBeforeUnmount(() => clearTimeout(timer));
     <div v-if="kind === LoadingKind.Rows" class="divide-y divide-line overflow-hidden" :class="SURFACE">
       <div v-for="index in count" :key="index" class="flex min-h-tall items-center gap-item px-inner py-item">
         <LaSkeleton block class="size-square" />
-        <div class="max-w-narrow flex-1"><LaSkeleton class="mr-part" /><LaSkeleton class="mt-tight text-support" /></div>
+        <div class="max-w-narrow flex-1"><LaSkeleton class="me-part" /><LaSkeleton class="mt-tight text-support" /></div>
       </div>
     </div>
 
@@ -53,7 +56,7 @@ onBeforeUnmount(() => clearTimeout(timer));
       <div class="flex flex-col gap-stack">
         <div v-for="index in count" :key="index" class="flex gap-item">
           <LaSkeleton block class="size-track rounded-full" />
-          <div class="max-w-narrow flex-1"><LaSkeleton class="mr-part" /><LaSkeleton class="mt-tight" /><LaSkeleton class="mr-group" /></div>
+          <div class="max-w-narrow flex-1"><LaSkeleton class="me-part" /><LaSkeleton class="mt-tight" /><LaSkeleton class="me-group" /></div>
         </div>
       </div>
     </div>

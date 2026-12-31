@@ -3,6 +3,9 @@
  @ Email: ibralejorgo@gmail.com
  @ Create Time: Jeudi 31 Décembre 2026 16:30
  @ Description: Affiche les messages de useToast : en bas au téléphone, dans le coin sur grand écran. Annoncés aux lecteurs d'écran, fermés d'un glissement. À poser une seule fois, à la racine.
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { ToastAction, ToastClose, ToastProvider, ToastRoot, ToastViewport } from 'reka-ui';
@@ -43,6 +46,6 @@ async function run(toast: Toast): Promise<void> {
         </template>
       </LaMessage>
     </ToastRoot>
-    <ToastViewport :label="texts.messages" class="pointer-events-none fixed inset-x-gutter bottom-message z-message flex flex-col gap-near outline-none tablet:left-auto tablet:w-full tablet:max-w-message" />
+    <ToastViewport :label="texts.messages" class="pointer-events-none fixed inset-x-gutter bottom-message z-message flex flex-col gap-near outline-none tablet:start-auto tablet:w-full tablet:max-w-message" />
   </ToastProvider>
 </template>

@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 18:20 (écrans, lot C)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import type { NavEntry } from '../utils/nav-entry';
@@ -23,13 +26,13 @@ const { active, onTap } = useNavigation(() => props.entries);
         <!-- Fond dessiné entrée par entrée ; le creux a la couleur de la page, aucun texte ne passe derrière le rond -->
         <span v-if="entry.to === active" aria-hidden="true" class="absolute inset-0 flex flex-col">
           <span class="flex h-notch-deep shrink-0">
-            <span class="-mr-px flex-1 bg-nav" />
+            <span class="-me-px flex-1 bg-nav" />
             <svg viewBox="0 0 88 40" preserveAspectRatio="none" class="h-full w-notch max-w-full bg-page fill-nav"><path d="M0 0H4C12 0 14 5 17 12C22 26 32 33 44 33C56 33 66 26 71 12C74 5 76 0 84 0H88V40H0Z" /></svg>
-            <span class="-ml-px flex-1 bg-nav" />
+            <span class="-ms-px flex-1 bg-nav" />
           </span>
           <span class="-mt-px flex-1 bg-nav" />
         </span>
-        <span v-else aria-hidden="true" class="absolute inset-0 -mx-px bg-nav group-first:rounded-tl-lg group-last:rounded-tr-lg" />
+        <span v-else aria-hidden="true" class="absolute inset-0 -mx-px bg-nav group-first:rounded-ss-lg group-last:rounded-se-lg" />
         <LaAnchor
           :to="entry.to"
           :aria-current="entry.to === active ? 'page' : undefined"

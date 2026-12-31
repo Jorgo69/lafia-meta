@@ -6,6 +6,9 @@
  @ Modified by: Ibra Le Jorgo
  @ Email: ibralejorgo@gmail.com
  @ Modified time: Jeudi 31 Décembre 2026 16:30 (lot 4 : tailles nommées ; lot 5 : retours et fenêtres)
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import { DialogClose, DialogContent, DialogOverlay, DialogPortal, DialogRoot, DialogTitle } from 'reka-ui';
@@ -32,7 +35,7 @@ const swipe = useSwipeClose(() => { open.value = false; });
           @pointercancel="swipe.onPointercancel"
         >
           <span data-handle aria-hidden="true" class="mx-auto mt-near block h-tight w-handle rounded-full bg-line-strong tablet:hidden" />
-          <div class="flex items-center justify-between gap-near py-near pr-near pl-inner">
+          <div class="flex items-center justify-between gap-near py-near pe-near ps-inner">
             <DialogTitle class="text-section font-bold">{{ title }}</DialogTitle>
             <DialogClose as-child><LaIconButton icon="x" :label="texts.close" /></DialogClose>
           </div>
