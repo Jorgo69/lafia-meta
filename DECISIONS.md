@@ -330,7 +330,7 @@ Format : date, decision, raison, alternatives ecartees.
 **Impact :** Module `Community` de l'API. Le telephone tire un code au hasard, l'API n'en garde qu'une empreinte ; ni nom, ni adresse IP. Une personne decidee peut voter plusieurs fois en effacant ses traces : c'est pourquoi rien de dangereux ne se publie par vote. L'admin peut fermer les propositions (`communityOpen`) ou la publication par vote (`communityShows`).
 
 ### [2026-12-31] Depot public, licence AGPL
-**Decision :** `lafia-meta` deviendra public sous AGPL-3.0. Les notes personnelles sortent du depot.
+**Decision :** `lafia-meta` est public sous AGPL-3.0, `dev` est la branche par defaut. `docs/docs.md` sort du depot, les fichiers de contexte restent.
 **Raison :** Un projet communautaire doit pouvoir se lire et se reprendre. L'AGPL oblige qui met une copie en ligne a publier ses changements.
 **Alternatives ecartees :** MIT (une copie fermee serait possible) ; rester prive.
-**Impact :** `LICENSE`, `CONTRIBUTING.md`. Historique relu : aucun secret. L'ouverture attend l'accord de Jorgo.
+**Impact :** `LICENSE`, `CONTRIBUTING.md`. Historique relu avant l'ouverture : aucun secret. Les failles se signalent en prive sur GitHub.
