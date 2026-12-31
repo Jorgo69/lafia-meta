@@ -16,7 +16,9 @@ Assemblent les composants La* de packages/ui. Rien n'est dessiné ici.
 | `TextsEditor.vue` | Boutons et messages du site : cherche une phrase, change-la. Vide, la phrase d'origine revient. | Ibra Le Jorgo | 31/12/2026 |
 | `ThemeEditor.vue` | Couleurs du site : en changer une, voir le résultat dans les trois modes, et être arrêté si un texte devient illisible. | Ibra Le Jorgo | 31/12/2026 |
 | `TranslationCard.vue` | Un texte à traduire, enregistré tout seul après une pause. « Valider » le montre sur le site. | Ibra Le Jorgo | 31/12/2026 |
+| `ProposalCard.vue` | Une proposition à décider : la traduction se corrige avant d'être acceptée. | Ibra Le Jorgo | 31/12/2026 |
 
 ## Historique
 
 - **31/12/2026** : création, lot F (application installable, API Laravel, admin, mise en ligne).
+- **31/12/2026** : sept langues et aide des visiteurs.

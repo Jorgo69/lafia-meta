@@ -3,12 +3,15 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Chaque écran de l'admin : accessible dans les trois modes, sans erreur, sans débordement, rien sous le menu.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:07 (langues)
  */
 
 import { expect, test } from '@playwright/test';
 import { open, violations } from '../../../packages/ui/e2e/open-page';
 
-const SCREENS = ['/', '/contenus', '/contenus/guide', '/contenus/emergency-number', '/contenus/home', '/contenus/theme', '/contenus/texts', '/contenus/tip/nouveau', '/traductions', '/traductions/fon', '/lois', '/plus', '/mot-de-passe', '/equipe', '/equipe/personnes/nouveau', '/equipe/roles/nouveau'];
+const SCREENS = ['/', '/contenus', '/contenus/guide', '/contenus/emergency-number', '/contenus/home', '/contenus/theme', '/contenus/texts', '/contenus/tip/nouveau', '/traductions', '/traductions/fon', '/traductions/ar', '/propositions', '/lois', '/plus', '/mot-de-passe', '/equipe', '/equipe/personnes/nouveau', '/equipe/roles/nouveau'];
 
 for (const path of SCREENS) {
   test(`${path} : accessible, sans erreur ni débordement`, async ({ page }) => {

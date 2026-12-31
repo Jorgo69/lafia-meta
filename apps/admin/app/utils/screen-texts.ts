@@ -3,6 +3,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Tous les textes des écrans de l'admin, à un seul endroit. Ceux des composants sont dans useAdminTexts.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 export const SCREEN = {
@@ -20,6 +23,7 @@ export const SCREEN = {
   home: {
     title: 'Bonjour {name}', nothing: 'Rien n\'attend. Tout est à jour.', drafts: 'Pas encore publié', of: '{count} sur {total}',
     unconfirmed: 'À confirmer', unconfirmedHint: 'Le site le dit aux visiteurs tant que ce n\'est pas fait.',
+    proposals: 'Propositions des visiteurs', proposalsHint: 'Traductions et erreurs signalées',
     laws: 'Nouvelles lois repérées', lawsHint: 'Garde celles qui changent la vie des gens',
   },
   entries: {
@@ -46,8 +50,14 @@ export const SCREEN = {
     remove: { action: 'Supprimer', title: 'Supprimer ce brouillon ?', text: 'Il n\'a jamais été publié. Il disparaît pour de bon.', done: 'C\'est supprimé' },
   },
   translations: {
-    validated: 'Validés', noLanguage: 'Aucune langue à traduire', noLanguageHint: 'Ajoute une langue dans Contenus, Langues.', help: 'Écris, c\'est enregistré tout seul. Une traduction se voit sur le site quand elle est validée.',
+    validated: 'Validés', noLanguage: 'Aucune langue à traduire', noLanguageHint: 'Ajoute une langue dans Contenus, Langues.', help: 'Écris, c\'est enregistré tout seul. Elle sort sur le site quand tu la valides, ou tout de suite avec « Montrer sans relecture ».', showNow: 'Montrer sans relecture', shownNow: 'Sur le site', visible: 'Visible sur le site',
     search: 'Chercher un texte', where: 'Où', everything: 'Partout', none: 'Aucun texte ici', states: { missing: 'Manquant', stale: 'À revoir', draft: 'Brouillon', valid: 'Validé' },
+  },
+  proposals: {
+    title: 'Propositions', help: 'Écrites par les visiteurs, sans compte. Une traduction acceptée remplace celle du site.', none: 'Rien n\'attend', noneHint: 'Les nouvelles propositions arrivent ici.',
+    states: { new: 'À décider', shown: 'Déjà sur le site', accepted: 'Acceptées', refused: 'Refusées' }, translation: 'Traduction en {language}', agreed: 'Pour : {count}', against: 'Contre : {count}', on: 'Page {page}',
+    reasons: { wrongNumber: 'Numéro ou code faux', closed: 'Lieu fermé ou disparu', mistake: 'Information fausse', translation: 'Mauvaise traduction', other: 'Autre chose' },
+    original: 'Texte d\'origine', version: 'Traduction, à corriger si besoin', accept: 'Accepter', accepted: 'Acceptée', refuse: 'Refuser', refused: 'Refusée', fixed: 'C\'est corrigé', open: 'Ouvrir la fiche', noNote: 'Sans explication.',
   },
   laws: {
     help: 'Chaque matin, Lafia lit la liste officielle du gouvernement. Rien ne sort sur le site sans toi.', none: 'Aucun texte ici', noneHint: 'Les nouveaux textes arrivent tout seuls.',

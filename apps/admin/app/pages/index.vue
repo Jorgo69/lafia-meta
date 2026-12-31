@@ -3,6 +3,9 @@
  @ Email: ibralejorgo@gmail.com
  @ Create Time: Jeudi 31 Décembre 2026 19:36
  @ Description: Accueil de l'admin : ce qui attend quelqu'un.
+ @ Modified by: Ibra Le Jorgo
+ @ Email: ibralejorgo@gmail.com
+ @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
 -->
 <script setup lang="ts">
 import type { Overview } from '#shared/types/admin';
@@ -13,7 +16,7 @@ const { data, waiting, failure, retry } = useResource<Overview>('overview');
 /** Réglages du site : cachés à qui n'a pas le droit de les changer. */
 const known = (list: Overview['waiting']) => list.filter((item) => types.some((type) => type.type === item.type));
 const drafts = computed(() => known(data.value?.waiting ?? []));
-const nothing = computed(() => data.value && drafts.value.length + data.value.unconfirmed.length + data.value.laws === 0);
+const nothing = computed(() => data.value && drafts.value.length + data.value.unconfirmed.length + data.value.laws + data.value.proposals === 0);
 </script>
 
 <template>
@@ -21,6 +24,9 @@ const nothing = computed(() => data.value && drafts.value.length + data.value.un
     <LaEmpty v-if="nothing" :title="SCREEN.home.nothing" :level="2" />
     <LaList v-if="data?.laws && can('laws')" :label="SCREEN.menu.laws">
       <LaRow :title="SCREEN.home.laws" :hint="SCREEN.home.lawsHint" icon="scale" to="/lois"><LaBadge :label="String(data.laws)" tone="info" /></LaRow>
+    </LaList>
+    <LaList v-if="data?.proposals" :label="SCREEN.proposals.title">
+      <LaRow :title="SCREEN.home.proposals" :hint="SCREEN.home.proposalsHint" icon="users" tint="yellow" to="/propositions"><LaBadge :label="String(data.proposals)" tone="info" /></LaRow>
     </LaList>
     <section v-if="drafts.length > 0" class="flex flex-col gap-inner">
       <h2 class="text-section font-bold">{{ SCREEN.home.drafts }}</h2>

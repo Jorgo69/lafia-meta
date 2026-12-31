@@ -3,6 +3,9 @@
  * @ Email: ibralejorgo@gmail.com
  * @ Create Time: Jeudi 31 Décembre 2026 19:36
  * @ Description: Forme de ce que l'API donne à l'admin. Le contrat en est tiré : Laravel est contrôlé dessus.
+ * @ Modified by: Ibra Le Jorgo
+ * @ Email: ibralejorgo@gmail.com
+ * @ Modified time: Jeudi 31 Décembre 2026 22:05 (langues)
  */
 
 /** Droits qu'un rôle peut donner. */
@@ -110,6 +113,8 @@ export interface TextToTranslate {
   source: string;
   text: string;
   status: TextStatus;
+  /** Le site montre une traduction de ce texte, relue ou non. */
+  shown: boolean;
 }
 
 export interface Overview {
@@ -118,6 +123,8 @@ export interface Overview {
   languages: { code: string; label: string; valid: number; total: number }[];
   /** Textes officiels qui attendent une décision. */
   laws: number;
+  /** Propositions de visiteurs que cette personne peut décider. */
+  proposals: number;
 }
 
 export interface LawAlert {
@@ -127,6 +134,26 @@ export interface LawAlert {
   url: string;
   status: 'new' | 'kept' | 'ignored';
   foundAt: string;
+}
+
+/** Proposition d'un visiteur : une traduction, ou une erreur signalée. */
+export interface Proposal {
+  id: string;
+  kind: 'translation' | 'correction';
+  /** `shown` : déjà sur le site grâce aux confirmations. */
+  status: 'new' | 'shown' | 'accepted' | 'refused';
+  /** Traduction : langue et texte français. */
+  language: string;
+  source: string;
+  text: string;
+  /** Correction : page et souci. */
+  page: string;
+  reason: 'wrongNumber' | 'closed' | 'mistake' | 'translation' | 'other' | null;
+  /** Contenu à corriger, quand la page en est un. */
+  entry: { type: string; id: string } | null;
+  confirmations: number;
+  objections: number;
+  createdAt: string;
 }
 
 /** Refus de l'API : un message, et les champs en cause (« blocks.0.title »). */
