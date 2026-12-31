@@ -1,6 +1,7 @@
 {
   "name": "lafia",
   "private": true,
+  "license": "AGPL-3.0-only",
   "description": "Lafia : espaces de travail npm du front. L'API Laravel est dans apps/api (Composer).",
   "workspaces": [
     "packages/*",

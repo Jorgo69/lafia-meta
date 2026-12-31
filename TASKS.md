@@ -27,7 +27,11 @@
 - [ ] Jorgo : creer son compte (`php artisan lafia:manager` dans `apps/api`), puis confirmer les numeros dans l'admin
 - [ ] Jorgo : choisir un serveur et un nom de domaine, puis suivre `deploy/README.md`
 - [ ] Faire relire les 20 fiches par un juriste (liste des points douteux : `docs/a-verifier-juriste.md`)
-- [ ] Traduire en fon dans l'admin (955 textes), puis enregistrer les voix
+- [x] Sept langues sur le site, arabe de droite a gauche, avancement affiche (31/12/2026)
+- [x] Aide des visiteurs : proposer, confirmer, signaler ; page Propositions dans l'admin (31/12/2026)
+- [ ] Faire relire l'anglais et l'arabe (complets, jamais relus)
+- [ ] Traduire en fon, yoruba, dendi et bariba (fon et yoruba : 4 % repris de l'ancienne app), puis enregistrer les voix
+- [ ] Rendre `lafia-meta` public : licence, guide et verification de l'historique prets ; accord de Jorgo attendu
 - [ ] Plus tard, admin : brouillon enregistre tout seul, prevenir aussi quand on change de page dans l'admin sans enregistrer
 - [ ] Numeros d'urgence : l'ARCEP publie sa liste officielle (PDF du 01/06/2026, arcep.bj/les-ressources-en-numerotation), identique a la notre pour les 10 numeros. Jorgo decide de retirer la mention
 - [ ] Codes USSD : a essayer un par un sur chaque reseau. *889# : la presse le donne a Celtiis Cash, l'ARCEP a Coris Bank. Retires : *612# (attribue a l'ASIN), *400# (absent de la liste ARCEP), et ceux qui demandaient le code secret
@@ -148,16 +152,19 @@
 
 ## Historique des sessions
 
+### Session 2026-12-31 (langues et aide des visiteurs)
+- Sept langues, arabe de droite a gauche, francais a cote tant que rien n'est relu. Module `Community`, ecrans `/plus/aider`, `/plus/traduire` et `/propositions` (admin).
+- Depot pret a devenir public : `LICENSE`, `CONTRIBUTING.md`, notes personnelles retirees.
+
 ### Session 2026-12-31 (relance web + PWA : design system)
 - `apps/web` : site public (Nuxt), contenu d'essai servi par `server/api/v1` en attendant Laravel. `apps/admin` et `apps/api` a venir.
 - `packages/ui` : couche Nuxt partagee, lots 1 a 7 valides. Catalogue sur `/design-system`, ecran d'essai sur `/essai`.
 - Aucune valeur en dur : mesures, couleurs, durees et textes nommes, tests qui refusent tout ecart.
 
 ### Session 2026-07-21 (sync multi-machine + i18n arabe + votes communautaires)
-- Creation repo Jorgo69/lafia-meta (prive) : versionne CLAUDE.md/TASKS.md/DECISIONS.md/PATTERNS.md/ERRORS.md/.claude/ a la racine Lafia/, pour continuite Linux <-> Mac (boulot)
+- Creation repo Jorgo69/lafia-meta : versionne les fichiers de suivi a la racine Lafia/, pour continuite Linux <-> Mac (boulot)
 - lafia-app : commit+push langue arabe (RTL, Noto Sans Arabic, 10 fichiers lang/ar/)
 - lafia-api : commit+push module vote/consensus sur propositions (Trust Score pondere, hash chain)
-- Voir .claude/session-log.md pour la procedure de setup sur une nouvelle machine
 
 ### Session 2026-05-17 (Android debug + fixes UX)
 - Fix critique DB Android : NativeServiceProvider override database.default → fix AppServiceProvider::booted()

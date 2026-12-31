@@ -1,7 +1,7 @@
 # Patterns de code du projet
 
 Bouts de code recurrents a reutiliser pour garder un style coherent.
-Claude consulte ce fichier avant d'ecrire du code qui ressemble a un pattern existant.
+A consulter avant d'ecrire du code qui ressemble a un pattern existant.
 
 ---
 

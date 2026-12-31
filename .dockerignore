@@ -1,6 +1,6 @@
 # Ce qui n'entre pas dans les images : ancien code, dépendances locales, secrets, bases
 .git
-.claude
+.c*
 docs
 lafia-app
 lafia-api

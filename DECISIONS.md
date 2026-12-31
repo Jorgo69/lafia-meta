@@ -219,7 +219,7 @@ Format : date, decision, raison, alternatives ecartees.
 **Decision :** Lancement francais + fon. Les langues se gerent dans l'admin (ajout, sens de lecture, etat masque/visible). Chaque texte et chaque audio a un etat par langue : manquant, brouillon, valide, a revoir. Repli sur le francais si la traduction manque. Les voix seront enregistrees plus tard, sans bloquer le lancement.
 **Raison :** Le contenu va evoluer en continu : une nouveaute doit pouvoir sortir sans attendre toutes les traductions.
 **Alternatives ecartees :** Fichiers de langue dans le code (chaque correction demande un deploiement), attendre toutes les langues avant de lancer.
-**Impact :** Les traductions existantes seront importees. Dendi et bariba restent masques (90 % encore en francais).
+**Impact :** Remplacee en partie le 31/12/2026 : voir « Sept langues, montrees avant relecture ».
 
 ### [2026-12-31] 229 Citoyen = maison des droits, lois et demarches
 **Decision :** La rubrique regroupe Mes droits (20 fiches) et les nouvelles lois en V1, demarches et ambassades en V2, signalements et personnes disparues en V3. Toutes les donnees sont reprises de zero : rien de l'ancienne app n'est importe sans verification.
@@ -316,3 +316,21 @@ Format : date, decision, raison, alternatives ecartees.
 **Raison :** Sans cela, le second enregistrement effacait le premier, et on pouvait confirmer un numero jamais lu.
 **Alternatives ecartees :** Verrouiller une fiche pendant qu'une personne l'ecrit (elle resterait bloquee si la page reste ouverte).
 **Impact :** `EditionGuard`. Le droit « equipe » reste complet : qui l'a peut se donner tous les autres. Ne le donner qu'a une personne de confiance.
+
+### [2026-12-31] Sept langues, montrees avant relecture
+**Decision :** Francais, fon, anglais, arabe, yoruba, dendi et bariba sont proposes des maintenant, avec leur avancement. Une traduction pas relue se montre avec une mention ; sur les urgences, les fiches et les conseils, le francais reste ecrit a cote. Ce qui manque s'affiche en francais. L'arabe retourne l'ecran.
+**Raison :** Demande de Jorgo : l'ancienne app montrait ses langues inachevees, et une langue cachee n'est jamais finie.
+**Alternatives ecartees :** Attendre 100 % (rien ne sortait) ; montrer une traduction pas relue seule (dangereux pour un geste d'urgence).
+**Impact :** Anglais et arabe sont complets mais ecrits sans relecteur : a faire relire. Un brouillon de l'admin ne se voit sur le site qu'apres « Valider » ou « Montrer sans relecture ». Textes de depart : `apps/api/database/content/translations/`.
+
+### [2026-12-31] Les visiteurs proposent, sans compte
+**Decision :** Chacun peut proposer une traduction, confirmer celle d'un autre ou signaler une erreur. Trois accords (moins les desaccords) montrent une traduction de menu, d'accueil ou de rubrique. Numeros, gestes, fiches, conseils et tout texte qui contient un chiffre attendent toujours l'equipe.
+**Raison :** Reprend l'idee communautaire du projet. Une erreur sur un menu gene ; une erreur sur un numero ou un droit met en danger.
+**Alternatives ecartees :** Comptes (frein, et donnees a proteger) ; tout publier par vote ; score de confiance par appareil (trop pour commencer).
+**Impact :** Module `Community` de l'API. Le telephone tire un code au hasard, l'API n'en garde qu'une empreinte ; ni nom, ni adresse IP. Une personne decidee peut voter plusieurs fois en effacant ses traces : c'est pourquoi rien de dangereux ne se publie par vote. L'admin peut fermer les propositions (`communityOpen`) ou la publication par vote (`communityShows`).
+
+### [2026-12-31] Depot public, licence AGPL
+**Decision :** `lafia-meta` deviendra public sous AGPL-3.0. Les notes personnelles sortent du depot.
+**Raison :** Un projet communautaire doit pouvoir se lire et se reprendre. L'AGPL oblige qui met une copie en ligne a publier ses changements.
+**Alternatives ecartees :** MIT (une copie fermee serait possible) ; rester prive.
+**Impact :** `LICENSE`, `CONTRIBUTING.md`. Historique relu : aucun secret. L'ouverture attend l'accord de Jorgo.
