@@ -1,0 +1,27 @@
+{
+  "name": "@lafia/admin",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Admin de Lafia : contenus, traductions, lois, équipe, réglages. Réservée à l'équipe.",
+  "scripts": {
+    "dev": "nuxi dev",
+    "dev:telephone": "nuxi dev --host 0.0.0.0",
+    "build": "nuxi build",
+    "preview": "PORT=${PORT:-3400} node .output/server/index.mjs",
+    "typecheck": "nuxi prepare && nuxi typecheck",
+    "test": "vitest run --maxWorkers=2",
+    "test:e2e": "playwright test --workers=2"
+  },
+  "dependencies": {
+    "@lafia/ui": "*",
+    "nuxt": "4.6.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@types/node": "24.10.0",
+    "typescript": "6.0.3",
+    "vitest": "5.0.5",
+    "vue-tsc": "3.3.13"
+  }
+}
