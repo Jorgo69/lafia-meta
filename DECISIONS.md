@@ -190,3 +190,129 @@ Format : date, decision, raison, alternatives ecartees.
 **Raison :** Lafia est deja l'app du quotidien beninois. Ajouter les signalements civiques renforce l'usage quotidien et la valeur sociale. Le systeme de Trust Score + consensus est deja pret pour ca.
 **Alternatives ecartees :** App separee (fragmente l'audience, un seul Trust Score est plus puissant).
 **Impact :** Nouveau module Citizen avec categories, photos, carte, meme pipeline Trust Score + consensus.
+
+### [2026-12-31] Pivot web : PWA Nuxt + API Laravel
+**Decision :** L'app mobile NativePHP est abandonnee pour le lancement. Front Nuxt (shadcn-vue / Reka UI) en PWA, API Laravel, contrats types de bout en bout (OpenAPI -> types TypeScript). Pas de compte visiteur. Design entierement refait.
+**Raison :** Partage par simple lien, mises a jour sans dependre des stores, typage fort des deux cotes.
+**Alternatives ecartees :** NativePHP (distribution et mises a jour), Blade + Alpine (moins adapte a une app hors-ligne).
+**Impact :** Coffre, Cercle de Confiance et biometrie sortent de la V1.
+
+### [2026-12-31] Admin entierement configurable
+**Decision :** Tout le contenu, les menus, pages, modules et le theme se gerent dans un admin type CMS, a base de blocs types. Roles des le premier jour (admin, redacteur, juriste, traducteur, moderateur).
+**Raison :** Corriger une information sensible immediatement, et pouvoir accueillir une equipe des le lendemain du lancement.
+**Alternatives ecartees :** Contenu en dur dans les seeders (chaque correction demande un deploiement).
+**Impact :** Seul un nouveau type de bloc demande du code.
+
+### [2026-12-31] Depot unique `lafia`
+**Decision :** Un seul depot public (`web`, `api`, `docs`), notes internes gardees privees. L'ancien `lafia-mobile` sera archive.
+**Raison :** Une evolution de l'API et son contrat front partent dans la meme PR.
+**Alternatives ecartees :** Trois depots relies par submodules (lourd pour une personne).
+**Impact :** Migration a faire au demarrage du code. Rien n'est encore modifie sur GitHub.
+
+### [2026-12-31] Veille des lois automatique, publication validee par un humain
+**Decision :** Un robot surveille chaque jour le SGG (controle par LEGIS). L'app annonce tout de suite le titre officiel et le lien PDF. Le texte issu de l'OCR et les fiches restent en brouillon jusqu'a validation humaine. Toute modification automatique, meme non sensible, laisse une alerte discrete dans l'admin.
+**Raison :** La plupart des PDF officiels sont des scans : une erreur d'OCR sur un delai ou un montant peut nuire a quelqu'un.
+**Alternatives ecartees :** Publication sans humain (risque d'erreur), API Laws.Africa payante (cout), traitement des 34 898 documents (inutile au depart).
+**Impact :** Base de depart : github.com/lexifina/benin-law pour les codes lisibles, a comparer au PDF officiel. OCR limite aux textes utiles aux fiches.
+
+### [2026-12-31] Langues configurables, voix plus tard
+**Decision :** Lancement francais + fon. Les langues se gerent dans l'admin (ajout, sens de lecture, etat masque/visible). Chaque texte et chaque audio a un etat par langue : manquant, brouillon, valide, a revoir. Repli sur le francais si la traduction manque. Les voix seront enregistrees plus tard, sans bloquer le lancement.
+**Raison :** Le contenu va evoluer en continu : une nouveaute doit pouvoir sortir sans attendre toutes les traductions.
+**Alternatives ecartees :** Fichiers de langue dans le code (chaque correction demande un deploiement), attendre toutes les langues avant de lancer.
+**Impact :** Les traductions existantes seront importees. Dendi et bariba restent masques (90 % encore en francais).
+
+### [2026-12-31] 229 Citoyen = maison des droits, lois et demarches
+**Decision :** La rubrique regroupe Mes droits (20 fiches) et les nouvelles lois en V1, demarches et ambassades en V2, signalements et personnes disparues en V3. Toutes les donnees sont reprises de zero : rien de l'ancienne app n'est importe sans verification.
+**Raison :** La page etait vide ; elle devient utile des le premier jour. Des numeros actuels sont faux d'apres la liste ARCEP de juin 2026 (SAMU 112 et non 136, police 116/117 et non 160).
+**Alternatives ecartees :** Garder la rubrique pour les seuls signalements (inutilisable avant la V3).
+**Impact :** Numeros d'urgence a confirmer aupres de l'ARCEP avant le lancement.
+
+### [2026-12-31] Direction visuelle validee
+**Decision :** Fusion des trois pistes : images cousues (Applique), organisation et recherche (Reponse directe), panneau SOS (Panneau). Indigo = Lafia, jaune = actif ou a toucher, rouge = urgence et abus. Barre du bas avec onglet actif dans une encoche. Grand ecran concu a part (menu a gauche, colonnes).
+**Raison :** Les visuels parlent a ceux qui lisent peu ; un role par piste evite le desordre.
+**Alternatives ecartees :** Photos 3D, effets de verre, fonds sombres par defaut (poids, lisibilite en plein soleil).
+**Impact :** Le design system se construit avant tout ecran, comme sur MetArt et Kiba.
+
+### [2026-12-31] Design system : bases validees (lot 1)
+**Decision :** Police unique Andika (400 et 700). Trois modes : clair, sombre, plein soleil. Couleurs nommees par role, icones Lucide, composants prefixes `La*`. Les pages n'utilisent que ces composants, visibles avec tous leurs etats sur `/design-system`. Construction en 7 lots, chacun valide en maquette avant le code.
+**Raison :** Andika couvre le fon et le yoruba, tons compris, et vise les lecteurs debutants. Un composant modifie change partout.
+**Alternatives ecartees :** Gabarito (il manque ɖ ɔ ɛ ẹ ọ ṣ), Inter (tons mal places), Noto Sans (valable, plus neutre).
+**Impact :** Les premieres maquettes, encore en Gabarito, seront refaites avec les composants.
+
+### [2026-12-31] Design system directement en code
+**Decision :** Fin des maquettes en artefacts. Les composants vivent dans `packages/ui` (couche Nuxt partagee par le site et l'admin) et se valident sur `/design-system`. Code de MetArt reutilisable, accord de Jorgo. Police : Andika reduite aux lettres africaines, renommee Lafia Sans (nom Andika reserve par la licence).
+**Raison :** Dessiner puis recoder faisait le travail deux fois, et une maquette ne se propage pas.
+**Alternatives ecartees :** Continuer en maquettes ; police servie par Google (lettres et tons dans des fichiers separes).
+**Impact :** Regles dans `docs/design/design-system.md`. Couleurs modifiables a un seul endroit : `packages/ui/app/tokens/color-tokens.ts`.
+
+### [2026-12-31] Aucune valeur en dur
+**Decision :** Un composant ne contient ni couleur, ni mesure chiffree, ni duree, ni texte. Tout est nomme par role : `color-tokens.ts`, `measures.css`, `behavior.ts`, `useUiTexts`. La grille chiffree de Tailwind est retiree et un test refuse tout ecart.
+**Raison :** Demande de Jorgo. Des espacements choisis un par un donnaient des ecrans irreguliers et « colles ».
+**Alternatives ecartees :** Garder la grille de Tailwind (`p-4`, `h-14`) avec une simple consigne : rien n'empeche l'oubli.
+**Impact :** Une mesure changee a un endroit change partout. Une nouvelle mesure se nomme d'abord dans `measures.css` et dans `cn.ts`.
+
+### [2026-12-31] Arborescence `apps/` et `packages/`, comme MetArt
+**Decision :** Le site va dans `apps/web`, l'admin dans `apps/admin`, l'API Laravel dans `apps/api`, le design system reste dans `packages/ui`. `lafia-app` et `lafia-api` ne bougent pas pour l'instant.
+**Raison :** Demande de Jorgo : meme rangement que MetArt. Precise la decision « Depot unique `lafia` » (web, api, docs a la racine).
+**Alternatives ecartees :** `web/` et `api/` a la racine.
+**Impact :** Espaces npm : `packages/*` et `apps/web`. Ports : site 3300, catalogue 3200 (MetArt occupe 3100).
+
+### [2026-12-31] La recherche reste dans le telephone
+**Decision :** Le mot cherche n'est ni envoye au serveur, ni ecrit dans l'adresse, ni garde. Le site charge la liste des pages et trie sur place.
+**Raison :** « viol » ou « mon mari me frappe » dans l'historique d'un telephone partage peut mettre quelqu'un en danger.
+**Alternatives ecartees :** `/recherche?q=...` (partageable, mais laisse une trace).
+**Impact :** Un resultat de recherche ne se partage pas ; la fiche, si.
+
+### [2026-12-31] Transitions entre ecrans par le navigateur
+**Decision :** Le menu vit dans le cadre (`layouts/default.vue`) et ne se refait plus a chaque ecran. Le passage d'un ecran a l'autre utilise les View Transitions du navigateur : la page glisse sur telephone, fond doux sur grand ecran, le rond du menu se deplace. Les contenus deja lus restent en memoire et les ecrans du menu sont prepares d'avance.
+**Raison :** Retour de Jorgo : le site etait dur et saccadait. Tout etait reconstruit a chaque appui, sans mouvement.
+**Alternatives ecartees :** Bibliotheque d'animation (poids en plus) ; transitions de Vue (deux pages dans le document a la fois).
+**Impact :** Regles dans `motion.css`. Navigateur trop ancien ou mouvements reduits : changement immediat. Un ecran utilise `SitePage`, jamais `LaShell`.
+
+### [2026-12-31] Numeros des pompiers par commune
+**Decision :** Les 26 centres (78 numeros) de l'ancienne application sont repris, affiches « a confirmer ».
+**Raison :** Demande de Jorgo. Ils viennent d'une publication du ministere, a l'origine du projet.
+**Alternatives ecartees :** Le 118 seul ; les numeros de cnsr.bj, differents et sans operateur.
+**Impact :** `apps/web/shared/utils/fire-stations.ts`, embarque dans le site. Verification a faire avant le lancement.
+
+### [2026-12-31] Confirmation des informations dans l'admin
+**Decision :** Chaque numero, centre de pompiers et code USSD porte une date de confirmation (`checkedOn`). Vide : le site affiche « a confirmer ». L'equipe la pose dans l'admin et la mention disparait.
+**Raison :** Demande de Jorgo, qui mene lui-meme les verifications (ARCEP, reseaux, ministere).
+**Alternatives ecartees :** Un seul oui/non pour toute la liste : un numero douteux bloquait les autres.
+**Impact :** Type `Checked` dans `apps/web/shared/types/content.ts`, a reprendre dans l'API et l'admin.
+
+### [2026-12-31] Services : ce que le site ne fait pas
+**Decision :** Aucun code USSD ne demande le code secret, un montant ou un destinataire : le site ecrit le code, la personne valide. L'annuaire ne dit jamais quelle pharmacie est ouverte ou de garde ; il renvoie vers la page de l'Ordre.
+**Raison :** Un code secret tape dans un site est un risque d'arnaque. Une garde fausse fait perdre du temps a un malade, et l'Ordre ne publie pas toutes les semaines.
+**Alternatives ecartees :** Formulaires guides de l'ancienne app ; reprise automatique des tours de garde.
+**Impact :** `server/fixtures/ussd.ts`, `server/fixtures/pharmacies/`. Sur iPhone, un code se copie : Safari refuse de le composer.
+
+### [2026-12-31] Fiches gardees et traces
+**Decision :** Les fiches gardees vivent dans la memoire du telephone, jamais sur le serveur. Une fiche sensible (violences, viol, enfant en danger, chantage) ne peut pas etre gardee. « Effacer mes traces » remet le telephone a zero.
+**Raison :** Un telephone se partage. Une liste qui contient « On me frappe a la maison » peut mettre la personne en danger.
+**Alternatives ecartees :** Garder avec un avertissement ; garder par un compte (la V1 n'en a pas).
+**Impact :** `useKeptGuides`, `useForget`. La page Vie privee decrit ce que fait le code : la relire a chaque changement (mesure d'audience, formulaire, hebergeur).
+
+### [2026-12-31] L'admin se dessine a partir du modele de l'API
+**Decision :** Chaque nature de contenu est decrite une fois, en PHP (`Modules/Content/Schema`). L'admin construit ses listes et ses formulaires a partir de cette description.
+**Raison :** Demande de Jorgo : tout configurable, rien en dur. Un champ de plus ne demande aucun ecran.
+**Alternatives ecartees :** Filament (autre design, autre langage d'ecran) ; un ecran ecrit a la main par nature.
+**Impact :** Ajouter un champ : `Schema/`, puis le type du site, puis `npm run generate:contract -w @lafia/web`.
+
+### [2026-12-31] Le site ne depend jamais de l'API pour repondre
+**Decision :** Le site lit l'API, sinon sa derniere bonne reponse, sinon une copie embarquee (`php artisan lafia:snapshot`).
+**Raison :** Une panne ne doit jamais cacher un numero d'urgence.
+**Alternatives ecartees :** Page d'erreur ; site entierement statique (une publication ne se verrait pas tout de suite).
+**Impact :** Une publication se voit en une minute. Lancer `lafia:snapshot` avant chaque nouvelle version.
+
+### [2026-12-31] Un seul serveur, SQLite, Docker
+**Decision :** Site, admin et API sur une machine. L'API n'a pas d'adresse publique. Base SQLite, copiee chaque matin.
+**Raison :** Une seule equipe ecrit, le site garde les reponses en memoire. Moins de pieces, moins de pannes, moins cher.
+**Alternatives ecartees :** PostgreSQL a part (possible plus tard, le code n'en depend pas) ; plusieurs hebergeurs.
+**Impact :** `deploy/`. Copier les sauvegardes hors du serveur.
+
+### [2026-12-31] Deux personnes sur le meme contenu
+**Decision :** Chaque contenu porte une empreinte (`edition`). L'admin la renvoie avec chaque action ; l'API refuse si le contenu a change entre-temps. Une traduction renvoie aussi le texte d'origine qu'elle traduit.
+**Raison :** Sans cela, le second enregistrement effacait le premier, et on pouvait confirmer un numero jamais lu.
+**Alternatives ecartees :** Verrouiller une fiche pendant qu'une personne l'ecrit (elle resterait bloquee si la page reste ouverte).
+**Impact :** `EditionGuard`. Le droit « equipe » reste complet : qui l'a peut se donner tous les autres. Ne le donner qu'a une personne de confiance.

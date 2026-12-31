@@ -2,6 +2,39 @@
 
 ## A faire
 
+### Relance web + PWA (en cours, depuis le 2026-12-31)
+- [x] Design system lot 1 : couleurs, police, formes, icones, illustrations (`packages/ui`)
+- [x] Design system lot 2 : boutons, boutons icones, audio, liens, SOS
+- [x] Tests sur WebKit (moteur de Safari, bureau et iPhone) : 20 sur 20 le 31/12/2026. Pour les relancer sur ce PC, installer avant : `sudo apt-get install libevent-2.1-7t64 libavif16`
+- [x] Lot 3 : champs, recherche, choix, filtres (valide le 31/12/2026)
+- [x] Lot 4 : cartes, listes, badges, etapes d'une fiche (valide le 31/12/2026)
+- [x] Lot 5 : chargement, vide, erreur, hors ligne, messages, fenetres (valide le 31/12/2026)
+- [ ] Essayer sur un vrai Android et un vrai iPhone : tirer un panneau, bouton Retour, retour du curseur apres fermeture (Safari)
+- [ ] Vraie ecoute de la voix dans la recherche (micro simule dans le catalogue)
+- [x] Lot 6 : barre du bas, menu a gauche, en-tete, cadre des ecrans (valide le 31/12/2026 ; essai sur `/essai`)
+- [x] Lot 7 : admin (tableaux, editeur de blocs, traductions) (valide le 31/12/2026 ; catalogue sur `/design-admin`)
+- [x] Ecrans, lot A : `apps/web`, socle, accueil, recherche, bouton SOS (valide le 31/12/2026 ; `npm run dev:web`, port 3300)
+- [x] Ecrans, lot B : urgences, tous les numeros, quoi dire au telephone (valide le 31/12/2026)
+- [x] Ecrans, lot C : 229 Citoyen (rubriques, fiches, nouvelles lois), pompiers par commune, transitions entre ecrans (valide le 31/12/2026 ; 3 fiches d'essai sur 20)
+- [x] Ecrans, lot D : codes USSD, pharmacies (177, annuaire), conseils (valide le 31/12/2026)
+- [x] Ecrans, lot E : Plus (langue, affichage, fiches gardees, effacer mes traces, a propos, vie privee, mentions legales) (valide le 31/12/2026)
+- [ ] Mentions legales : nom de l'editeur, contact, hebergeur a fournir par Jorgo avant le lancement ; faire relire la page Vie privee
+- [x] Ecrans, lot F : PWA (installation, hors ligne, partage avec image) (fait le 31/12/2026)
+- [x] API Laravel (`apps/api`) : contenus, traductions, confirmation, veille des lois, equipe et roles, copie de secours (fait le 31/12/2026)
+- [x] Admin (`apps/admin`, `npm run dev:admin`, port 3400) : tout se modifie, y compris couleurs, textes et menu (fait le 31/12/2026)
+- [x] 20 fiches de droits ecrites avec leurs sources officielles (fait le 31/12/2026) ; aucune n'est confirmee
+- [x] Mise en ligne preparee (`deploy/`, Docker) (31/12/2026)
+- [ ] Jorgo : creer son compte (`php artisan lafia:manager` dans `apps/api`), puis confirmer les numeros dans l'admin
+- [ ] Jorgo : choisir un serveur et un nom de domaine, puis suivre `deploy/README.md`
+- [ ] Faire relire les 20 fiches par un juriste (liste des points douteux : `docs/a-verifier-juriste.md`)
+- [ ] Traduire en fon dans l'admin (955 textes), puis enregistrer les voix
+- [ ] Plus tard, admin : brouillon enregistre tout seul, prevenir aussi quand on change de page dans l'admin sans enregistrer
+- [ ] Numeros d'urgence : l'ARCEP publie sa liste officielle (PDF du 01/06/2026, arcep.bj/les-ressources-en-numerotation), identique a la notre pour les 10 numeros. Jorgo decide de retirer la mention
+- [ ] Codes USSD : a essayer un par un sur chaque reseau. *889# : la presse le donne a Celtiis Cash, l'ARCEP a Coris Bank. Retires : *612# (attribue a l'ASIN), *400# (absent de la liste ARCEP), et ceux qui demandaient le code secret
+- [ ] Pharmacies : liste de l'Ordre encore incomplete (tours de garde du 23 au 29/11/2026). Completer avec les autres semaines. Les numeros de l'ancienne app ne sont pas repris, plusieurs semblent inventes
+- [x] Admin : chaque numero, code et pharmacie se modifie, porte sa source et une date de confirmation ; confirmer fait disparaitre la mention du site
+- [ ] Pompiers : les 26 centres et 78 numeros sont repris (liste publiee par le ministere, fournie par Jorgo). A verifier : Pobe et Bohicon ont le meme numero Celtiis, et cnsr.bj affiche d'autres numeros par commune
+
 ### App (prochaines etapes)
 - [ ] Enregistrer les vrais fichiers audio .mp3 (Fon, Dendi, FR simplifie)
 - [ ] Dockeriser lafia-api (Dockerfile + docker-compose)
@@ -114,6 +147,11 @@
 ---
 
 ## Historique des sessions
+
+### Session 2026-12-31 (relance web + PWA : design system)
+- `apps/web` : site public (Nuxt), contenu d'essai servi par `server/api/v1` en attendant Laravel. `apps/admin` et `apps/api` a venir.
+- `packages/ui` : couche Nuxt partagee, lots 1 a 7 valides. Catalogue sur `/design-system`, ecran d'essai sur `/essai`.
+- Aucune valeur en dur : mesures, couleurs, durees et textes nommes, tests qui refusent tout ecart.
 
 ### Session 2026-07-21 (sync multi-machine + i18n arabe + votes communautaires)
 - Creation repo Jorgo69/lafia-meta (prive) : versionne CLAUDE.md/TASKS.md/DECISIONS.md/PATTERNS.md/ERRORS.md/.claude/ a la racine Lafia/, pour continuite Linux <-> Mac (boulot)
