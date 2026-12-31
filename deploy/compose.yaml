@@ -1,0 +1,64 @@
+# @ Author: Ibra Le Jorgo
+# @ Email: ibralejorgo@gmail.com
+# @ Create Time: Jeudi 31 Décembre 2026 19:36
+# @ Description: Tout Lafia sur un seul serveur : porte d'entrée, site, admin, API, tâches du matin.
+name: lafia
+
+x-api: &api
+  build: { context: .., dockerfile: deploy/api.Dockerfile }
+  image: lafia-api
+  restart: unless-stopped
+  volumes: ['./data:/data']
+  environment: &api-env
+    APP_NAME: Lafia
+    APP_ENV: production
+    APP_DEBUG: 'false'
+    APP_KEY: ${APP_KEY:?Écris APP_KEY dans deploy/.env}
+    APP_URL: https://${ADMIN_DOMAIN:?Écris ADMIN_DOMAIN dans deploy/.env}
+    DB_CONNECTION: sqlite
+    DB_DATABASE: /data/lafia.sqlite
+    LAFIA_BACKUP_PATH: /data/sauvegardes
+    SESSION_DRIVER: database
+    SESSION_LIFETIME: '480'
+    SESSION_SECURE_COOKIE: 'true'
+    CACHE_STORE: database
+    QUEUE_CONNECTION: sync
+    LOG_CHANNEL: stderr
+    LOG_LEVEL: warning
+
+services:
+  door:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ['80:80', '443:443', '443:443/udp']
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?Écris SITE_DOMAIN dans deploy/.env}
+      ADMIN_DOMAIN: ${ADMIN_DOMAIN}
+    volumes: ['./Caddyfile:/etc/caddy/Caddyfile:ro', 'certificates:/data', 'door-settings:/config']
+
+  web:
+    build: { context: .., dockerfile: deploy/front.Dockerfile, target: web }
+    image: lafia-web
+    restart: unless-stopped
+    environment: { NUXT_API_ORIGIN: 'http://door:8080' }
+
+  admin:
+    build: { context: .., dockerfile: deploy/front.Dockerfile, target: admin }
+    image: lafia-admin
+    restart: unless-stopped
+    environment: { NUXT_API_ORIGIN: 'http://door:8080', NUXT_PUBLIC_SITE_URL: 'https://${SITE_DOMAIN}' }
+
+  api:
+    <<: *api
+    environment: { <<: *api-env, MIGRATE: '1' }
+    healthcheck: { test: ['CMD', 'php', 'artisan', 'migrate:status'], interval: 30s, timeout: 10s, start_period: 20s }
+
+  # Veille des lois et sauvegarde, chaque matin
+  tasks:
+    <<: *api
+    command: ['php', 'artisan', 'schedule:work']
+    depends_on: { api: { condition: service_healthy } }
+
+volumes:
+  certificates:
+  door-settings:

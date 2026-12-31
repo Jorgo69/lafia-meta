@@ -1,0 +1,33 @@
+# @ Author: Ibra Le Jorgo
+# @ Email: ibralejorgo@gmail.com
+# @ Create Time: Jeudi 31 Décembre 2026 19:36
+# @ Description: Porte d'entrée : https tout seul, le site et l'admin dehors, l'API seulement dedans.
+{
+	servers :8080 {
+		# Le site et l'admin disent l'adresse du visiteur : on les croit, ils sont dans le même réseau
+		trusted_proxies static private_ranges
+	}
+}
+
+{$SITE_DOMAIN} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy web:3000
+}
+
+{$ADMIN_DOMAIN} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy admin:3000
+}
+
+# Port jamais ouvert vers Internet (voir compose.yaml)
+http://:8080 {
+	rewrite * /index.php{uri}
+	reverse_proxy api:9000 {
+		transport fastcgi {
+			root /app/public
+			split .php
+		}
+	}
+}

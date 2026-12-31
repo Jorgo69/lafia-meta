@@ -1,0 +1,22 @@
+# Ce qui n'entre pas dans les images : ancien code, dépendances locales, secrets, bases
+.git
+.claude
+docs
+lafia-app
+lafia-api
+**/node_modules
+**/.nuxt
+**/.output
+**/test-results
+**/playwright-report
+**/.sessions
+**/.env
+apps/api/vendor
+apps/api/tests
+apps/api/storage/logs/*
+apps/api/storage/framework/cache/data/*
+apps/api/storage/framework/sessions/*
+apps/api/storage/framework/views/*
+apps/api/bootstrap/cache/*.php
+**/*.sqlite*
+deploy/data
