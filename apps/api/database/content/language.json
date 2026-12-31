@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "fr",
+    "checkedOn": "",
+    "data": {
+      "label": "Français",
+      "visible": true,
+      "letters": []
+    }
+  },
+  {
+    "slug": "fon",
+    "checkedOn": "",
+    "data": {
+      "label": "Fɔngbè",
+      "visible": true,
+      "letters": [
+        "ɖ",
+        "ɔ",
+        "ɛ",
+        "Ɖ",
+        "Ɔ",
+        "Ɛ",
+        "́",
+        "̀",
+        "̌",
+        "̂"
+      ]
+    }
+  }
+]

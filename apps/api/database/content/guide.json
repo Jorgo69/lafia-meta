@@ -1,0 +1,1944 @@
+[
+  {
+    "slug": "controle-route",
+    "checkedOn": "",
+    "data": {
+      "topic": "police-justice",
+      "title": "La police m'arrête sur la route",
+      "hint": "Contrôle, amende, papiers",
+      "icon": "shield",
+      "keywords": "contrôle routier policier gendarme papiers amende permis moto zem voiture casque",
+      "numbers": [
+        "117"
+      ],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire au contrôle",
+          "steps": [
+            {
+              "title": "Arrête-toi",
+              "text": "Range-toi sans danger. Coupe le moteur. Reste calme et poli."
+            },
+            {
+              "title": "Montre tes papiers",
+              "text": "Donne ce que l'agent demande : permis, carte grise, assurance, visite technique."
+            },
+            {
+              "title": "Demande la raison",
+              "text": "Si l'agent parle d'une faute, demande laquelle. Écoute sa réponse."
+            },
+            {
+              "title": "Demande un reçu",
+              "text": "Si tu paies une amende à l'agent, il doit te donner un reçu du carnet officiel."
+            },
+            {
+              "title": "Note tout",
+              "text": "Écris le lieu, l'heure et le nom de l'unité. Garde le reçu."
+            },
+            {
+              "title": "Ne donne pas de cadeau",
+              "text": "Ne propose jamais d'argent pour passer. C'est puni. Ne fuis pas non plus."
+            }
+          ]
+        },
+        {
+          "id": "papiers",
+          "kind": "note",
+          "note": "law",
+          "title": "Les papiers à montrer",
+          "text": "Le conducteur montre son permis, la carte grise et l'assurance valable. Il montre aussi la visite technique valable. Article 21. La loi accepte les papiers numériques qui peuvent être vérifiés en ligne. Un règlement doit dire comment. En attendant, garde aussi tes papiers sur toi."
+        },
+        {
+          "id": "a-savoir",
+          "kind": "facts",
+          "facts": [
+            {
+              "value": "50 km/h",
+              "label": "vitesse maximale normale en ville et au village. Un panneau peut dire autre chose. Article 24."
+            },
+            {
+              "value": "30 km/h",
+              "label": "maximum devant les écoles signalées. Article 24."
+            },
+            {
+              "value": "0,8 g/l",
+              "label": "à partir de ce taux d'alcool dans le sang, conduire est un délit. Article 117."
+            }
+          ]
+        },
+        {
+          "id": "amende",
+          "kind": "note",
+          "note": "law",
+          "title": "L'amende payée sur place",
+          "text": "Certaines petites fautes se règlent tout de suite. L'agent doit avoir un carnet de reçus officiel. Il écrit un procès-verbal, le papier qui décrit la faute. Il te donne un reçu dans tous les cas. Code de procédure pénale, article 414."
+        },
+        {
+          "id": "delits",
+          "kind": "note",
+          "note": "warning",
+          "title": "Les fautes graves",
+          "text": "Rouler sans permis, sans assurance ou sans visite technique valable est un délit. Fuir après un accident aussi. Un délit peut aller devant le tribunal. Article 117. Le conducteur et le passager d'une moto portent un casque. Article 13. Si on retire ton permis après un accident, demande le récépissé. Article 116."
+        },
+        {
+          "id": "source-route",
+          "kind": "source",
+          "title": "Code de la route",
+          "reference": "Loi n° 2026-18 du 10 novembre 2026, articles 13, 21, 24, 116 et 117",
+          "to": "https://sgg.gouv.bj/doc/loi-2026-18/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-cpp",
+          "kind": "source",
+          "title": "Code de procédure pénale",
+          "reference": "Loi n° 2012-15 du 18 mars 2013, articles 414 à 416",
+          "to": "https://sgg.gouv.bj/doc/loi-2012-15/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "garde-a-vue",
+    "checkedOn": "",
+    "data": {
+      "topic": "police-justice",
+      "title": "On m'emmène en garde à vue",
+      "hint": "Ce que tu peux demander",
+      "icon": "lock",
+      "keywords": "commissariat brigade cellule avocat prison arrestation",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Reste calme",
+              "text": "Ne résiste pas. Ne cours pas. Donne ton vrai nom."
+            },
+            {
+              "title": "Demande pourquoi",
+              "text": "La police doit te dire la raison de la garde à vue."
+            },
+            {
+              "title": "Retiens l'heure",
+              "text": "Le temps compte dès que tu n'es plus libre de partir."
+            },
+            {
+              "title": "Demande tes droits",
+              "text": "Demande un avocat, un médecin et un membre de ta famille."
+            },
+            {
+              "title": "Lis avant de signer",
+              "text": "Tu ne sais pas lire ? Demande qu'on te lise tout. Si ce n'est pas juste, dis-le."
+            }
+          ]
+        },
+        {
+          "id": "durees",
+          "kind": "facts",
+          "facts": [
+            {
+              "value": "48 heures",
+              "label": "au maximum. Ensuite on te libère, ou on te conduit devant le procureur, le magistrat qui dirige l'enquête. Article 61."
+            },
+            {
+              "value": "8 jours",
+              "label": "au total, jamais plus, même si le procureur prolonge. Constitution, article 18."
+            },
+            {
+              "value": "Enfant",
+              "label": "48 heures au maximum. Avant 13 ans, pas de garde à vue. La police prévient tout de suite les parents. Code de l'enfant, articles 248 et 249."
+            }
+          ]
+        },
+        {
+          "id": "droits",
+          "kind": "note",
+          "note": "law",
+          "title": "Tes droits",
+          "text": "La garde à vue, c'est quand la police te retient pour une enquête. La police doit te dire que tu peux avoir un avocat. Tu peux voir un médecin de ton choix. Tu peux prévenir ta famille et recevoir un proche. Code de procédure pénale, article 59."
+        },
+        {
+          "id": "violence",
+          "kind": "note",
+          "note": "danger",
+          "title": "Personne n'a le droit de te frapper",
+          "text": "La torture et les mauvais traitements sont interdits. Constitution, article 18. Si on te blesse, dis-le au procureur et à ton avocat. Ta famille peut demander au procureur qu'un médecin t'examine. Code de procédure pénale, article 63."
+        },
+        {
+          "id": "source-cpp",
+          "kind": "source",
+          "title": "Code de procédure pénale",
+          "reference": "Loi n° 2012-15 du 18 mars 2013, articles 58 à 64",
+          "to": "https://sgg.gouv.bj/doc/loi-2012-15/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-constitution",
+          "kind": "source",
+          "title": "Constitution du Bénin",
+          "reference": "Loi n° 90-32 du 11 décembre 1990, articles 17 à 19",
+          "to": "https://sgg.gouv.bj/doc/loi-90-32/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-enfant",
+          "kind": "source",
+          "title": "Code de l'enfant",
+          "reference": "Loi n° 2015-08 du 8 décembre 2015, articles 248 et 249",
+          "to": "https://sgg.gouv.bj/doc/loi-2015-08/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "agent-argent",
+    "checkedOn": "",
+    "data": {
+      "topic": "police-justice",
+      "title": "Un agent me demande de l'argent",
+      "hint": "Refuser, puis signaler",
+      "icon": "wallet",
+      "keywords": "corruption bakchich pot-de-vin policier douanier racket",
+      "numbers": [
+        "117"
+      ],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Reste calme",
+              "text": "Ne crie pas. Ta sécurité passe avant tout."
+            },
+            {
+              "title": "Demande le prix officiel",
+              "text": "Demande : « C'est pour quoi ? Est-ce que je reçois un reçu ? »"
+            },
+            {
+              "title": "Dis non poliment",
+              "text": "Sans reçu, dis que tu ne peux pas payer. Demande à voir le chef."
+            },
+            {
+              "title": "Note les faits",
+              "text": "Écris le lieu, l'heure, le service et la somme demandée. Garde les messages. Ne te mets pas en danger pour filmer."
+            },
+            {
+              "title": "Signale",
+              "text": "Appelle la police au 117, ou va voir le procureur au tribunal."
+            }
+          ]
+        },
+        {
+          "id": "loi-agent",
+          "kind": "note",
+          "note": "law",
+          "title": "C'est interdit à l'agent",
+          "text": "Un agent public ne peut pas demander un cadeau ou de l'argent pour faire son travail. Il risque 5 à 10 ans de prison et une amende. Code pénal, article 335."
+        },
+        {
+          "id": "loi-toi",
+          "kind": "note",
+          "note": "warning",
+          "title": "Toi aussi, tu risques une peine",
+          "text": "Celui qui donne ou propose de l'argent à un agent risque aussi 5 à 10 ans de prison. Code pénal, article 336. Tu as déjà payé ? Parle d'abord à un avocat."
+        },
+        {
+          "id": "ou-signaler",
+          "kind": "text",
+          "title": "Où signaler",
+          "text": "Tu peux signaler au commissariat ou au procureur. Le Haut-Commissariat à la prévention de la corruption existe toujours. Il transmet à la justice les faits qu'on lui signale. Le gouvernement a aussi ouvert le site denonciation.bj."
+        },
+        {
+          "id": "protection",
+          "kind": "note",
+          "note": "law",
+          "title": "Ton nom est protégé",
+          "text": "Un agent public qui donne ton nom ou ton adresse, contre la loi, est puni. Code pénal, article 375. Mais accuser quelqu'un en mentant est aussi puni. Article 621."
+        },
+        {
+          "id": "source-cp",
+          "kind": "source",
+          "title": "Code pénal",
+          "reference": "Loi n° 2018-16 du 28 décembre 2018, articles 335, 336, 375 et 621",
+          "to": "https://documentation-anbenin.org/files/original/2074/Loi_N_2018-16_du_28_decembre_2018001.pdf",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-hcpc",
+          "kind": "source",
+          "title": "Haut-Commissariat à la prévention de la corruption",
+          "reference": "Loi n° 2020-09 du 23 avril 2020, article 2, modifiée par la loi n° 2026-05 du 3 février 2026",
+          "to": "https://sgg.gouv.bj/doc/loi-2020-09/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "porter-plainte",
+    "checkedOn": "",
+    "data": {
+      "topic": "police-justice",
+      "title": "Je veux porter plainte",
+      "hint": "Où aller, quoi apporter",
+      "icon": "file-text",
+      "keywords": "tribunal procureur commissariat vol agression justice",
+      "numbers": [
+        "117",
+        "116"
+      ],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Mets-toi en sécurité",
+              "text": "En danger maintenant ? Appelle la police au 117. Blessé ? Va d'abord te soigner."
+            },
+            {
+              "title": "Prépare tes preuves",
+              "text": "Rassemble photos, messages, papiers et noms des témoins. Blessé ? Demande un certificat au médecin."
+            },
+            {
+              "title": "Va au commissariat",
+              "text": "Raconte les faits dans l'ordre : quand, où, qui, comment. Tu peux aussi écrire au procureur, au tribunal."
+            },
+            {
+              "title": "Relis avant de signer",
+              "text": "Fais corriger les erreurs. Tu ne lis pas ? Demande qu'on te lise tout."
+            },
+            {
+              "title": "Garde une trace",
+              "text": "Note la date, le nom du commissariat et le numéro du dossier, s'il y en a un."
+            }
+          ]
+        },
+        {
+          "id": "qui-recoit",
+          "kind": "note",
+          "note": "law",
+          "title": "Qui reçoit ta plainte",
+          "text": "Une plainte, c'est dire à la justice que tu es victime. Les officiers de police judiciaire reçoivent les plaintes. Article 19. Le procureur les reçoit aussi. Il décide de la suite. Article 38. Ces articles sont dans le code de procédure pénale."
+        },
+        {
+          "id": "delais",
+          "kind": "facts",
+          "facts": [
+            {
+              "value": "20 ans",
+              "label": "pour porter plainte pour un crime, comme un viol. Le délai part du jour où les faits sont découverts. Code de procédure pénale, article 8."
+            },
+            {
+              "value": "6 ans",
+              "label": "pour un délit, une faute moins grave qu'un crime. N'attends pas : les preuves se perdent."
+            },
+            {
+              "value": "1 an",
+              "label": "pour une petite infraction, appelée contravention"
+            }
+          ]
+        },
+        {
+          "id": "sans-suite",
+          "kind": "question",
+          "title": "Et si le procureur arrête le dossier ?",
+          "text": "Il doit t'informer que tu peux te constituer partie civile. Cela veut dire demander toi-même un juge et une réparation. Articles 38 et 90. Il faut payer une somme au greffe, sauf si tu obtiens l'aide juridique. Article 91. Demande conseil à un avocat."
+        },
+        {
+          "id": "oui-non",
+          "kind": "doDont",
+          "dos": [
+            "Dis la vérité, même si tu as oublié un détail.",
+            "Garde les originaux de tes papiers.",
+            "Viens avec une personne de confiance si tu as peur."
+          ],
+          "donts": [
+            "N'accuse pas quelqu'un en mentant. C'est puni. Code pénal, article 621.",
+            "Ne te venge pas toi-même.",
+            "Ne donne pas d'argent sans reçu."
+          ]
+        },
+        {
+          "id": "source-cpp",
+          "kind": "source",
+          "title": "Code de procédure pénale",
+          "reference": "Loi n° 2012-15 du 18 mars 2013, articles 19, 38, 90 et 91, modifiée par la loi n° 2025-06 du 2 juillet 2025",
+          "to": "https://sgg.gouv.bj/doc/loi-2012-15/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-delais",
+          "kind": "source",
+          "title": "Délais pour agir",
+          "reference": "Loi n° 2021-11 du 20 décembre 2021, article 4 (nouvel article 8 du code de procédure pénale)",
+          "to": "https://sgg.gouv.bj/doc/loi-2021-11/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "viol",
+    "checkedOn": "",
+    "data": {
+      "topic": "famille-violences",
+      "title": "J'ai été violée ou violé",
+      "hint": "Être soignée, être protégée",
+      "icon": "siren",
+      "keywords": "viol agression sexuelle attouchement hôpital certificat",
+      "numbers": [
+        "117",
+        "112",
+        "114",
+        "138"
+      ],
+      "sensitive": true,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "D'abord, prendre soin de toi",
+          "steps": [
+            {
+              "title": "Va en lieu sûr",
+              "text": "Rejoins une personne de confiance. En danger, appelle le 117. Blessé gravement, appelle le 112."
+            },
+            {
+              "title": "Va vite à l'hôpital",
+              "text": "Va-y tout de suite, même la nuit. Tu peux y aller avant la police. Dis que tu as besoin de soins après un viol."
+            },
+            {
+              "title": "Demande les traitements",
+              "text": "Demande le traitement contre le VIH, la contraception d'urgence et les soins contre les infections."
+            },
+            {
+              "title": "Garde les traces, si tu peux",
+              "text": "Avant l'examen, évite de te laver et de changer d'habits. Déjà lavé ou changé ? Va quand même à l'hôpital."
+            },
+            {
+              "title": "Demande un certificat",
+              "text": "Le médecin écrit ce qu'il voit. Garde une copie. Elle aide si tu portes plainte."
+            }
+          ]
+        },
+        {
+          "id": "delais-soins",
+          "kind": "facts",
+          "facts": [
+            {
+              "value": "72 heures",
+              "label": "au plus tard, soit 3 jours, pour commencer le traitement qui protège du VIH"
+            },
+            {
+              "value": "5 jours",
+              "label": "au plus tard pour la contraception d'urgence. Plus tôt, c'est mieux."
+            },
+            {
+              "value": "Après",
+              "label": "même plus tard, va te soigner. Il reste des soins utiles."
+            }
+          ]
+        },
+        {
+          "id": "pas-ta-faute",
+          "kind": "text",
+          "title": "Ce n'est pas ta faute",
+          "text": "Tu n'es pas responsable de ce qu'on t'a fait. Femme ou homme, tu as besoin de soins, et tu peux en demander. Tu peux parler à ton rythme. Tu peux décider plus tard pour la plainte. L'Institut national de la femme répond au 114. Pour un enfant, appelle le 138."
+        },
+        {
+          "id": "loi-viol",
+          "kind": "note",
+          "note": "law",
+          "title": "Ce que dit la loi",
+          "text": "Un acte de pénétration sexuelle sans ton accord est un viol. L'auteur risque 5 à 10 ans de prison, et plus dans les cas graves. Article 2 de la loi n° 2021-11. Être marié n'est pas une excuse. Loi n° 2011-26, article 3. Tu peux porter plainte pendant 20 ans. La justice doit protéger ton intimité. On te met face à l'auteur seulement si c'est vraiment nécessaire, et avec ton accord. Loi n° 2021-11, articles 4 et 5."
+        },
+        {
+          "id": "source-oms",
+          "kind": "source",
+          "title": "Soins après un viol",
+          "reference": "Organisation mondiale de la Santé, Prise en charge clinique des survivantes de viol et de violence exercée par un partenaire intime",
+          "to": "https://www.who.int/fr/publications-detail/9789240001411",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-2021",
+          "kind": "source",
+          "title": "Loi sur les infractions commises à raison du sexe",
+          "reference": "Loi n° 2021-11 du 20 décembre 2021, articles 2, 4 et 5",
+          "to": "https://sgg.gouv.bj/doc/loi-2021-11/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-2011",
+          "kind": "source",
+          "title": "Loi sur les violences faites aux femmes",
+          "reference": "Loi n° 2011-26 du 9 janvier 2012, article 3",
+          "to": "https://sgg.gouv.bj/doc/loi-2011-26/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "violences-maison",
+    "checkedOn": "",
+    "data": {
+      "topic": "famille-violences",
+      "title": "On me frappe à la maison",
+      "hint": "Se mettre à l'abri, se faire aider",
+      "icon": "house-heart",
+      "keywords": "violence conjugale mari femme coups battue battu conjoint",
+      "numbers": [
+        "117",
+        "114",
+        "112"
+      ],
+      "sensitive": true,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Mets-toi en sécurité",
+              "text": "Si tu peux, sors avec les enfants. Va chez une personne sûre. En danger, appelle le 117."
+            },
+            {
+              "title": "Fais-toi soigner",
+              "text": "Va au centre de santé, même si les blessures semblent petites. En urgence, appelle le 112."
+            },
+            {
+              "title": "Demande un certificat",
+              "text": "Demande au médecin d'écrire tes blessures et le nombre de jours où tu ne peux pas travailler."
+            },
+            {
+              "title": "Parle à quelqu'un",
+              "text": "Appelle l'Institut national de la femme au 114. Pour un enfant, appelle le 138."
+            },
+            {
+              "title": "Porte plainte si tu veux",
+              "text": "Va au commissariat ou écris au procureur. Une personne de confiance peut venir avec toi."
+            }
+          ]
+        },
+        {
+          "id": "pas-ta-faute",
+          "kind": "text",
+          "title": "Tu ne mérites pas ça",
+          "text": "La violence n'est pas ta faute. Tu as le droit de demander de l'aide, même plusieurs fois."
+        },
+        {
+          "id": "loi-coups",
+          "kind": "note",
+          "note": "law",
+          "title": "Frapper est puni par la loi",
+          "text": "C'est interdit, même à la maison. Les coups t'empêchent de travailler plus de 8 jours ? L'auteur risque 2 mois à 5 ans de prison. Il peut aussi payer une amende. Code pénal, article 509. Les coups moins graves sont aussi punis. Article 511. Pour les violences faites aux femmes, vivre ensemble rend la faute plus grave. Loi n° 2011-26, article 30."
+        },
+        {
+          "id": "logement",
+          "kind": "note",
+          "note": "law",
+          "title": "Pour une femme victime",
+          "text": "Les centres de promotion sociale doivent t'accueillir et t'aider. Article 18. Si vous vivez dans le même logement, tu as le droit d'y rester pour le moment. Article 20. Ces articles sont dans la loi n° 2011-26. Si rester est dangereux, pars d'abord."
+        },
+        {
+          "id": "sac",
+          "kind": "note",
+          "note": "tip",
+          "title": "Prépare un départ",
+          "text": "Mets tes papiers, un peu d'argent, tes médicaments et un habit dans un sac. Cache-le ou confie-le. Choisis un mot secret avec un proche. S'il l'entend, il appelle la police. Garde aussi des photos des blessures dans un endroit sûr. N'annonce pas ton départ si c'est dangereux."
+        },
+        {
+          "id": "source-cp",
+          "kind": "source",
+          "title": "Code pénal",
+          "reference": "Loi n° 2018-16 du 28 décembre 2018, articles 509 et 511",
+          "to": "https://documentation-anbenin.org/files/original/2074/Loi_N_2018-16_du_28_decembre_2018001.pdf",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-2011",
+          "kind": "source",
+          "title": "Loi sur les violences faites aux femmes",
+          "reference": "Loi n° 2011-26 du 9 janvier 2012, articles 18, 20 et 30",
+          "to": "https://sgg.gouv.bj/doc/loi-2011-26/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "enfant-danger",
+    "checkedOn": "",
+    "data": {
+      "topic": "famille-violences",
+      "title": "Un enfant est en danger",
+      "hint": "Qui prévenir tout de suite",
+      "icon": "baby",
+      "keywords": "maltraitance mineur vidomègon mariage forcé école",
+      "numbers": [
+        "138",
+        "160",
+        "117"
+      ],
+      "sensitive": true,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Danger immédiat",
+              "text": "Appelle la police au 117. Si l'enfant est blessé, appelle le 112."
+            },
+            {
+              "title": "Appelle le 138",
+              "text": "C'est la ligne d'aide aux enfants. L'appel est gratuit, jour et nuit. L'enfant peut appeler lui-même."
+            },
+            {
+              "title": "Écoute l'enfant",
+              "text": "Laisse-le parler. Dis-lui que ce n'est pas sa faute."
+            },
+            {
+              "title": "Informe les autorités",
+              "text": "Préviens la police, le chef de village ou le chef de quartier. La brigade des mineurs répond au 160."
+            },
+            {
+              "title": "Note les faits",
+              "text": "Écris ce que tu as vu, la date et le lieu. Garde les mots de l'enfant."
+            }
+          ]
+        },
+        {
+          "id": "devoir",
+          "kind": "note",
+          "note": "law",
+          "title": "Signaler est un devoir",
+          "text": "Tu connais un enfant maltraité, abandonné ou exploité ? Tu dois informer tout de suite le chef de village ou de quartier, ou la police. Code de l'enfant, article 41. Personne ne peut être jugé pour avoir signalé de bonne foi. Article 120."
+        },
+        {
+          "id": "coups",
+          "kind": "note",
+          "note": "law",
+          "title": "Frapper un enfant est grave",
+          "text": "Frapper un enfant ou le priver de nourriture ou de soins est un crime. L'auteur risque de 5 à 20 ans de prison, et plus si c'est un parent. La loi met à part les violences légères. Code pénal, article 515. Les coups sont interdits à l'école et en apprentissage. Code de l'enfant, article 119."
+        },
+        {
+          "id": "juge",
+          "kind": "text",
+          "title": "Le juge des enfants",
+          "text": "Ce juge peut protéger un enfant en danger. L'enfant peut lui écrire. Toute personne qui connaît la situation peut aussi lui écrire, au tribunal. Code de l'enfant, article 233."
+        },
+        {
+          "id": "oui-non",
+          "kind": "doDont",
+          "dos": [
+            "Crois l'enfant et reste calme.",
+            "Mets-le en lieu sûr si tu peux le faire sans danger.",
+            "Fais-le soigner."
+          ],
+          "donts": [
+            "Ne lui fais pas répéter son histoire sans cesse.",
+            "Ne promets pas de garder le secret.",
+            "Ne confronte pas l'auteur devant l'enfant."
+          ]
+        },
+        {
+          "id": "source-enfant",
+          "kind": "source",
+          "title": "Code de l'enfant",
+          "reference": "Loi n° 2015-08 du 8 décembre 2015, articles 41, 119, 120 et 233",
+          "to": "https://sgg.gouv.bj/doc/loi-2015-08/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-cp",
+          "kind": "source",
+          "title": "Code pénal",
+          "reference": "Loi n° 2018-16 du 28 décembre 2018, article 515",
+          "to": "https://documentation-anbenin.org/files/original/2074/Loi_N_2018-16_du_28_decembre_2018001.pdf",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "proche-disparu",
+    "checkedOn": "",
+    "data": {
+      "topic": "famille-violences",
+      "title": "Un proche a disparu",
+      "hint": "Les premières heures",
+      "icon": "user-search",
+      "keywords": "disparition perdu introuvable recherche enfant fugue",
+      "numbers": [
+        "117",
+        "160"
+      ],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire tout de suite",
+          "steps": [
+            {
+              "title": "Cherche vite autour de toi",
+              "text": "Appelle son téléphone, ses amis, son travail ou son école. Demande aux hôpitaux proches."
+            },
+            {
+              "title": "Va au commissariat",
+              "text": "N'attends pas, surtout pour un enfant, un malade ou une personne âgée. Tu peux appeler le 117."
+            },
+            {
+              "title": "Pour un enfant",
+              "text": "Appelle aussi la brigade des mineurs au 160, ou le 138."
+            },
+            {
+              "title": "Donne des détails",
+              "text": "Apporte une photo récente. Dis l'âge, la taille, les habits, le lieu et l'heure."
+            },
+            {
+              "title": "Garde une trace",
+              "text": "Note le nom du commissariat, la date et le nom de l'agent. Rappelle souvent."
+            }
+          ]
+        },
+        {
+          "id": "oui-non",
+          "kind": "doDont",
+          "dos": [
+            "Laisse une personne à la maison, au cas où il revient.",
+            "Garde ton téléphone chargé et allumé.",
+            "Préviens la police dès qu'il est retrouvé."
+          ],
+          "donts": [
+            "Ne paie pas quelqu'un qui dit savoir où il est. Parle d'abord à la police.",
+            "Ne publie pas ton adresse avec la photo.",
+            "Ne range pas ses affaires avant la police si tu crains un crime."
+          ]
+        },
+        {
+          "id": "enlevement",
+          "kind": "note",
+          "note": "law",
+          "title": "Un enfant enlevé",
+          "text": "Enlever un enfant est puni de 1 à 5 ans de prison et d'une amende. C'est vrai même si l'auteur est son père ou sa mère. La peine est bien plus lourde s'il y a une demande d'argent. Code de l'enfant, articles 387 et 388."
+        },
+        {
+          "id": "longue-absence",
+          "kind": "note",
+          "note": "law",
+          "title": "Si l'absence dure",
+          "text": "Après plus d'un an sans nouvelles, tu peux écrire au tribunal. Il lance une enquête. Il nomme aussi une personne pour garder les biens. Articles 19 à 21. Après dix ans sans nouvelles, on peut demander au tribunal de déclarer le décès. Article 25. Ces règles sont dans le code des personnes et de la famille."
+        },
+        {
+          "id": "danger-vie",
+          "kind": "question",
+          "title": "Et après un naufrage ou un accident ?",
+          "text": "Si sa vie était en danger et que le corps n'est pas retrouvé, la loi parle de disparu. Le tribunal peut alors déclarer le décès sans la règle des 10 ans. Demande au procureur. Articles 18, 26 et 27."
+        },
+        {
+          "id": "source-famille",
+          "kind": "source",
+          "title": "Code des personnes et de la famille",
+          "reference": "Loi n° 2002-07 du 24 août 2004, articles 18 à 30",
+          "to": "https://sgg.gouv.bj/doc/loi-2002-07/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-enfant",
+          "kind": "source",
+          "title": "Code de l'enfant",
+          "reference": "Loi n° 2015-08 du 8 décembre 2015, articles 387 et 388",
+          "to": "https://sgg.gouv.bj/doc/loi-2015-08/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "deces-heritage",
+    "checkedOn": "",
+    "data": {
+      "topic": "famille-violences",
+      "title": "Un parent est mort, l'héritage",
+      "hint": "Les papiers, le partage",
+      "icon": "scroll-text",
+      "keywords": "décès succession veuve orphelin héritier biens testament",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Déclare le décès",
+              "text": "Demande l'attestation de décès au centre de santé. Va au centre d'état civil dans les 15 jours."
+            },
+            {
+              "title": "Prends l'acte de décès",
+              "text": "Demande plusieurs copies. On te les demandera souvent."
+            },
+            {
+              "title": "Protège les biens",
+              "text": "Rassemble les papiers : parcelle, banque, moto, dettes. Fais une liste avec la famille."
+            },
+            {
+              "title": "Prouve qui hérite",
+              "text": "Un notaire ou le tribunal peut établir qui sont les héritiers. Au tribunal, il faut deux témoins."
+            },
+            {
+              "title": "Partagez ensemble",
+              "text": "Si tous les héritiers sont adultes et d'accord, faites un partage écrit. Sinon, va au tribunal."
+            }
+          ]
+        },
+        {
+          "id": "reperes",
+          "kind": "facts",
+          "facts": [
+            {
+              "value": "15 jours",
+              "label": "pour déclarer le décès. Faire les funérailles sans déclaration dans ce délai : 200 000 francs d'amende."
+            },
+            {
+              "value": "1/4",
+              "label": "de l'héritage pour l'époux ou l'épouse, s'il y a des enfants"
+            },
+            {
+              "value": "3 mois et 40 jours",
+              "label": "pour réfléchir. Avant, personne ne peut te forcer à choisir."
+            }
+          ]
+        },
+        {
+          "id": "enfants",
+          "kind": "note",
+          "note": "law",
+          "title": "Tous les enfants sont égaux",
+          "text": "Filles et garçons ont la même part. L'âge ne change rien. Les enfants nés hors mariage ont les mêmes droits, si le lien avec le parent est établi. Articles 619 et 620. Pour un enfant né d'un inceste, la règle est différente. Article 621. La coutume n'a pas force de loi pour l'héritage. Article 1030. Ces règles sont dans le code des personnes et de la famille."
+        },
+        {
+          "id": "epoux",
+          "kind": "note",
+          "note": "law",
+          "title": "L'époux, l'épouse et le testament",
+          "text": "Avec des enfants, sa part est un quart. Article 632. Sans enfants, mais avec d'autres parents du mort, c'est la moitié. Article 633. Dans le besoin, il ou elle peut demander une aide sur l'héritage. Il faut le faire dans l'année du décès. Article 631. En principe, il faut un mariage à la mairie. Article 126. Un testament ne peut pas tout donner à d'autres. Deux tiers restent réservés aux enfants, à l'époux et aux père et mère qui héritent. Articles 811 et 813."
+        },
+        {
+          "id": "dettes",
+          "kind": "question",
+          "title": "Et s'il y a des dettes ?",
+          "text": "Tu peux accepter ou refuser l'héritage. Article 640. Attention : vendre ta part ou agir en propriétaire peut valoir acceptation. Articles 648 et 649. Si tu crains des dettes, vois vite un notaire ou le greffe du tribunal. Cacher un bien te fait perdre ta part dessus. Article 774."
+        },
+        {
+          "id": "source-famille",
+          "kind": "source",
+          "title": "Code des personnes et de la famille",
+          "reference": "Loi n° 2002-07 du 24 août 2004, articles 126, 600, 619 à 621, 631 à 633, 640 à 649, 770 à 776, 811 à 813 et 1030",
+          "to": "https://sgg.gouv.bj/doc/loi-2002-07/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-etat-civil",
+          "kind": "source",
+          "title": "Déclaration du décès",
+          "reference": "Loi n° 2020-34 du 6 janvier 2021, articles 11, 12 et 31",
+          "to": "https://sgg.gouv.bj/doc/loi-2020-34/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "louer",
+    "checkedOn": "",
+    "data": {
+      "topic": "maison-terrain",
+      "title": "Je loue : avance et caution",
+      "hint": "Avant de payer et de signer",
+      "icon": "key-round",
+      "keywords": "loyer bail location chambre propriétaire locataire garantie",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Avant de payer",
+          "steps": [
+            {
+              "title": "Visite la maison",
+              "text": "Regarde le toit, l'eau, le courant et les toilettes. Va voir de jour."
+            },
+            {
+              "title": "Vérifie qui loue",
+              "text": "Demande son nom et sa pièce d'identité. Demande aux voisins si c'est bien le propriétaire."
+            },
+            {
+              "title": "Demande un contrat écrit",
+              "text": "Le contrat dit le loyer, la caution et la durée. Chacun garde un exemplaire signé."
+            },
+            {
+              "title": "Notez l'état de la maison",
+              "text": "Faites la liste des choses cassées, ensemble. Datez et signez. Prends des photos."
+            },
+            {
+              "title": "Paie contre un reçu",
+              "text": "Le reçu dit la somme, la date et pourquoi tu paies."
+            }
+          ]
+        },
+        {
+          "id": "chiffres",
+          "kind": "facts",
+          "facts": [
+            {
+              "value": "3 mois",
+              "label": "de loyer au plus pour la caution"
+            },
+            {
+              "value": "La moitié d'un mois",
+              "label": "de loyer au plus pour l'agent qui met seulement en contact"
+            },
+            {
+              "value": "2 %",
+              "label": "de hausse au plus par la clause de révision, sur le loyer annuel de départ"
+            }
+          ]
+        },
+        {
+          "id": "loi-caution",
+          "kind": "note",
+          "note": "law",
+          "title": "La caution",
+          "text": "La caution est l'argent gardé en garantie. Elle ne dépasse pas 3 mois de loyer. Article 57. Elle est remboursée à la fin du bail. Article 69. Elle peut servir à payer les dégâts et les loyers en retard. Article 70. Le propriétaire ne peut pas demander un supplément pendant le bail. Article 71."
+        },
+        {
+          "id": "loi-contrat",
+          "kind": "note",
+          "note": "law",
+          "title": "Le contrat et le loyer",
+          "text": "Le contrat de location est écrit et signé. Article 5. On note l'état de la maison à l'entrée et à la sortie. Article 11. Le loyer se paie chaque mois, contre un reçu. Article 66. Les grosses réparations, comme le toit, sont pour le propriétaire. Article 13."
+        },
+        {
+          "id": "avance",
+          "kind": "note",
+          "note": "tip",
+          "title": "On te demande une avance",
+          "text": "L'avance paie des mois de loyer. La caution est une garantie. Ce sont deux sommes différentes. Fais écrire chaque somme à part sur le reçu."
+        },
+        {
+          "id": "bons-gestes",
+          "kind": "doDont",
+          "dos": [
+            "Garde le contrat et tous les reçus.",
+            "Fais-toi lire le contrat si tu lis peu.",
+            "Rends les clés contre un papier signé."
+          ],
+          "donts": [
+            "Ne paie pas une maison que tu n'as pas visitée.",
+            "Ne donne pas d'argent sans reçu.",
+            "Ne sous-loue pas sans l'accord écrit du propriétaire."
+          ]
+        },
+        {
+          "id": "source-bail",
+          "kind": "source",
+          "title": "La loi sur la location",
+          "reference": "Loi n° 2022-30 du 20 décembre 2022, articles 5, 11, 13, 27, 43, 57, 66 et 68 à 71",
+          "to": "https://sgg.gouv.bj/doc/loi-2022-30/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "expulsion",
+    "checkedOn": "",
+    "data": {
+      "topic": "maison-terrain",
+      "title": "Le propriétaire veut me chasser",
+      "hint": "Ce qu'il doit respecter",
+      "icon": "house",
+      "keywords": "expulsion loyer locataire préavis dehors bail",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Reste calme",
+              "text": "Demande la raison. Demande un papier écrit. Note la date."
+            },
+            {
+              "title": "Rassemble tes preuves",
+              "text": "Contrat, reçus de loyer, messages et photos. Garde des copies ailleurs."
+            },
+            {
+              "title": "Si tu dois du loyer",
+              "text": "Parle vite avec le propriétaire. Paie ce que tu peux, contre un reçu."
+            },
+            {
+              "title": "Lis chaque papier",
+              "text": "Note le jour où tu le reçois. Si tu es convoqué au tribunal, vas-y avec tes preuves."
+            },
+            {
+              "title": "Demande de l'aide",
+              "text": "Va au tribunal de ta ville ou vois un avocat. Si on te menace ou te frappe, appelle la police au 117."
+            }
+          ]
+        },
+        {
+          "id": "loi-huissier",
+          "kind": "note",
+          "note": "law",
+          "title": "Qui peut te faire sortir",
+          "text": "Seul un huissier de justice peut expulser un locataire. L'huissier est un agent qui applique les décisions de justice. Le propriétaire ne peut pas le faire lui-même. Articles 77 et 78."
+        },
+        {
+          "id": "loi-loyer",
+          "kind": "note",
+          "note": "law",
+          "title": "Si le loyer n'est pas payé",
+          "text": "Le propriétaire doit d'abord te réclamer l'argent par écrit, ou par huissier. Article 75. Tu as un mois pour payer. Après, il peut aller devant le juge. C'est le tribunal qui peut ordonner l'expulsion. Article 76."
+        },
+        {
+          "id": "loi-reprise",
+          "kind": "note",
+          "note": "law",
+          "title": "S'il veut reprendre sa maison",
+          "text": "Il doit te prévenir 6 mois avant, par un acte d'huissier. L'acte dit la raison précise. Articles 83 et 85. Si tu as dû partir sans que ces règles soient respectées, il te doit au moins un an de loyer. Article 84."
+        },
+        {
+          "id": "vente",
+          "kind": "question",
+          "title": "La maison est vendue. Je dois partir ?",
+          "text": "Non, pas à cause de la vente. Ton contrat continue avec le nouveau propriétaire. Tes droits restent les mêmes. Article 47. Il doit te donner son nom et son adresse par écrit. Article 48."
+        },
+        {
+          "id": "bons-gestes",
+          "kind": "doDont",
+          "dos": [
+            "Continue à payer ton loyer contre un reçu.",
+            "Garde le papier de l'huissier.",
+            "Demande à un voisin d'être témoin."
+          ],
+          "donts": [
+            "Ne te bats pas.",
+            "Ne signe pas un papier que tu ne comprends pas.",
+            "Ne jette pas une convocation du tribunal."
+          ]
+        },
+        {
+          "id": "source-bail",
+          "kind": "source",
+          "title": "La loi sur la location",
+          "reference": "Loi n° 2022-30 du 20 décembre 2022, articles 47, 48, 75 à 78 et 83 à 85",
+          "to": "https://sgg.gouv.bj/doc/loi-2022-30/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "acheter-parcelle",
+    "checkedOn": "",
+    "data": {
+      "topic": "maison-terrain",
+      "title": "Je veux acheter une parcelle",
+      "hint": "Vérifier avant de payer",
+      "icon": "map",
+      "keywords": "terrain titre foncier notaire andf convention vente",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Avant de payer",
+          "steps": [
+            {
+              "title": "Va voir la parcelle",
+              "text": "Regarde les bornes. Parle aux voisins et au chef de quartier. Demande s'il y a un conflit."
+            },
+            {
+              "title": "Demande les papiers",
+              "text": "Demande la pièce d'identité du vendeur et ses papiers du terrain. Fais des copies."
+            },
+            {
+              "title": "Vérifie à l'ANDF",
+              "text": "L'ANDF est l'agence de l'État pour les terres. Demande à qui est la parcelle."
+            },
+            {
+              "title": "Va chez un notaire",
+              "text": "Le notaire est l'homme de loi qui écrit et garde les actes de vente."
+            },
+            {
+              "title": "Paie avec une preuve",
+              "text": "Paie seulement après les vérifications. Garde l'acte et chaque reçu."
+            },
+            {
+              "title": "Mets le terrain à ton nom",
+              "text": "Demande à l'ANDF comment avoir le titre foncier à ton nom."
+            }
+          ]
+        },
+        {
+          "id": "loi-titre",
+          "kind": "note",
+          "note": "law",
+          "title": "Le titre foncier",
+          "text": "Seul le titre foncier donne la pleine propriété. Sans ce titre, le vendeur a seulement des droits présumés. Ça veut dire que quelqu'un peut les contester. Article 112 nouveau."
+        },
+        {
+          "id": "loi-vente",
+          "kind": "note",
+          "note": "law",
+          "title": "Avant la vente",
+          "text": "Les droits du vendeur doivent être confirmés avant la vente. Sinon, le vendeur doit demander un certificat d'appartenance à l'ANDF. Ce papier vaut un an. Article 17. Pour un terrain aux droits confirmés, la vente passe par un notaire. Article 18."
+        },
+        {
+          "id": "faux-vendeur",
+          "kind": "note",
+          "note": "warning",
+          "title": "Attention aux faux vendeurs",
+          "text": "Vendre exprès un terrain qui n'est pas à soi est un délit. Celui qui accepte cette vente en le sachant est aussi en faute. Article 493. Près d'une frontière, la vente entre particuliers peut être interdite. Article 346-4. Demande d'abord à l'ANDF."
+        },
+        {
+          "id": "bons-gestes",
+          "kind": "doDont",
+          "dos": [
+            "Vérifie toi-même, même si tu connais le vendeur.",
+            "Si la terre est à une famille, demande l'accord écrit de tous.",
+            "Fais mesurer la parcelle par un géomètre agréé."
+          ],
+          "donts": [
+            "Ne paie pas le jour de la première visite.",
+            "Ne te contente pas d'une photo des papiers.",
+            "Ne construis pas avant d'avoir vérifié."
+          ]
+        },
+        {
+          "id": "source-2017",
+          "kind": "source",
+          "title": "Le code foncier, modifié en 2017",
+          "reference": "Loi n° 2017-15 du 10 août 2017, articles 112 nouveau, 346-1 à 346-4 et 516 nouveau",
+          "to": "https://sgg.gouv.bj/doc/loi-2017-15/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-2013",
+          "kind": "source",
+          "title": "Le code foncier",
+          "reference": "Loi n° 2013-01 du 14 août 2013, articles 17, 18, 189 et 493",
+          "to": "https://sgg.gouv.bj/doc/loi-2013-01/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "terrain-reclame",
+    "checkedOn": "",
+    "data": {
+      "topic": "maison-terrain",
+      "title": "Quelqu'un réclame mon terrain",
+      "hint": "Défendre ta parcelle",
+      "icon": "map-pin",
+      "keywords": "parcelle litige foncier double vente propriétaire",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Reste calme",
+              "text": "Ne te bats pas. Si on te menace, appelle la police au 117."
+            },
+            {
+              "title": "Demande ses preuves",
+              "text": "Demande son nom et ses papiers. Fais des copies ou des photos."
+            },
+            {
+              "title": "Rassemble tes papiers",
+              "text": "Titre foncier, convention de vente, reçus, avis d'impôt, plan. Note le nom des témoins."
+            },
+            {
+              "title": "Vérifie à l'ANDF",
+              "text": "L'ANDF est l'agence de l'État pour les terres. Demande ce que dit le registre."
+            },
+            {
+              "title": "Essayez de vous entendre",
+              "text": "Venez chacun avec un témoin. Faites écrire et signer l'accord."
+            },
+            {
+              "title": "Va devant le juge",
+              "text": "Si vous n'êtes pas d'accord, le juge décide. Un avocat ou un notaire peut te guider."
+            }
+          ]
+        },
+        {
+          "id": "loi-preuve",
+          "kind": "note",
+          "note": "law",
+          "title": "Ce qui prouve",
+          "text": "Le titre foncier est la preuve officielle. S'il y a deux titres sur le même terrain, le juge retient le plus ancien. Article 376 nouveau. Sans titre, d'autres preuves comptent : convention, avis d'impôt, témoins. Article 375 nouveau."
+        },
+        {
+          "id": "loi-dix-ans",
+          "kind": "note",
+          "note": "law",
+          "title": "Tu es là depuis longtemps",
+          "text": "Occuper un terrain pendant 10 ans, en paix et au vu de tous, peut te protéger. Articles 30 et 34. Cela ne marche pas pour un locataire ou un gardien. Article 32. Cela ne marche pas non plus sur les terres de l'État, ni si l'autre a un titre foncier. Article 38."
+        },
+        {
+          "id": "loi-juge",
+          "kind": "note",
+          "note": "law",
+          "title": "Quel juge",
+          "text": "Une cour spéciale à Cotonou juge les conflits de terrain de ces communes : Abomey-Calavi, Allada, Cotonou, Kpomassè, Ouidah, Porto-Novo, Sèmè-Podji et Tori-Bossito. Loi 2024-17, article 4 nouveau. Ailleurs, va au tribunal du lieu du terrain. Article 399 du code foncier. À la campagne, on essaie d'abord de s'entendre. Article 386."
+        },
+        {
+          "id": "bons-gestes",
+          "kind": "doDont",
+          "dos": [
+            "Garde les originaux en lieu sûr.",
+            "Va à chaque convocation.",
+            "Agis vite et note toutes les dates."
+          ],
+          "donts": [
+            "Ne casse rien sur le terrain.",
+            "Ne déplace pas les bornes.",
+            "Ne construis plus si le juge a bloqué le terrain.",
+            "Ne donne pas tes papiers originaux."
+          ]
+        },
+        {
+          "id": "source-code",
+          "kind": "source",
+          "title": "Le code foncier",
+          "reference": "Loi n° 2013-01 du 14 août 2013, modifiée par la loi n° 2017-15 du 10 août 2017, articles 30 à 38, 375, 376, 386 à 399, 406 et 498",
+          "to": "https://sgg.gouv.bj/doc/loi-2013-01/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-cour",
+          "kind": "source",
+          "title": "La cour des affaires foncières",
+          "reference": "Loi n° 2024-17 du 23 mai 2024 modifiant la loi n° 2022-16, articles 3 et 4 nouveaux",
+          "to": "https://faolex.fao.org/docs/pdf/ben229775.pdf",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "salaire-impaye",
+    "checkedOn": "",
+    "data": {
+      "topic": "travail",
+      "title": "Mon salaire n'est pas payé",
+      "hint": "Les étapes pour être payé",
+      "icon": "wallet",
+      "keywords": "paie patron employeur retard argent boulot",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Note ce qu'on te doit",
+              "text": "Écris les mois, les jours travaillés et la somme."
+            },
+            {
+              "title": "Garde tes preuves",
+              "text": "Contrat, bulletins de paie, messages, photos, noms des collègues."
+            },
+            {
+              "title": "Réclame par écrit",
+              "text": "Demande ton salaire par lettre ou message. Garde une copie et la date."
+            },
+            {
+              "title": "Va à l'inspection du travail",
+              "text": "Ce service de l'État vient avant le tribunal. L'inspecteur vous appelle tous les deux dans les 15 jours. Il cherche un accord. Code du travail, article 238."
+            },
+            {
+              "title": "Va au tribunal",
+              "text": "Si vous n'êtes pas d'accord, l'inspecteur fait un papier. Le tribunal peut alors juger."
+            }
+          ]
+        },
+        {
+          "id": "chiffres",
+          "kind": "facts",
+          "facts": [
+            {
+              "value": "8 jours",
+              "label": "au plus après la fin du mois, pour payer un salaire mensuel"
+            },
+            {
+              "value": "52 000 F",
+              "label": "le SMIG, salaire minimum depuis le 1er janvier 2023"
+            },
+            {
+              "value": "3 ans",
+              "label": "pour réclamer un salaire en justice"
+            }
+          ]
+        },
+        {
+          "id": "loi-paie",
+          "kind": "note",
+          "note": "law",
+          "title": "La paie",
+          "text": "Le salaire du mois est payé au plus tard 8 jours après la fin du mois. Si le contrat finit, il est payé tout de suite. Article 222. L'employeur ne peut pas te punir par une amende. Article 215. Aucun salaire ne doit être sous le SMIG. Article 210."
+        },
+        {
+          "id": "loi-preuve",
+          "kind": "note",
+          "note": "law",
+          "title": "Pas de contrat écrit",
+          "text": "Tu peux prouver ton travail par d'autres moyens, comme des messages ou des témoins. Loi 2017-05, article 6. Si l'employeur dit qu'il a payé, il doit montrer une preuve signée. Code du travail, articles 223 et 226."
+        },
+        {
+          "id": "bons-gestes",
+          "kind": "doDont",
+          "dos": [
+            "Agis vite, sans attendre des années.",
+            "Demande un bulletin à chaque paie.",
+            "Allez-y à plusieurs si vous êtes plusieurs."
+          ],
+          "donts": [
+            "Ne signe pas « reçu » si tu n'as rien reçu.",
+            "Ne prends pas les biens du patron pour te payer.",
+            "Ne pars pas sans demander conseil à l'inspection."
+          ]
+        },
+        {
+          "id": "source-code",
+          "kind": "source",
+          "title": "Les lois sur le travail",
+          "reference": "Loi n° 98-004 du 27 janvier 1998, articles 210, 215, 222 à 226 et 238 ; loi n° 2017-05 du 29 août 2017, articles 6 et 44",
+          "to": "https://sgg.gouv.bj/doc/loi-98-004/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-smig",
+          "kind": "source",
+          "title": "Le décret sur le SMIG",
+          "reference": "Décret n° 2022-692 du 7 décembre 2022, article 1er",
+          "to": "https://sgg.gouv.bj/doc/decret-2022-692/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "licenciement",
+    "checkedOn": "",
+    "data": {
+      "topic": "travail",
+      "title": "On me renvoie du travail",
+      "hint": "Ce qu'on te doit",
+      "icon": "briefcase",
+      "keywords": "licenciement renvoi patron contrat préavis chômage viré",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Demande la lettre",
+              "text": "L'employeur doit écrire sa décision et la raison. Note la date."
+            },
+            {
+              "title": "Donne ta version",
+              "text": "Dis ce qui s'est passé. Écris-le aussi et garde une copie."
+            },
+            {
+              "title": "Garde tes preuves",
+              "text": "Contrat, bulletins de paie, messages, noms des témoins."
+            },
+            {
+              "title": "Demande ce qui t'est dû",
+              "text": "Salaire, préavis, congés non pris et certificat de travail."
+            },
+            {
+              "title": "Va à l'inspection du travail",
+              "text": "Vas-y vite avec tes papiers. L'inspecteur cherche un accord. Sinon, le tribunal peut juger."
+            }
+          ]
+        },
+        {
+          "id": "loi-motif",
+          "kind": "note",
+          "note": "law",
+          "title": "Il faut une vraie raison",
+          "text": "Le renvoi doit avoir une raison valable. Elle est écrite dans la lettre. Tu dois pouvoir t'expliquer avant, sauf renvoi de plusieurs personnes pour raison économique. Article 28. En cas de conflit, c'est à l'employeur de prouver la raison. Article 30."
+        },
+        {
+          "id": "loi-preavis",
+          "kind": "note",
+          "note": "law",
+          "title": "Le préavis",
+          "text": "Le préavis est le temps entre l'annonce et le départ. Il est de 15 jours si tu es payé à l'heure. Il est d'un mois pour un employé ou un ouvrier. Il est de 3 mois pour un cadre ou un agent de maîtrise. Article 53 du code du travail. Si on te fait partir avant, on te paie ce temps, sauf faute très grave. Article 55. Tu as 2 jours libres payés par semaine pour chercher du travail. Article 54."
+        },
+        {
+          "id": "loi-argent",
+          "kind": "note",
+          "note": "law",
+          "title": "Si le renvoi est injuste",
+          "text": "Le tribunal peut te donner de 3 à 9 mois de salaire. Loi 2017-05, article 30. L'indemnité de licenciement est une autre somme, selon ta situation. Demande à l'inspecteur si tu y as droit. L'employeur te doit toujours un certificat de travail. Code du travail, article 62."
+        },
+        {
+          "id": "cas-special",
+          "kind": "question",
+          "title": "Je suis à l'essai ou en contrat avec une date de fin",
+          "text": "À l'essai, le contrat peut en général finir sans préavis. Loi 2017-05, article 10. Un contrat avec date de fin ne peut pas être coupé avant. Il y a trois exceptions : faute très grave, événement qu'on ne peut pas éviter, ou accord écrit. Article 37."
+        },
+        {
+          "id": "source-2017",
+          "kind": "source",
+          "title": "La loi sur l'embauche et le renvoi",
+          "reference": "Loi n° 2017-05 du 29 août 2017, articles 10, 28 à 31 et 37",
+          "to": "https://sgg.gouv.bj/doc/loi-2017-05/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-code",
+          "kind": "source",
+          "title": "Le code du travail",
+          "reference": "Loi n° 98-004 du 27 janvier 1998, articles 53 à 56, 62 et 238",
+          "to": "https://sgg.gouv.bj/doc/loi-98-004/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "enceinte-travail",
+    "checkedOn": "",
+    "data": {
+      "topic": "travail",
+      "title": "Je suis enceinte et je travaille",
+      "hint": "Congé et protection",
+      "icon": "baby",
+      "keywords": "grossesse maternité congé bébé patron employeur",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Va au centre de santé",
+              "text": "Fais suivre ta grossesse. Demande un certificat avec la date prévue de l'accouchement."
+            },
+            {
+              "title": "Préviens ton employeur",
+              "text": "Donne une copie du certificat. Garde l'original et note la date."
+            },
+            {
+              "title": "Prépare ton congé",
+              "text": "Fixe la date de départ avec l'employeur, par écrit."
+            },
+            {
+              "title": "Demande à la CNSS",
+              "text": "La CNSS est la caisse de sécurité sociale. Demande les papiers à donner."
+            },
+            {
+              "title": "Si le travail est trop dur",
+              "text": "Demande à l'inspecteur du travail qu'un médecin vérifie. Si c'est trop dur pour toi, on doit te donner un autre poste. Si ce n'est pas possible, le contrat finit avec une indemnité. Article 169."
+            },
+            {
+              "title": "En cas de problème",
+              "text": "Va vite à l'inspection du travail avec ton certificat et tes papiers."
+            }
+          ]
+        },
+        {
+          "id": "chiffres",
+          "kind": "facts",
+          "facts": [
+            {
+              "value": "6 semaines",
+              "label": "de congé avant la date prévue"
+            },
+            {
+              "value": "8 semaines",
+              "label": "de congé après l'accouchement"
+            },
+            {
+              "value": "1 heure",
+              "label": "par jour au plus pour allaiter, pendant 15 mois après la reprise"
+            }
+          ]
+        },
+        {
+          "id": "loi-conge",
+          "kind": "note",
+          "note": "law",
+          "title": "Le congé de maternité",
+          "text": "Tu as droit à 14 semaines. On peut ajouter 4 semaines si tu es malade à cause de la grossesse ou de l'accouchement. Tu gardes tout ton salaire. Code du travail, article 170. L'employeur te paie pendant le congé. La CNSS lui en rembourse une partie. Code de sécurité sociale, article 50."
+        },
+        {
+          "id": "loi-renvoi",
+          "kind": "note",
+          "note": "law",
+          "title": "On ne peut pas te renvoyer",
+          "text": "Pendant ton congé de maternité, aucun renvoi n'est permis. Quand ta grossesse se voit ou est constatée par un médecin, le renvoi est interdit. Il y a deux exceptions : une faute très grave sans lien avec la grossesse, ou un contrat impossible à garder. Article 171."
+        },
+        {
+          "id": "quinze-jours",
+          "kind": "note",
+          "note": "warning",
+          "title": "Il ne savait pas ? Fais vite",
+          "text": "Si on te renvoie sans savoir que tu es enceinte, tu as 15 jours. Donne la preuve de ta grossesse. Le renvoi est alors annulé, sauf les deux exceptions. Article 171. Si l'employeur refuse, va vite à l'inspection du travail."
+        },
+        {
+          "id": "source-code",
+          "kind": "source",
+          "title": "Le code du travail",
+          "reference": "Loi n° 98-004 du 27 janvier 1998, articles 169 à 173",
+          "to": "https://sgg.gouv.bj/doc/loi-98-004/",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-secu",
+          "kind": "source",
+          "title": "Le code de sécurité sociale",
+          "reference": "Loi n° 98-019 du 21 mars 2003, articles 49 et 50",
+          "to": "https://sgg.gouv.bj/doc/loi-98-019/",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "arnaque-mobile-money",
+    "checkedOn": "",
+    "data": {
+      "topic": "argent-arnaques",
+      "title": "On m'a volé par Mobile Money",
+      "hint": "Bloquer, puis signaler",
+      "icon": "message-square-warning",
+      "keywords": "arnaque momo mtn moov celtiis escroc code transfert",
+      "numbers": [
+        "117",
+        "131"
+      ],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire tout de suite",
+          "steps": [
+            {
+              "title": "Appelle ton opérateur",
+              "text": "Prends le numéro du service client dans l'application ou en agence. Demande de bloquer ton compte. Demande si l'argent peut être bloqué."
+            },
+            {
+              "title": "Change ton code secret",
+              "text": "Fais-le toi-même, sur ton téléphone. Ne dis ton code à personne."
+            },
+            {
+              "title": "Garde les preuves",
+              "text": "Garde les SMS, les numéros, les noms affichés, la date, l'heure et le montant. Fais des captures d'écran."
+            },
+            {
+              "title": "Porte plainte",
+              "text": "Va au commissariat. Tu peux aussi aller au CNIN. C'est le centre de l'État contre les arnaques par téléphone et internet."
+            },
+            {
+              "title": "Garde ton dossier",
+              "text": "Note le jour de ta plainte et le nom du service. Garde une copie de tout."
+            }
+          ]
+        },
+        {
+          "id": "faire-eviter",
+          "kind": "doDont",
+          "dos": [
+            "Rappelle toi-même ton opérateur, avec son numéro officiel.",
+            "Garde le téléphone et la carte SIM qui ont reçu les messages.",
+            "Préviens tes proches si on utilise ton nom."
+          ],
+          "donts": [
+            "Ne donne jamais ton code secret, même à quelqu'un qui dit être de l'opérateur.",
+            "N'envoie plus d'argent pour récupérer le premier.",
+            "N'efface aucun message."
+          ]
+        },
+        {
+          "id": "cnin",
+          "kind": "note",
+          "note": "tip",
+          "title": "Porter plainte au CNIN",
+          "text": "CNIN veut dire Centre national d'investigations numériques. Il a pris la suite de l'OCRC. Tu peux remplir le formulaire de plainte sur cnin.bj et joindre tes preuves. Il répond par email. Son bureau est à Cotonou, avenue Steinmetz, immeuble Yaya, en face d'Ecobank."
+        },
+        {
+          "id": "loi",
+          "kind": "note",
+          "note": "law",
+          "title": "Ce que dit la loi",
+          "text": "Prendre l'argent de quelqu'un par la ruse, avec un téléphone ou internet, est une escroquerie. La peine va de 2 à 7 ans de prison, avec une amende. Article 566 du code du numérique. Essayer sans réussir est puni pareil. Article 580."
+        },
+        {
+          "id": "faux-secours",
+          "kind": "note",
+          "note": "warning",
+          "title": "Attention aux faux sauveurs",
+          "text": "Des gens peuvent promettre de retrouver ton argent contre un paiement. Certains se font passer pour la police ou le CNIN. Ne paie pas. Vérifie sur cnin.bj ou au commissariat."
+        },
+        {
+          "id": "source-code",
+          "kind": "source",
+          "title": "Code du numérique",
+          "reference": "Loi n° 2017-20 du 20 avril 2018, articles 566 et 580",
+          "to": "https://sgg.gouv.bj/doc/loi-2017-20/download",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-cnin",
+          "kind": "source",
+          "title": "CNIN, déposer une plainte",
+          "reference": "Formulaire officiel du Centre national d'investigations numériques, créé par le décret n° 2023-599 du 29 novembre 2023",
+          "to": "https://cnin.bj/plainte",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "chantage-photos",
+    "checkedOn": "",
+    "data": {
+      "topic": "argent-arnaques",
+      "title": "On me menace avec mes photos",
+      "hint": "Ne pas payer, garder les preuves",
+      "icon": "message-square-warning",
+      "keywords": "chantage nudes sextorsion vidéo whatsapp facebook internet",
+      "numbers": [
+        "117",
+        "150"
+      ],
+      "sensitive": true,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire maintenant",
+          "steps": [
+            {
+              "title": "Respire, tu n'es pas seul",
+              "text": "La faute est à la personne qui menace. Tu peux demander de l'aide, même si tu as envoyé la photo toi-même."
+            },
+            {
+              "title": "Ne paie pas",
+              "text": "Payer n'arrête pas toujours les menaces. La personne peut demander encore."
+            },
+            {
+              "title": "Garde les preuves",
+              "text": "Fais des captures des menaces, du nom du compte, du numéro et des dates. Fais-le avant de bloquer."
+            },
+            {
+              "title": "Coupe le contact",
+              "text": "Ne réponds plus. Bloque la personne. Signale le compte dans l'application."
+            },
+            {
+              "title": "Parle à quelqu'un de confiance",
+              "text": "Un parent, un ami, une personne sûre. Cette personne peut t'accompagner."
+            },
+            {
+              "title": "Porte plainte",
+              "text": "Va au commissariat ou au CNIN, le centre de l'État contre les délits sur internet. Il a un formulaire sur cnin.bj."
+            }
+          ]
+        },
+        {
+          "id": "faire-eviter",
+          "kind": "doDont",
+          "dos": [
+            "Garde ton téléphone et les messages de menace.",
+            "Demande à tes proches de ne pas partager les photos.",
+            "Appelle le 117 si tu es en danger maintenant."
+          ],
+          "donts": [
+            "N'envoie pas d'autres photos.",
+            "Ne va pas seul à un rendez-vous avec cette personne.",
+            "N'envoie pas les photos intimes à d'autres, même comme preuve."
+          ]
+        },
+        {
+          "id": "mineur",
+          "kind": "note",
+          "note": "danger",
+          "title": "Tu as moins de 18 ans",
+          "text": "Parle vite à un adulte de confiance. Appelle le 138, l'aide aux enfants, ou le 160, la brigade des mineurs. La loi punit celui qui diffuse ou garde des images sexuelles d'un mineur. Article 518 du code du numérique. Si tu es adulte, ne garde pas et ne partage pas ces images. Appelle ces numéros."
+        },
+        {
+          "id": "loi",
+          "kind": "note",
+          "note": "law",
+          "title": "Ce que dit la loi",
+          "text": "Menacer de salir quelqu'un sur internet pour avoir de l'argent ou autre chose est du chantage. La peine est de 6 ans de prison et 5 millions de francs CFA d'amende. Article 571 du code du numérique. Essayer sans réussir est puni pareil. Article 580. Envoyer sans ton accord ton image prise dans un lieu privé est puni aussi. Article 574. Un faux montage publié sans ton accord aussi. Article 576."
+        },
+        {
+          "id": "aide",
+          "kind": "note",
+          "note": "tip",
+          "title": "Qui peut t'aider",
+          "text": "Le 114 est l'Institut national de la femme, pour les femmes et les filles. Le 150 est l'APDP. Elle protège les informations personnelles, comme tes photos. Tu as le droit de lui faire une réclamation. Article 448 du code du numérique."
+        },
+        {
+          "id": "source-code",
+          "kind": "source",
+          "title": "Code du numérique",
+          "reference": "Loi n° 2017-20 du 20 avril 2018, articles 448, 518, 571, 574, 576 et 580",
+          "to": "https://sgg.gouv.bj/doc/loi-2017-20/download",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-cnin",
+          "kind": "source",
+          "title": "CNIN, déposer une plainte",
+          "reference": "Formulaire officiel du Centre national d'investigations numériques",
+          "to": "https://cnin.bj/plainte",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "remboursement",
+    "checkedOn": "",
+    "data": {
+      "topic": "argent-arnaques",
+      "title": "Le vendeur refuse de me rembourser",
+      "hint": "Produit abîmé ou faux",
+      "icon": "shopping-bag",
+      "keywords": "achat commerçant boutique produit abîmé garantie",
+      "numbers": [],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire",
+          "steps": [
+            {
+              "title": "Arrête d'utiliser le produit",
+              "text": "Garde-le avec son emballage. Prends des photos du défaut."
+            },
+            {
+              "title": "Rassemble tes preuves",
+              "text": "Garde le reçu, les messages, l'annonce et la preuve du paiement."
+            },
+            {
+              "title": "Parle au vendeur",
+              "text": "Reste calme. Dis ce que tu veux : réparer, échanger ou rembourser."
+            },
+            {
+              "title": "Écris-lui vite",
+              "text": "Mets la date, le produit, le prix et le problème. Garde une preuve qu'il a reçu ta lettre ou ton message."
+            },
+            {
+              "title": "Demande de l'aide",
+              "text": "S'il refuse, va à la direction départementale du commerce. S'il t'a trompé, tu peux aussi porter plainte au commissariat."
+            }
+          ]
+        },
+        {
+          "id": "en-ligne",
+          "kind": "note",
+          "note": "law",
+          "title": "Tu as acheté en ligne",
+          "text": "Ces règles valent pour un vendeur professionnel. Tu as 15 jours ouvrables (les jours où l'on travaille) après avoir reçu le produit pour changer d'avis. Préviens le vendeur par écrit. Article 348 du code du numérique. Tu paies le renvoi. Certains produits sont exclus, comme la nourriture ou le sur-mesure. Articles 350 et 355. Il doit te rembourser au plus tard 30 jours ouvrables après le retour. Article 351."
+        },
+        {
+          "id": "abime",
+          "kind": "note",
+          "note": "law",
+          "title": "Acheté en ligne : abîmé, faux ou pas livré",
+          "text": "Si le produit n'est pas celui promis, écris au vendeur dans les 15 jours ouvrables. Garde la preuve qu'il a reçu ta lettre. Article 359 du code du numérique. Tu peux choisir : garder et récupérer une partie du prix, rendre et être remboursé, ou rendre et recevoir un bon produit. Article 361. Si la livraison dépasse le délai, tu peux annuler par courrier et être remboursé. Article 356."
+        },
+        {
+          "id": "boutique",
+          "kind": "note",
+          "note": "law",
+          "title": "Acheté en boutique ou au marché",
+          "text": "Le vendeur doit te donner un produit qui marche comme prévu. Il doit aussi te remettre un reçu avec le prix et la durée de la garantie. Article 13 de la loi sur le consommateur. Il n'a pas le droit de te tromper sur la nature, l'origine ou la qualité. Article 31. Cette loi ne fixe pas de délai pour rendre un produit qui ne te plaît plus. Demande avant de payer."
+        },
+        {
+          "id": "faire-eviter",
+          "kind": "doDont",
+          "dos": [
+            "Demande toujours un reçu, même pour un petit achat.",
+            "Essaie le produit devant le vendeur.",
+            "Écris au vendeur dès les premiers jours. Les délais passent vite."
+          ],
+          "donts": [
+            "Ne rends pas le produit sans une preuve écrite.",
+            "Ne donne pas ton seul reçu. Garde une copie.",
+            "Ne menace pas le vendeur."
+          ]
+        },
+        {
+          "id": "source-code",
+          "kind": "source",
+          "title": "Code du numérique",
+          "reference": "Loi n° 2017-20 du 20 avril 2018, articles 347 à 361",
+          "to": "https://sgg.gouv.bj/doc/loi-2017-20/download",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-conso",
+          "kind": "source",
+          "title": "Protection du consommateur",
+          "reference": "Loi n° 2007-21 du 16 octobre 2007, articles 13, 31, 46 et 47",
+          "to": "https://sgg.gouv.bj/doc/loi-2007-21/download",
+          "checkedOn": ""
+        }
+      ]
+    }
+  },
+  {
+    "slug": "accident",
+    "checkedOn": "",
+    "data": {
+      "topic": "accident-sante",
+      "title": "Il y a un accident",
+      "hint": "Les premiers gestes",
+      "icon": "car",
+      "keywords": "route blessé moto voiture secours choc ambulance",
+      "numbers": [
+        "118",
+        "112",
+        "117"
+      ],
+      "sensitive": false,
+      "blocks": [
+        {
+          "id": "quoi-faire",
+          "kind": "steps",
+          "title": "Quoi faire tout de suite",
+          "steps": [
+            {
+              "title": "Protège-toi d'abord",
+              "text": "Regarde s'il y a du feu, de l'essence ou des voitures. Gare-toi loin du choc. Préviens les autres avec un triangle, une lampe ou un tissu clair."
+            },
+            {
+              "title": "Appelle les secours",
+              "text": "Appelle le 118 pour les pompiers ou le 112 pour le SAMU. Dis le lieu, le nombre de blessés et leur état."
+            },
+            {
+              "title": "Écoute au téléphone",
+              "text": "Réponds aux questions. Fais ce qu'on te dit. Ne raccroche pas avant qu'on te le dise."
+            },
+            {
+              "title": "Aide sans déplacer",
+              "text": "Ne bouge pas un blessé, sauf si sa vie est en danger là où il est."
+            },
+            {
+              "title": "Arrête le sang",
+              "text": "Appuie fort sur la plaie avec un linge propre. Protège ta main avec un gant ou un sac propre. Si un objet est planté, ne l'enlève pas et n'appuie pas dessus."
+            },
+            {
+              "title": "Appelle la police",
+              "text": "Appelle le 117 pour faire le constat. C'est le papier qui dit ce qui s'est passé."
+            }
+          ]
+        },
+        {
+          "id": "faire-eviter",
+          "kind": "doDont",
+          "dos": [
+            "Rassure le blessé et reste près de lui.",
+            "Prends des photos si c'est sans danger.",
+            "Note les plaques, les noms, les assurances et les témoins."
+          ],
+          "donts": [
+            "N'enlève pas le casque d'un motard blessé. Attends les secours.",
+            "Ne fume pas près des véhicules.",
+            "Ne quitte pas les lieux si tu conduisais."
+          ]
+        },
+        {
+          "id": "aider",
+          "kind": "note",
+          "note": "law",
+          "title": "La loi protège celui qui aide",
+          "text": "Si tu aides un blessé de la route, la loi considère que tu veux lui sauver la vie. Ta présence sur les lieux ou à l'hôpital ne suffit pas à t'accuser. On peut prendre ton nom et ton témoignage, sans te garder plus que nécessaire. Tu n'as pas à payer les soins. Article 11 du code de la route."
+        },
+        {
+          "id": "conducteur",
+          "kind": "note",
+          "note": "law",
+          "title": "Tu conduisais : fuite, constat, assurance",
+          "text": "Fuir pour échapper à ta responsabilité est un délit. Un délit est une faute jugée au tribunal. Si tu es en danger sur place, tu peux t'éloigner. Va alors tout de suite au poste de police le plus proche. Article 117 du code de la route. Si les conducteurs sont d'accord, ils peuvent remplir un constat amiable pour leurs assureurs. Sinon, la police fait un procès-verbal. Article 1 du code de la route. Préviens vite ton assureur. Le délai est écrit dans ton contrat. Il ne peut pas être plus court que 5 jours ouvrés. Article 12 du code des assurances CIMA."
+        },
+        {
+          "id": "source-route",
+          "kind": "source",
+          "title": "Code de la route",
+          "reference": "Loi n° 2026-18 du 10 novembre 2026, articles 1, 11 et 117",
+          "to": "https://sgg.gouv.bj/doc/loi-2026-18/download",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-secours",
+          "kind": "source",
+          "title": "Premiers secours sur la route",
+          "reference": "Guide « Réponse initiale en cas d'accident de la route », Partenariat mondial pour la sécurité routière, hébergé par la Croix-Rouge et le Croissant-Rouge",
+          "to": "https://www.grsproadsafety.org/fr_ps_sr_manuel_versionweb",
+          "checkedOn": ""
+        },
+        {
+          "id": "source-assurance",
+          "kind": "source",
+          "title": "Code des assurances CIMA",
+          "reference": "Code des assurances, édition 2019, article 12",
+          "to": "https://cima-afrique.org/wp-content/uploads/2023/06/CODE-CIMA-2019.pdf",
+          "checkedOn": ""
+        }
+      ]
+    }
+  }
+]

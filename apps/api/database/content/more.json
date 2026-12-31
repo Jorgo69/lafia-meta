@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "more",
+    "checkedOn": "",
+    "data": {
+      "title": "Plus",
+      "illustration": "hello",
+      "groups": [
+        {
+          "title": "Au quotidien",
+          "links": [
+            {
+              "to": "/urgences",
+              "title": "Numéros d'urgence",
+              "hint": "Pompiers, police, SAMU",
+              "icon": "siren",
+              "tint": "red"
+            },
+            {
+              "to": "/pharmacies",
+              "title": "Pharmacies",
+              "hint": "Trouver une pharmacie près de toi",
+              "icon": "pill",
+              "tint": "green"
+            },
+            {
+              "to": "/conseils",
+              "title": "Conseils",
+              "hint": "Les bons réflexes de tous les jours",
+              "icon": "lightbulb",
+              "tint": "indigo"
+            }
+          ]
+        },
+        {
+          "title": "Lafia",
+          "links": [
+            {
+              "to": "/plus/a-propos",
+              "title": "À propos",
+              "hint": "À quoi sert Lafia",
+              "icon": "info",
+              "tint": "indigo"
+            },
+            {
+              "to": "/plus/vie-privee",
+              "title": "Vie privée",
+              "hint": "Ce que Lafia sait de toi",
+              "icon": "lock",
+              "tint": "green"
+            },
+            {
+              "to": "/plus/mentions-legales",
+              "title": "Mentions légales",
+              "hint": "Qui publie ce site",
+              "icon": "scroll-text",
+              "tint": "violet"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

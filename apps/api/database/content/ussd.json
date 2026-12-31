@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "ussd",
+    "checkedOn": "",
+    "data": {
+      "title": "Codes USSD",
+      "illustration": "hello",
+      "warningTitle": "Ton code secret est à toi seul",
+      "warningText": "Personne ne doit te le demander : ni un agent, ni ton réseau, ni Lafia.",
+      "sourceTitle": "Liste des codes USSD attribués",
+      "sourceReference": "ARCEP Bénin, 1er juin 2026",
+      "sourceTo": "https://arcep.bj/les-ressources-en-numerotation/",
+      "sourceLinkText": "Voir la liste officielle"
+    }
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "slug": "a-propos",
+    "checkedOn": "",
+    "data": {
+      "title": "À propos",
+      "illustration": "family",
+      "blocks": [
+        {
+          "id": "what",
+          "kind": "text",
+          "title": "À quoi sert Lafia",
+          "text": "À savoir quoi faire quand il t'arrive quelque chose au Bénin : qui appeler, quels sont tes droits, quel code composer, où trouver une pharmacie."
+        },
+        {
+          "id": "free",
+          "kind": "text",
+          "title": "Gratuit et sans compte",
+          "text": "Tu n'as rien à payer et rien à créer. Lafia ne te demande ni ton nom ni ton numéro."
+        },
+        {
+          "id": "how",
+          "kind": "text",
+          "title": "D'où viennent les informations",
+          "text": "Des textes officiels et des organismes publics. La source est écrite en bas de la page. Ce qui n'est pas encore vérifié le dit."
+        },
+        {
+          "id": "limits",
+          "kind": "note",
+          "note": "warning",
+          "title": "Ce que Lafia n'est pas",
+          "text": "Ni la police, ni un médecin, ni un avocat. En cas de danger, appelle d'abord."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "vie-privee",
+    "checkedOn": "",
+    "data": {
+      "title": "Vie privée",
+      "illustration": "home",
+      "blocks": [
+        {
+          "id": "none",
+          "kind": "text",
+          "title": "Pas de compte, pas de publicité",
+          "text": "Lafia ne mesure pas ta visite et ne vend rien à personne."
+        },
+        {
+          "id": "phone",
+          "kind": "text",
+          "title": "Ce qui reste dans ton téléphone",
+          "text": "Tes fiches gardées et ton affichage. Ils ne sont jamais envoyés."
+        },
+        {
+          "id": "offline",
+          "kind": "text",
+          "title": "Sans internet",
+          "text": "Ton téléphone garde toutes les pages de Lafia, les mêmes pour tout le monde. Cette copie ne dit donc pas ce que tu as lu."
+        },
+        {
+          "id": "choices",
+          "kind": "text",
+          "title": "Tes choix",
+          "text": "Ta langue, ta commune et ton réseau sont écrits dans ton téléphone. Ils accompagnent chaque page que tu demandes, pour l'afficher tout de suite comme il faut. Lafia ne les enregistre pas."
+        },
+        {
+          "id": "search",
+          "kind": "text",
+          "title": "Ce que tu cherches",
+          "text": "Les mots que tu écris ne quittent pas ton téléphone."
+        },
+        {
+          "id": "sensitive",
+          "kind": "text",
+          "title": "Les sujets difficiles",
+          "text": "Une fiche sur les violences ne peut pas être gardée : quelqu'un pourrait la voir. Son bouton « Quitter vite » ouvre une page banale. L'historique du navigateur, lui, peut encore montrer ta visite : pense à l'effacer."
+        },
+        {
+          "id": "others",
+          "kind": "text",
+          "title": "Quand tu sors de Lafia",
+          "text": "« Y aller » ouvre Google Maps, et une source ouvre le site officiel. Ces sites ont leurs propres règles."
+        },
+        {
+          "id": "host",
+          "kind": "text",
+          "title": "L'hébergeur",
+          "text": "Il voit l'adresse de ta connexion, comme pour tout site. Son nom et la durée de conservation : à remplir avant le lancement."
+        },
+        {
+          "id": "rights",
+          "kind": "note",
+          "note": "tip",
+          "title": "Un souci avec tes données ?",
+          "text": "L'APDP protège les données au Bénin. Son numéro est le 150."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mentions-legales",
+    "checkedOn": "",
+    "data": {
+      "title": "Mentions légales",
+      "illustration": "work",
+      "blocks": [
+        {
+          "id": "editor",
+          "kind": "text",
+          "title": "Qui publie Lafia",
+          "text": "À remplir avant le lancement."
+        },
+        {
+          "id": "contact",
+          "kind": "text",
+          "title": "Nous écrire",
+          "text": "À remplir avant le lancement."
+        },
+        {
+          "id": "host",
+          "kind": "text",
+          "title": "Hébergeur",
+          "text": "À remplir avant le lancement."
+        },
+        {
+          "id": "value",
+          "kind": "note",
+          "note": "warning",
+          "title": "Valeur des informations",
+          "text": "Lafia explique la loi avec des mots simples. Seul le texte officiel fait foi. Pour ton cas, demande conseil à un professionnel du droit."
+        },
+        {
+          "id": "font",
+          "kind": "text",
+          "title": "Écriture",
+          "text": "La police Lafia Sans vient d'Andika, de SIL International, sous licence libre SIL Open Font."
+        }
+      ]
+    }
+  }
+]

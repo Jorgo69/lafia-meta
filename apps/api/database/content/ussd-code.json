@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "mtn-menu-momo",
+    "checkedOn": "",
+    "data": {
+      "network": "mtn",
+      "group": "Mobile Money",
+      "code": "*880#",
+      "dial": "",
+      "label": "Menu MoMo",
+      "hint": "Envoyer, retirer, payer"
+    }
+  },
+  {
+    "slug": "mtn-acheter-un-forfait",
+    "checkedOn": "",
+    "data": {
+      "network": "mtn",
+      "group": "Forfaits",
+      "code": "*123#",
+      "dial": "",
+      "label": "Acheter un forfait",
+      "hint": "Internet et appels"
+    }
+  },
+  {
+    "slug": "mtn-ce-qui-reste-de-mon-forfait",
+    "checkedOn": "",
+    "data": {
+      "network": "mtn",
+      "group": "Forfaits",
+      "code": "*123*2#",
+      "dial": "",
+      "label": "Ce qui reste de mon forfait",
+      "hint": "Internet"
+    }
+  },
+  {
+    "slug": "mtn-mon-credit",
+    "checkedOn": "",
+    "data": {
+      "network": "mtn",
+      "group": "Mon compte",
+      "code": "*124#",
+      "dial": "",
+      "label": "Mon crédit",
+      "hint": "Ce qui reste pour appeler"
+    }
+  },
+  {
+    "slug": "mtn-mon-numero",
+    "checkedOn": "",
+    "data": {
+      "network": "mtn",
+      "group": "Mon compte",
+      "code": "*888#",
+      "dial": "",
+      "label": "Mon numéro",
+      "hint": "Si tu l'as oublié"
+    }
+  },
+  {
+    "slug": "mtn-recharger-avec-une-carte",
+    "checkedOn": "",
+    "data": {
+      "network": "mtn",
+      "group": "Mon compte",
+      "code": "*126*code#",
+      "dial": "*126*",
+      "label": "Recharger avec une carte",
+      "hint": "Ajoute les chiffres de la carte, puis #"
+    }
+  },
+  {
+    "slug": "mtn-tous-les-services",
+    "checkedOn": "",
+    "data": {
+      "network": "mtn",
+      "group": "Mon compte",
+      "code": "*199#",
+      "dial": "",
+      "label": "Tous les services",
+      "hint": "Le menu complet de MTN"
+    }
+  },
+  {
+    "slug": "moov-menu-moov-money",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Moov Money",
+      "code": "*855#",
+      "dial": "",
+      "label": "Menu Moov Money",
+      "hint": "Envoyer, retirer, payer"
+    }
+  },
+  {
+    "slug": "moov-electricite-sbee",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Factures",
+      "code": "*855*4*2#",
+      "dial": "",
+      "label": "Électricité (SBEE)",
+      "hint": "Facture ou compteur à recharger"
+    }
+  },
+  {
+    "slug": "moov-eau-soneb",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Factures",
+      "code": "*855*4*1#",
+      "dial": "",
+      "label": "Eau (SONEB)",
+      "hint": "Prépare la référence écrite sur ta facture"
+    }
+  },
+  {
+    "slug": "moov-autres-factures",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Factures",
+      "code": "*855*4#",
+      "dial": "",
+      "label": "Autres factures",
+      "hint": "Toute la liste"
+    }
+  },
+  {
+    "slug": "moov-acheter-un-forfait",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Forfaits",
+      "code": "*123#",
+      "dial": "",
+      "label": "Acheter un forfait",
+      "hint": "Internet"
+    }
+  },
+  {
+    "slug": "moov-partager-mon-forfait",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Forfaits",
+      "code": "*155#",
+      "dial": "",
+      "label": "Partager mon forfait",
+      "hint": "Avec un proche"
+    }
+  },
+  {
+    "slug": "moov-changer-mon-forfait",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Forfaits",
+      "code": "*199*8#",
+      "dial": "",
+      "label": "Changer mon forfait",
+      "hint": "Internet en appels, ou l'inverse"
+    }
+  },
+  {
+    "slug": "moov-mon-credit",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Mon compte",
+      "code": "*104#",
+      "dial": "",
+      "label": "Mon crédit",
+      "hint": "Ce qui reste pour appeler"
+    }
+  },
+  {
+    "slug": "moov-recharger-avec-une-carte",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Mon compte",
+      "code": "*100*code#",
+      "dial": "*100*",
+      "label": "Recharger avec une carte",
+      "hint": "Ajoute les chiffres de la carte, puis #"
+    }
+  },
+  {
+    "slug": "moov-tous-les-codes-utiles",
+    "checkedOn": "",
+    "data": {
+      "network": "moov",
+      "group": "Mon compte",
+      "code": "*620#",
+      "dial": "",
+      "label": "Tous les codes utiles",
+      "hint": "Forfaits et services"
+    }
+  },
+  {
+    "slug": "celtiis-menu-celtiis-cash",
+    "checkedOn": "",
+    "data": {
+      "network": "celtiis",
+      "group": "Celtiis Cash",
+      "code": "*889#",
+      "dial": "",
+      "label": "Menu Celtiis Cash",
+      "hint": "Envoyer, retirer, payer"
+    }
+  },
+  {
+    "slug": "celtiis-electricite-sbee",
+    "checkedOn": "",
+    "data": {
+      "network": "celtiis",
+      "group": "Factures",
+      "code": "*889*7#",
+      "dial": "",
+      "label": "Électricité (SBEE)",
+      "hint": "Prépare la référence écrite sur ta facture"
+    }
+  },
+  {
+    "slug": "celtiis-eau-soneb",
+    "checkedOn": "",
+    "data": {
+      "network": "celtiis",
+      "group": "Factures",
+      "code": "*611*2#",
+      "dial": "",
+      "label": "Eau (SONEB)",
+      "hint": "Prépare la référence écrite sur ta facture"
+    }
+  },
+  {
+    "slug": "celtiis-ordures-sgds",
+    "checkedOn": "",
+    "data": {
+      "network": "celtiis",
+      "group": "Factures",
+      "code": "*611*3#",
+      "dial": "",
+      "label": "Ordures (SGDS)",
+      "hint": "Grand Nokoué"
+    }
+  },
+  {
+    "slug": "celtiis-acheter-un-forfait",
+    "checkedOn": "",
+    "data": {
+      "network": "celtiis",
+      "group": "Forfaits",
+      "code": "*123#",
+      "dial": "",
+      "label": "Acheter un forfait",
+      "hint": "Internet"
+    }
+  },
+  {
+    "slug": "celtiis-mon-credit",
+    "checkedOn": "",
+    "data": {
+      "network": "celtiis",
+      "group": "Mon compte",
+      "code": "*104#",
+      "dial": "",
+      "label": "Mon crédit",
+      "hint": "Ce qui reste pour appeler"
+    }
+  },
+  {
+    "slug": "celtiis-recharger-avec-une-carte",
+    "checkedOn": "",
+    "data": {
+      "network": "celtiis",
+      "group": "Mon compte",
+      "code": "*100*code#",
+      "dial": "*100*",
+      "label": "Recharger avec une carte",
+      "hint": "Ajoute les chiffres de la carte, puis #"
+    }
+  }
+]

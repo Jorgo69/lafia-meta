@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "home",
+    "checkedOn": "",
+    "data": {
+      "seoTitle": "Tes droits et les secours au Bénin",
+      "seoDescription": "Que faire quand la police t'arrête, qu'on te chasse de ta maison ou que ton salaire ne vient pas. Numéros d'urgence, codes USSD et pharmacies.",
+      "title": "Qu'est-ce qui t'arrive ?",
+      "illustration": "hello",
+      "searchPlaceholder": "Loyer, police, salaire",
+      "topicsTitle": "Tes droits, par situation",
+      "servicesTitle": "Au quotidien",
+      "services": [
+        {
+          "to": "/pharmacies",
+          "title": "Pharmacies",
+          "hint": "Trouver une pharmacie près de toi",
+          "icon": "pill",
+          "tint": "green"
+        },
+        {
+          "to": "/ussd",
+          "title": "Codes USSD",
+          "hint": "Crédit, forfaits, Mobile Money",
+          "icon": "hash",
+          "tint": "yellow"
+        },
+        {
+          "to": "/conseils",
+          "title": "Conseils",
+          "hint": "Les bons réflexes de tous les jours",
+          "icon": "lightbulb",
+          "tint": "indigo"
+        }
+      ]
+    }
+  }
+]

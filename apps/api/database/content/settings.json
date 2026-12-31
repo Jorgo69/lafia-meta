@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "settings",
+    "checkedOn": "",
+    "data": {
+      "name": "Lafia",
+      "menu": [
+        {
+          "to": "/",
+          "label": "Accueil",
+          "icon": "house"
+        },
+        {
+          "to": "/citoyen",
+          "label": "229 Citoyen",
+          "icon": "scale"
+        },
+        {
+          "to": "/ussd",
+          "label": "Codes USSD",
+          "icon": "hash"
+        },
+        {
+          "to": "/plus",
+          "label": "Plus",
+          "icon": "menu"
+        }
+      ]
+    }
+  }
+]

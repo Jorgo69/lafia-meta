@@ -1,0 +1,2200 @@
+[
+  {
+    "slug": "abomey-nouvelle-pharmacie-goho",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Goho",
+      "commune": "Abomey",
+      "area": "Goho",
+      "phones": [
+        "01 94 01 42 54"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-pharmacie-du-marche",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie du Marché",
+      "commune": "Abomey",
+      "area": "",
+      "phones": [
+        "01 94 01 22 30"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-akassato",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Akassato",
+      "commune": "Abomey-Calavi",
+      "area": "Akassato",
+      "phones": [
+        "01 95 84 69 10",
+        "01 94 01 23 86"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-alphaomega-bazounkpa",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Alphaoméga Bazounkpa",
+      "commune": "Abomey-Calavi",
+      "area": "Bazounkpa, à 200 m des feux",
+      "phones": [
+        "01 54 44 58 93"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-carrefour-gninnin",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Carrefour Gninnin",
+      "commune": "Abomey-Calavi",
+      "area": "Akassato, carrefour Gninnin",
+      "phones": [
+        "01 60 55 91 92",
+        "01 51 78 50 85"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-centrale-maria-gleta-2",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Centrale Maria-Gléta 2",
+      "commune": "Abomey-Calavi",
+      "area": "Fin des pavés, face à la centrale Maria-Gléta",
+      "phones": [
+        "01 58 49 45 55"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-cite-arconville",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Cité Arconville",
+      "commune": "Abomey-Calavi",
+      "area": "Calavi, carrefour Arconville",
+      "phones": [
+        "01 94 78 18 46"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-dekoungbe",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Dèkoungbé",
+      "commune": "Abomey-Calavi",
+      "area": "Dèkoungbé Agbocodji",
+      "phones": [
+        "01 95 33 79 23",
+        "01 60 64 60 59"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-deo-gratias",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Deo-Gratias",
+      "commune": "Abomey-Calavi",
+      "area": "Cocotomey La Paix",
+      "phones": [
+        "01 94 01 98 79"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-du-lac",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie du Lac",
+      "commune": "Abomey-Calavi",
+      "area": "Carrefour Kpota",
+      "phones": [
+        "01 94 01 23 95",
+        "01 21 36 01 45"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-emmanuel",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Emmanuel",
+      "commune": "Abomey-Calavi",
+      "area": "Calavi, après l'église Bakhita",
+      "phones": [
+        "01 95 10 11 58",
+        "01 62 94 31 92"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-fifame",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Fifamè",
+      "commune": "Abomey-Calavi",
+      "area": "Face au carrefour Adjagbo",
+      "phones": [
+        "01 60 31 63 63",
+        "01 66 40 26 91"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-fleuve-de-vie",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Fleuve de Vie",
+      "commune": "Abomey-Calavi",
+      "area": "Finafa, rue Bidossessi",
+      "phones": [
+        "01 69 09 56 31"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-godomey-centre",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Godomey Centre",
+      "commune": "Abomey-Calavi",
+      "area": "Godomey Houédonou",
+      "phones": [
+        "01 94 53 51 51",
+        "01 65 69 94 29"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-godomey-pk14",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Godomey PK14",
+      "commune": "Abomey-Calavi",
+      "area": "Face à BOA Atrokpocodji",
+      "phones": [
+        "01 94 01 39 77"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-godomey-fignonhou",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Godomey-Fignonhou",
+      "commune": "Abomey-Calavi",
+      "area": "Fignonhou, vers Nascimento",
+      "phones": [
+        "01 95 14 48 42"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-grace-divine-de-ouedo",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Grâce Divine de Ouèdo",
+      "commune": "Abomey-Calavi",
+      "area": "Ouèdo, logements sociaux",
+      "phones": [
+        "01 65 80 16 40"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-hevie",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Hêvié",
+      "commune": "Abomey-Calavi",
+      "area": "Hêvié Adovié Tchangbé",
+      "phones": [
+        "01 94 01 42 94",
+        "01 91 13 78 78"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-jack-et-cie",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Jack et Cie",
+      "commune": "Abomey-Calavi",
+      "area": "Hêdomey, vers la « voie en T », à 200 m",
+      "phones": [
+        "01 97 88 10 91"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-l-angelus",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie L'Angelus",
+      "commune": "Abomey-Calavi",
+      "area": "Calavi Aïtchédji",
+      "phones": [
+        "01 95 27 54 86"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-la-benediction",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie La Bénédiction",
+      "commune": "Abomey-Calavi",
+      "area": "Route de Zinvié, à 500 m du carrefour Badjadjè",
+      "phones": [
+        "01 57 28 11 27"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-la-reference",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie La Référence",
+      "commune": "Abomey-Calavi",
+      "area": "Carrefour Djadjo, à 300 m de Parana",
+      "phones": [
+        "01 67 62 08 08"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-la-rose",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie La Rose",
+      "commune": "Abomey-Calavi",
+      "area": "Gbéyigan, route de Womey",
+      "phones": [
+        "01 69 10 44 44",
+        "01 96 84 00 84"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-le-figuier",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Le Figuier",
+      "commune": "Abomey-Calavi",
+      "area": "Carrefour Alassacomin, Hêvié",
+      "phones": [
+        "01 57 28 10 97"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-magnificat",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Magnificat",
+      "commune": "Abomey-Calavi",
+      "area": "Face au marché de Cococodji",
+      "phones": [
+        "01 64 37 53 57",
+        "01 97 06 18 60"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-oasis",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Oasis",
+      "commune": "Abomey-Calavi",
+      "area": "Rue CEB/Fececam, à 200 m de la fin des pavés",
+      "phones": [
+        "01 60 32 89 89",
+        "01 41 89 89 99"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-principale-de-houeto",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Principale de Houèto",
+      "commune": "Abomey-Calavi",
+      "area": "Houèto, rue de l'église Saint-Michel",
+      "phones": [
+        "01 69 85 80 10",
+        "01 96 80 90 40"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-saint-antoine-de-padoue",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint Antoine de Padoue",
+      "commune": "Abomey-Calavi",
+      "area": "Togba Ahossougbéta",
+      "phones": [
+        "01 66 46 06 22",
+        "01 96 08 85 62"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-saint-paul",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint Paul",
+      "commune": "Abomey-Calavi",
+      "area": "Face au portail du CEG Godomey",
+      "phones": [
+        "01 95 46 67 44",
+        "01 64 02 88 88"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-saint-abel-de-tankpe",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint-Abel de Tankpè",
+      "commune": "Abomey-Calavi",
+      "area": "Tankpè, à 300 m après le carrefour",
+      "phones": [
+        "01 94 51 62 52",
+        "01 94 01 23 83"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-sainte-marie-elise",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sainte Marie Élise",
+      "commune": "Abomey-Calavi",
+      "area": "Glo-Djigbé",
+      "phones": [
+        "01 94 98 52 52"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-sedami",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sèdami",
+      "commune": "Abomey-Calavi",
+      "area": "Zoundja Kpèvi, à 100 m de l'église Béthel",
+      "phones": [
+        "01 56 98 33 28"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-senan-zounga",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sènan Zounga",
+      "commune": "Abomey-Calavi",
+      "area": "Cocotomey, axe station JNP Zounga",
+      "phones": [
+        "01 40 65 57 80"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-togoudo",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Togoudo",
+      "commune": "Abomey-Calavi",
+      "area": "Carrefour IITA",
+      "phones": [
+        "01 90 30 40 34"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-vallee-beraca-womey-marche",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Vallée Béraca Womey Marché",
+      "commune": "Abomey-Calavi",
+      "area": "À 200 m du marché de Womey",
+      "phones": [
+        "01 57 07 22 17"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-zinvie",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zinvié",
+      "commune": "Abomey-Calavi",
+      "area": "Zinvié",
+      "phones": [
+        "01 94 01 72 51",
+        "01 69 58 99 23"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-zopah-olouwatobi",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zopah Olouwatobi",
+      "commune": "Abomey-Calavi",
+      "area": "Zopah, face aux Témoins de Jéhovah",
+      "phones": [
+        "01 61 08 94 94"
+      ]
+    }
+  },
+  {
+    "slug": "abomey-calavi-pharmacie-zoundja-satellite",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zoundja Satellite",
+      "commune": "Abomey-Calavi",
+      "area": "Carrefour Satellite, fin des pavés",
+      "phones": [
+        "01 54 91 81 50"
+      ]
+    }
+  },
+  {
+    "slug": "adjarra-pharmacie-agata-grace-divine",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Agata Grâce Divine",
+      "commune": "Adjarra",
+      "area": "",
+      "phones": [
+        "01 64 10 43 79"
+      ]
+    }
+  },
+  {
+    "slug": "agbangnizoun-pharmacie-nontinmin",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Nontinmin",
+      "commune": "Agbangnizoun",
+      "area": "",
+      "phones": [
+        "01 66 23 57 23",
+        "01 97 94 08 80"
+      ]
+    }
+  },
+  {
+    "slug": "akpro-misserete-pharmacie-kpedetin",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Kpédétin",
+      "commune": "Akpro-Missérété",
+      "area": "",
+      "phones": [
+        "01 65 67 05 26"
+      ]
+    }
+  },
+  {
+    "slug": "allada-pharmacie-attogon",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Attogon",
+      "commune": "Allada",
+      "area": "Attogon, à 400 m du marché",
+      "phones": [
+        "01 50 68 50 60"
+      ]
+    }
+  },
+  {
+    "slug": "allada-pharmacie-el-bethesda",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie El-Bethesda",
+      "commune": "Allada",
+      "area": "Dépression Allada, route de Cotonou",
+      "phones": [
+        "01 98 43 90 90"
+      ]
+    }
+  },
+  {
+    "slug": "allada-pharmacie-les-capucines-de-sekou",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Les Capucines de Sékou",
+      "commune": "Allada",
+      "area": "Marché Sékou",
+      "phones": [
+        "01 64 80 39 80",
+        "01 65 56 09 09"
+      ]
+    }
+  },
+  {
+    "slug": "aplahoue-pharmacie-grace-divine",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Grâce Divine",
+      "commune": "Aplahoué",
+      "area": "Azovè",
+      "phones": [
+        "01 94 01 42 51",
+        "01 60 60 10 50"
+      ]
+    }
+  },
+  {
+    "slug": "aplahoue-pharmacie-wezon-aplahoue",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Wézon Aplahoué",
+      "commune": "Aplahoué",
+      "area": "Aplahoué",
+      "phones": [
+        "01 63 97 47 85"
+      ]
+    }
+  },
+  {
+    "slug": "banikoara-pharmacie-centrale-banikouara",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Centrale Banikouara",
+      "commune": "Banikoara",
+      "area": "Banikoara",
+      "phones": [
+        "01 23 65 00 20"
+      ]
+    }
+  },
+  {
+    "slug": "banikoara-pharmacie-magnolia",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Magnolia",
+      "commune": "Banikoara",
+      "area": "Goumori",
+      "phones": [
+        "01 66 89 50 59",
+        "01 49 32 87 94"
+      ]
+    }
+  },
+  {
+    "slug": "bante-pharmacie-asovic-de-gouka",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Asovic de Gouka",
+      "commune": "Bantè",
+      "area": "Gouka",
+      "phones": [
+        "01 50 14 14 53"
+      ]
+    }
+  },
+  {
+    "slug": "bante-pharmacie-bante",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Bantè",
+      "commune": "Bantè",
+      "area": "",
+      "phones": [
+        "01 65 67 05 23"
+      ]
+    }
+  },
+  {
+    "slug": "bassila-pharmacie-safari",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Safari",
+      "commune": "Bassila",
+      "area": "",
+      "phones": [
+        "01 94 01 42 74"
+      ]
+    }
+  },
+  {
+    "slug": "bembereke-pharmacie-bwendora-de-bembereke",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Bwendora de Bembèrèkè",
+      "commune": "Bembèrèkè",
+      "area": "",
+      "phones": [
+        "01 94 94 08 70"
+      ]
+    }
+  },
+  {
+    "slug": "bohicon-pharmacie-ave-maria",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Ave Maria",
+      "commune": "Bohicon",
+      "area": "Carrefour Zakpo",
+      "phones": [
+        "01 60 00 24 62"
+      ]
+    }
+  },
+  {
+    "slug": "bohicon-pharmacie-azonnigbo",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Azonnigbo",
+      "commune": "Bohicon",
+      "area": "",
+      "phones": [
+        "01 94 01 42 50"
+      ]
+    }
+  },
+  {
+    "slug": "bopa-pharmacie-eyram",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Eyram",
+      "commune": "Bopa",
+      "area": "Lobogo",
+      "phones": [
+        "01 52 27 00 18"
+      ]
+    }
+  },
+  {
+    "slug": "come-pharmacie-divine-misericorde",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Divine Miséricorde",
+      "commune": "Comè",
+      "area": "Akodéha",
+      "phones": [
+        "01 97 46 92 63"
+      ]
+    }
+  },
+  {
+    "slug": "come-pharmacie-sainte-croix",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sainte Croix",
+      "commune": "Comè",
+      "area": "Comè",
+      "phones": [
+        "01 98 98 24 24"
+      ]
+    }
+  },
+  {
+    "slug": "copargo-pharmacie-copargo",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Copargo",
+      "commune": "Copargo",
+      "area": "",
+      "phones": [
+        "01 59 42 55 56"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-nouvelle-pharmacie-agontinkon-adjibade",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Agontinkon Adjibadé",
+      "commune": "Cotonou",
+      "area": "Carrefour Agontinkon",
+      "phones": [
+        "01 96 11 37 04",
+        "01 94 86 70 79"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-nouvelle-pharmacie-ayelawadje",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Ayélawadjè",
+      "commune": "Cotonou",
+      "area": "Ayélawadjè",
+      "phones": [
+        "01 94 58 15 15",
+        "01 95 15 12 91"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-nouvelle-pharmacie-fifadji",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Fifadji",
+      "commune": "Cotonou",
+      "area": "Fifadji",
+      "phones": [
+        "01 64 62 68 02"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-nouvelle-pharmacie-menontin",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Mènontin",
+      "commune": "Cotonou",
+      "area": "Mènontin",
+      "phones": [
+        "01 69 33 83 83",
+        "01 95 90 77 77"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-nouvelle-pharmacie-saint-michel",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Saint Michel",
+      "commune": "Cotonou",
+      "area": "Saint-Michel",
+      "phones": [
+        "01 65 57 22 22"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-nouvelle-pharmacie-sainte-victoire",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Sainte Victoire",
+      "commune": "Cotonou",
+      "area": "Aïbatin",
+      "phones": [
+        "01 57 28 09 53"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-adechina",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Adéchina",
+      "commune": "Cotonou",
+      "area": "Maro-Militaire",
+      "phones": [
+        "01 95 86 92 35",
+        "01 63 30 10 36"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-adetona-lomnava",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Adétona Lomnava",
+      "commune": "Cotonou",
+      "area": "Lomnava",
+      "phones": [
+        "01 94 01 23 97"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-aidjedo",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Aïdjèdo",
+      "commune": "Cotonou",
+      "area": "Rond-point Sainte-Cécile",
+      "phones": [
+        "01 21 32 31 99",
+        "01 64 20 80 80"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-akossombo",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Akossombo",
+      "commune": "Cotonou",
+      "area": "Face au marché Védoko",
+      "phones": [
+        "01 21 38 11 07",
+        "01 94 54 59 59",
+        "01 64 72 42 49"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-alafia",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Alafia",
+      "commune": "Cotonou",
+      "area": "Sikècodji",
+      "phones": [
+        "01 60 48 37 35",
+        "01 21 32 34 42"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-amen",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Amen",
+      "commune": "Cotonou",
+      "area": "Face à l'église Saint-Jean",
+      "phones": [
+        "01 63 01 65 65",
+        "01 67 30 95 29"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-avotrou",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Avotrou",
+      "commune": "Cotonou",
+      "area": "Avotrou, église Sainte-Trinité",
+      "phones": [
+        "01 94 01 22 38"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-cadjehoun-ex-vodje",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Cadjèhoun ex Vodjè",
+      "commune": "Cotonou",
+      "area": "Ecobank Cadjèhoun",
+      "phones": [
+        "01 21 30 00 55",
+        "01 94 01 42 76"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-cristal-sante",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Cristal Santé",
+      "commune": "Cotonou",
+      "area": "Agla Akplomey",
+      "phones": [
+        "01 94 51 59 29",
+        "01 94 51 10 09"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-de-l-abattoir",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie de l'Abattoir",
+      "commune": "Cotonou",
+      "area": "Abattoir",
+      "phones": [
+        "01 62 01 17 24",
+        "01 95 84 69 22"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-de-l-aigle-royal",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie de l'Aigle Royal",
+      "commune": "Cotonou",
+      "area": "Abokicodji",
+      "phones": [
+        "01 94 51 58 23"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-de-l-esperance",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie de l'Espérance",
+      "commune": "Cotonou",
+      "area": "Gbèdjromèdé, Vodaphone",
+      "phones": [
+        "01 99 34 62 79"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-du-port",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie du Port",
+      "commune": "Cotonou",
+      "area": "Ganhi, port",
+      "phones": [
+        "01 94 01 39 91",
+        "01 65 00 14 71",
+        "01 65 57 63 21"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-du-rond-point",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie du Rond Point",
+      "commune": "Cotonou",
+      "area": "Place Bulgarie",
+      "phones": [
+        "01 67 30 95 45",
+        "01 61 98 25 25"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-fidjrosse",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Fidjrossè",
+      "commune": "Cotonou",
+      "area": "Aïbatin",
+      "phones": [
+        "01 21 30 19 73",
+        "01 94 01 39 76"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-fidjrosse-plage",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Fidjrossè Plage",
+      "commune": "Cotonou",
+      "area": "Fiyégnon",
+      "phones": [
+        "01 94 48 76 76"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-gratias-minontchou",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Gratias Minontchou",
+      "commune": "Cotonou",
+      "area": "Minontchou, église Saint-Augustin",
+      "phones": [
+        "01 62 69 22 92",
+        "01 64 16 49 75",
+        "01 64 68 07 95"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-hounchede",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Hounchédé",
+      "commune": "Cotonou",
+      "area": "Kowégbo",
+      "phones": [
+        "01 95 31 70 99"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-jericho",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Jéricho",
+      "commune": "Cotonou",
+      "area": "Jéricho",
+      "phones": [
+        "01 95 84 69 14"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-l-eternite",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie L'Éternité",
+      "commune": "Cotonou",
+      "area": "Wloguèdè",
+      "phones": [
+        "01 96 59 32 23",
+        "01 69 00 49 69"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-l-immaculee-de-adogleta",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie L'Immaculée de Adogléta",
+      "commune": "Cotonou",
+      "area": "Adogléta",
+      "phones": [
+        "01 94 01 39 81",
+        "01 90 51 08 95",
+        "01 21 33 87 33"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-la-beninoise",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie La Béninoise",
+      "commune": "Cotonou",
+      "area": "Carrefour Sodjéatinmin",
+      "phones": [
+        "01 60 50 29 56",
+        "01 21 37 71 90",
+        "01 21 33 06 46"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-la-destinee-senade",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie La Destinée Sènadé",
+      "commune": "Cotonou",
+      "area": "Sènadé",
+      "phones": [
+        "01 21 33 11 63",
+        "01 64 10 42 12"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-la-madone",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie La Madone",
+      "commune": "Cotonou",
+      "area": "Fidjrossè Calvaire",
+      "phones": [
+        "01 95 33 83 99",
+        "01 94 01 39 82"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-le-conseil-bar-tito",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Le Conseil Bar Tito",
+      "commune": "Cotonou",
+      "area": "Bar Tito",
+      "phones": [
+        "01 21 32 00 85",
+        "01 94 01 42 59"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-le-rocher",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Le Rocher",
+      "commune": "Cotonou",
+      "area": "Dantokpa, CEG",
+      "phones": [
+        "01 21 32 60 00",
+        "01 95 84 69 09",
+        "01 97 02 32 00"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-le-tamaya",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Le Tamaya",
+      "commune": "Cotonou",
+      "area": "Fifadji",
+      "phones": [
+        "01 21 38 26 52"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-mahuton-ex-nouvelle",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Mahuton (ex Nouvelle)",
+      "commune": "Cotonou",
+      "area": "Gbèdjromèdé",
+      "phones": [
+        "01 52 01 89 44"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-mathys",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Mathys",
+      "commune": "Cotonou",
+      "area": "Vodjè",
+      "phones": [
+        "01 69 69 69 03"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-oladjouan",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Oladjouan",
+      "commune": "Cotonou",
+      "area": "Agla, face au stade de l'Amitié",
+      "phones": [
+        "01 65 79 41 91"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-renouveau",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Renouveau",
+      "commune": "Cotonou",
+      "area": "Face à la mairie de Zogbo",
+      "phones": [
+        "01 94 01 23 81"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-saint-etienne-d-agla",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint Étienne d'Agla",
+      "commune": "Cotonou",
+      "area": "Agla, commissariat",
+      "phones": [
+        "01 65 98 00 49"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-saint-joseph",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint Joseph",
+      "commune": "Cotonou",
+      "area": "Missèbo",
+      "phones": [
+        "01 97 17 11 04"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-saint-louis",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint Louis",
+      "commune": "Cotonou",
+      "area": "Fin clôture Codiam",
+      "phones": [
+        "01 57 28 09 40"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-saint-martin",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint Martin",
+      "commune": "Cotonou",
+      "area": "Saint-Martin",
+      "phones": [
+        "01 95 64 75 57"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-saint-raphael-du-nouveau-pont",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint Raphaël du Nouveau Pont",
+      "commune": "Cotonou",
+      "area": "Carrefour Dédokpo",
+      "phones": [
+        "01 65 90 88 49",
+        "01 90 48 23 19"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-saintete-a-l-eternel",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sainteté à l'Éternel",
+      "commune": "Cotonou",
+      "area": "Kindonou",
+      "phones": [
+        "01 95 31 92 43",
+        "01 65 27 03 03"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-segbeya",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sègbèya",
+      "commune": "Cotonou",
+      "area": "Sègbèya",
+      "phones": [
+        "01 95 84 69 15"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-siloe-degakon",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Siloé Dégakon",
+      "commune": "Cotonou",
+      "area": "Dégakon",
+      "phones": [
+        "01 99 07 06 06"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-vie-et-sante",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Vie et Santé",
+      "commune": "Cotonou",
+      "area": "Scoa Gbéto",
+      "phones": [
+        "01 21 31 19 85",
+        "01 95 64 75 31"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-yenawa",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Yénawa",
+      "commune": "Cotonou",
+      "area": "Yénawa",
+      "phones": [
+        "01 61 53 09 12",
+        "01 21 33 71 70"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-zongo",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zongo",
+      "commune": "Cotonou",
+      "area": "Zongo",
+      "phones": [
+        "01 95 84 69 20"
+      ]
+    }
+  },
+  {
+    "slug": "cotonou-pharmacie-zongo-nima",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zongo Nima",
+      "commune": "Cotonou",
+      "area": "Zongo",
+      "phones": [
+        "01 99 26 13 41"
+      ]
+    }
+  },
+  {
+    "slug": "cove-pharmacie-wahouedon",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Wahouédon",
+      "commune": "Covè",
+      "area": "",
+      "phones": [
+        "01 91 91 91 65"
+      ]
+    }
+  },
+  {
+    "slug": "dassa-zoume-pharmacie-dassa-carrefour",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Dassa Carrefour",
+      "commune": "Dassa-Zoumè",
+      "area": "Dassa",
+      "phones": [
+        "01 65 65 67 67"
+      ]
+    }
+  },
+  {
+    "slug": "dassa-zoume-pharmacie-priorite-sante",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Priorité Santé",
+      "commune": "Dassa-Zoumè",
+      "area": "Paouignan",
+      "phones": [
+        "01 64 59 91 70"
+      ]
+    }
+  },
+  {
+    "slug": "djakotomey-pharmacie-sainte-veronique",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sainte Véronique",
+      "commune": "Djakotomey",
+      "area": "",
+      "phones": [
+        "01 64 60 09 62",
+        "01 66 56 46 15"
+      ]
+    }
+  },
+  {
+    "slug": "djidja-pharmacie-peniel-de-djidja",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Péniel de Djidja",
+      "commune": "Djidja",
+      "area": "Djidja centre",
+      "phones": [
+        "01 95 63 47 76"
+      ]
+    }
+  },
+  {
+    "slug": "djidja-pharmacie-pole-sante-de-dan",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Pôle Santé de Dan",
+      "commune": "Djidja",
+      "area": "Dan",
+      "phones": [
+        "01 51 01 11 11"
+      ]
+    }
+  },
+  {
+    "slug": "djougou-pharmacie-clement",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Clément",
+      "commune": "Djougou",
+      "area": "Djougou Patago",
+      "phones": [
+        "01 97 91 16 05"
+      ]
+    }
+  },
+  {
+    "slug": "djougou-pharmacie-madina",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Madina",
+      "commune": "Djougou",
+      "area": "Djougou centre",
+      "phones": [
+        "01 23 80 15 41"
+      ]
+    }
+  },
+  {
+    "slug": "djougou-pharmacie-taifa",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Taïfa",
+      "commune": "Djougou",
+      "area": "Djougou centre",
+      "phones": [
+        "01 63 63 81 81"
+      ]
+    }
+  },
+  {
+    "slug": "djougou-pharmacie-zamabani",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zamabani",
+      "commune": "Djougou",
+      "area": "Djougou centre",
+      "phones": [
+        "01 96 83 36 99"
+      ]
+    }
+  },
+  {
+    "slug": "dogbo-pharmacie-gloria-dei",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Gloria Dei",
+      "commune": "Dogbo",
+      "area": "",
+      "phones": [
+        "01 94 01 42 55",
+        "01 60 30 19 26"
+      ]
+    }
+  },
+  {
+    "slug": "glazoue-pharmacie-principale-glazoue",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Principale Glazoué",
+      "commune": "Glazoué",
+      "area": "",
+      "phones": [
+        "01 63 63 77 77",
+        "01 97 50 56 71"
+      ]
+    }
+  },
+  {
+    "slug": "grand-popo-pharmacie-carrefour",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Carrefour",
+      "commune": "Grand-Popo",
+      "area": "Grand-Popo",
+      "phones": [
+        "01 95 35 98 34",
+        "01 98 24 15 48"
+      ]
+    }
+  },
+  {
+    "slug": "grand-popo-pharmacie-hilla-condji-don-de-dieu",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Hilla-Condji Don de Dieu",
+      "commune": "Grand-Popo",
+      "area": "Hilacondji",
+      "phones": [
+        "01 95 68 83 00"
+      ]
+    }
+  },
+  {
+    "slug": "houeyogbe-pharmacie-principale-de-se",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Principale de Sè",
+      "commune": "Houéyogbé",
+      "area": "Sè",
+      "phones": [
+        "01 95 75 57 51"
+      ]
+    }
+  },
+  {
+    "slug": "houeyogbe-pharmacie-sahoue",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sahouè",
+      "commune": "Houéyogbé",
+      "area": "Houéyogbé",
+      "phones": [
+        "01 65 67 05 27",
+        "01 65 58 52 52"
+      ]
+    }
+  },
+  {
+    "slug": "houeyogbe-pharmacie-zoungbonou",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zoungbonou",
+      "commune": "Houéyogbé",
+      "area": "Zoungbonou",
+      "phones": [
+        "01 41 11 21 81",
+        "01 52 91 66 76"
+      ]
+    }
+  },
+  {
+    "slug": "kandi-pharmacie-nouvelle-albarika",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Nouvelle Albarika",
+      "commune": "Kandi",
+      "area": "Kandi centre",
+      "phones": [
+        "01 94 15 22 22",
+        "01 95 85 96 88"
+      ]
+    }
+  },
+  {
+    "slug": "kandi-pharmacie-tawfiq",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Tawfiq",
+      "commune": "Kandi",
+      "area": "Sonsoro",
+      "phones": [
+        "01 60 49 32 25"
+      ]
+    }
+  },
+  {
+    "slug": "kerou-pharmacie-na-siara-de-kerou",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Na Siara de Kérou",
+      "commune": "Kérou",
+      "area": "",
+      "phones": [
+        "01 52 96 43 43"
+      ]
+    }
+  },
+  {
+    "slug": "klouekanme-pharmacie-rehoboth-p",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Réhoboth-P",
+      "commune": "Klouékanmè",
+      "area": "",
+      "phones": [
+        "01 62 12 18 12"
+      ]
+    }
+  },
+  {
+    "slug": "kpomasse-pharmacie-centrale-de-kpomasse",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Centrale de Kpomassè",
+      "commune": "Kpomassè",
+      "area": "Kpomassè centre, route de Tokpadomé",
+      "phones": [
+        "01 62 32 54 44"
+      ]
+    }
+  },
+  {
+    "slug": "lalo-pharmacie-lalo-hlassame",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Lalo Hlassamè",
+      "commune": "Lalo",
+      "area": "",
+      "phones": [
+        "01 57 11 28 29"
+      ]
+    }
+  },
+  {
+    "slug": "lokossa-nouvelle-pharmacie-zogbedji",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Zogbèdji",
+      "commune": "Lokossa",
+      "area": "",
+      "phones": [
+        "01 95 01 22 32"
+      ]
+    }
+  },
+  {
+    "slug": "malanville-pharmacie-dara-fari",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Dara Fari",
+      "commune": "Malanville",
+      "area": "",
+      "phones": [
+        "01 23 67 02 50"
+      ]
+    }
+  },
+  {
+    "slug": "n-dali-pharmacie-alafia-plus",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Alafia Plus",
+      "commune": "N'Dali",
+      "area": "",
+      "phones": [
+        "01 46 10 39 88"
+      ]
+    }
+  },
+  {
+    "slug": "natitingou-pharmacie-bienheureuse",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Bienheureuse",
+      "commune": "Natitingou",
+      "area": "",
+      "phones": [
+        "01 64 86 86 82"
+      ]
+    }
+  },
+  {
+    "slug": "natitingou-pharmacie-tissanta",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Tissanta",
+      "commune": "Natitingou",
+      "area": "",
+      "phones": [
+        "01 94 01 42 62"
+      ]
+    }
+  },
+  {
+    "slug": "nikki-pharmacie-don-de-dieu",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Don de Dieu",
+      "commune": "Nikki",
+      "area": "",
+      "phones": [
+        "01 94 01 42 70",
+        "01 23 14 49 35"
+      ]
+    }
+  },
+  {
+    "slug": "ouake-pharmacie-ouake",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Ouaké",
+      "commune": "Ouaké",
+      "area": "",
+      "phones": [
+        "01 60 20 09 60"
+      ]
+    }
+  },
+  {
+    "slug": "ouesse-pharmacie-oluwa-tobi",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Oluwa-Tobi",
+      "commune": "Ouèssè",
+      "area": "Kilibo",
+      "phones": [
+        "01 60 61 23 97"
+      ]
+    }
+  },
+  {
+    "slug": "ouesse-pharmacie-ouesse-centre",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Ouèssè Centre",
+      "commune": "Ouèssè",
+      "area": "Ouèssè",
+      "phones": [
+        "01 94 22 48 06"
+      ]
+    }
+  },
+  {
+    "slug": "ouidah-pharmacie-gbena",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Gbéna",
+      "commune": "Ouidah",
+      "area": "Ouidah Lébou, camp TO",
+      "phones": [
+        "01 94 38 28 58"
+      ]
+    }
+  },
+  {
+    "slug": "ouidah-pharmacie-la-miraculeuse",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie La Miraculeuse",
+      "commune": "Ouidah",
+      "area": "Pahou Adovié, à 150 m du CEG",
+      "phones": [
+        "01 99 20 15 15"
+      ]
+    }
+  },
+  {
+    "slug": "ouidah-pharmacie-mere-elisabeth-nobre",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Mère Élisabeth Nobre",
+      "commune": "Ouidah",
+      "area": "Ouidah, station Kpassè",
+      "phones": [
+        "01 55 84 90 05",
+        "01 98 99 87 25"
+      ]
+    }
+  },
+  {
+    "slug": "ouidah-pharmacie-pahou-capot",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Pahou Capot",
+      "commune": "Ouidah",
+      "area": "Sur la RNIE 2, à 100 m du CEG Pahou",
+      "phones": [
+        "01 46 49 83 18"
+      ]
+    }
+  },
+  {
+    "slug": "ouidah-pharmacie-prunelle-de-l-eternel",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Prunelle de l'Éternel",
+      "commune": "Ouidah",
+      "area": "Pahou, route d'Avlékété",
+      "phones": [
+        "01 95 49 28 73",
+        "01 94 01 42 90"
+      ]
+    }
+  },
+  {
+    "slug": "ouinhi-pharmacie-tif-eret-de-ouinhi",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Tif'éret de Ouinhi",
+      "commune": "Ouinhi",
+      "area": "",
+      "phones": [
+        "01 49 11 40 23"
+      ]
+    }
+  },
+  {
+    "slug": "parakou-pharmacie-confiance",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Confiance",
+      "commune": "Parakou",
+      "area": "",
+      "phones": [
+        "01 96 78 49 34"
+      ]
+    }
+  },
+  {
+    "slug": "parakou-pharmacie-du-camp-sero-kpera",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie du Camp Séro Kpéra",
+      "commune": "Parakou",
+      "area": "Camp Séro Kpéra",
+      "phones": [
+        "01 94 01 12 19"
+      ]
+    }
+  },
+  {
+    "slug": "parakou-pharmacie-nouvelle-albarika",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Nouvelle Albarika",
+      "commune": "Parakou",
+      "area": "",
+      "phones": [
+        "01 23 61 06 49"
+      ]
+    }
+  },
+  {
+    "slug": "parakou-pharmacie-okedama",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Okédama",
+      "commune": "Parakou",
+      "area": "Okédama",
+      "phones": [
+        "01 58 05 55 61",
+        "01 57 28 08 59"
+      ]
+    }
+  },
+  {
+    "slug": "parakou-pharmacie-saint-benoit",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint Benoît",
+      "commune": "Parakou",
+      "area": "Marché Rose-Croix",
+      "phones": [
+        "01 65 53 08 08",
+        "01 65 51 64 64"
+      ]
+    }
+  },
+  {
+    "slug": "parakou-pharmacie-sante-vitale",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Santé Vitale",
+      "commune": "Parakou",
+      "area": "",
+      "phones": [
+        "01 23 10 05 36"
+      ]
+    }
+  },
+  {
+    "slug": "parakou-pharmacie-zongo-ii",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zongo II",
+      "commune": "Parakou",
+      "area": "Zongo",
+      "phones": [
+        "01 65 00 60 98",
+        "01 94 01 13 07"
+      ]
+    }
+  },
+  {
+    "slug": "pobe-pharmacie-grace-divine-pobe",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Grâce Divine Pobè",
+      "commune": "Pobè",
+      "area": "",
+      "phones": [
+        "01 61 91 01 92"
+      ]
+    }
+  },
+  {
+    "slug": "porto-novo-nouvelle-pharmacie-kandevie",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Kandévié",
+      "commune": "Porto-Novo",
+      "area": "Kandévié",
+      "phones": [
+        "01 65 00 05 08"
+      ]
+    }
+  },
+  {
+    "slug": "porto-novo-pharmacie-agbokou",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Agbokou",
+      "commune": "Porto-Novo",
+      "area": "Agbokou",
+      "phones": [
+        "01 95 84 69 23"
+      ]
+    }
+  },
+  {
+    "slug": "porto-novo-pharmacie-catchi",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Catchi",
+      "commune": "Porto-Novo",
+      "area": "Catchi",
+      "phones": [
+        "01 94 01 22 36"
+      ]
+    }
+  },
+  {
+    "slug": "porto-novo-pharmacie-du-cinquantenaire",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie du Cinquantenaire",
+      "commune": "Porto-Novo",
+      "area": "Adjakahouè",
+      "phones": [
+        "01 99 66 04 04",
+        "01 57 10 63 09"
+      ]
+    }
+  },
+  {
+    "slug": "porto-novo-pharmacie-louho",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Louho",
+      "commune": "Porto-Novo",
+      "area": "Louho",
+      "phones": [
+        "01 44 60 24 24"
+      ]
+    }
+  },
+  {
+    "slug": "porto-novo-pharmacie-oganla",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Oganla",
+      "commune": "Porto-Novo",
+      "area": "Oganla",
+      "phones": [
+        "01 94 01 39 88"
+      ]
+    }
+  },
+  {
+    "slug": "porto-novo-pharmacie-sainte-marie",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sainte Marie",
+      "commune": "Porto-Novo",
+      "area": "Tokpota",
+      "phones": [
+        "01 96 03 51 26",
+        "01 95 71 89 32"
+      ]
+    }
+  },
+  {
+    "slug": "savalou-pharmacie-lafia",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Lafia",
+      "commune": "Savalou",
+      "area": "Savalou",
+      "phones": [
+        "01 97 88 99 27"
+      ]
+    }
+  },
+  {
+    "slug": "savalou-pharmacie-saint-clement-de-tchetti",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Saint Clément de Tchetti",
+      "commune": "Savalou",
+      "area": "Tchetti",
+      "phones": [
+        "01 55 07 95 95",
+        "01 57 03 03 33"
+      ]
+    }
+  },
+  {
+    "slug": "save-pharmacie-abe-du-marche",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Abé du Marché",
+      "commune": "Savè",
+      "area": "",
+      "phones": [
+        "01 91 41 77 74"
+      ]
+    }
+  },
+  {
+    "slug": "seme-kpodji-nouvelle-pharmacie-dona-dei",
+    "checkedOn": "",
+    "data": {
+      "name": "Nouvelle Pharmacie Dona-Deï",
+      "commune": "Sèmè-Kpodji",
+      "area": "",
+      "phones": [
+        "01 52 58 76 76"
+      ]
+    }
+  },
+  {
+    "slug": "seme-kpodji-pharmacie-al-fatiha",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Al Fatiha",
+      "commune": "Sèmè-Kpodji",
+      "area": "",
+      "phones": [
+        "01 60 72 78 44"
+      ]
+    }
+  },
+  {
+    "slug": "seme-kpodji-pharmacie-l-harmonie",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie L'Harmonie",
+      "commune": "Sèmè-Kpodji",
+      "area": "",
+      "phones": [
+        "01 90 22 09 09"
+      ]
+    }
+  },
+  {
+    "slug": "tanguieta-pharmacie-tanguieta",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Tanguiéta",
+      "commune": "Tanguiéta",
+      "area": "",
+      "phones": [
+        "01 23 05 16 12",
+        "01 64 42 34 62",
+        "01 61 50 25 40"
+      ]
+    }
+  },
+  {
+    "slug": "tchaourou-houeze-pharma",
+    "checkedOn": "",
+    "data": {
+      "name": "Houézè Pharma",
+      "commune": "Tchaourou",
+      "area": "",
+      "phones": [
+        "01 23 62 56 76",
+        "01 64 42 65 55"
+      ]
+    }
+  },
+  {
+    "slug": "toffo-pharmacie-centrale-houegbo",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Centrale Houègbo",
+      "commune": "Toffo",
+      "area": "Houègbo gare, face au marché",
+      "phones": [
+        "01 90 66 86 96"
+      ]
+    }
+  },
+  {
+    "slug": "toffo-pharmacie-sehoue",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sèhouè",
+      "commune": "Toffo",
+      "area": "Vers le CEG Sèhouè",
+      "phones": [
+        "01 60 80 12 32"
+      ]
+    }
+  },
+  {
+    "slug": "tori-bossito-pharmacie-sainte-bernadette",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Sainte Bernadette",
+      "commune": "Tori-Bossito",
+      "area": "Entre la mairie et le CEG Agouako",
+      "phones": [
+        "01 65 79 41 90",
+        "01 97 32 91 05"
+      ]
+    }
+  },
+  {
+    "slug": "toviklin-pharmacie-du-carrefour-toviklin",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie du Carrefour Toviklin",
+      "commune": "Toviklin",
+      "area": "",
+      "phones": [
+        "01 67 48 42 53"
+      ]
+    }
+  },
+  {
+    "slug": "za-kpota-pharmacie-prielle-de-tindji",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Prielle de Tindji",
+      "commune": "Za-Kpota",
+      "area": "Tindji",
+      "phones": [
+        "01 67 20 20 87"
+      ]
+    }
+  },
+  {
+    "slug": "za-kpota-pharmacie-zakpota",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zakpota",
+      "commune": "Za-Kpota",
+      "area": "",
+      "phones": [
+        "01 57 97 24 08"
+      ]
+    }
+  },
+  {
+    "slug": "ze-pharmacie-le-lotus",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Le Lotus",
+      "commune": "Zè",
+      "area": "Carrefour Zè plaque",
+      "phones": [
+        "01 58 20 20 20",
+        "01 51 21 21 21"
+      ]
+    }
+  },
+  {
+    "slug": "ze-pharmacie-nouvelle-eve",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Nouvelle Ève",
+      "commune": "Zè",
+      "area": "Zè centre, Ahito",
+      "phones": [
+        "01 94 22 10 10"
+      ]
+    }
+  },
+  {
+    "slug": "zogbodomey-pharmacie-zogbodomey",
+    "checkedOn": "",
+    "data": {
+      "name": "Pharmacie Zogbodomey",
+      "commune": "Zogbodomey",
+      "area": "",
+      "phones": [
+        "01 63 13 36 90",
+        "01 94 01 42 58"
+      ]
+    }
+  }
+]

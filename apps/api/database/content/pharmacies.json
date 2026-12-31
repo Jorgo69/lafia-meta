@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "pharmacies",
+    "checkedOn": "2026-12-31",
+    "data": {
+      "title": "Pharmacies",
+      "illustration": "health",
+      "noticeTitle": "Appelle avant d'y aller",
+      "noticeText": "On ne sait pas laquelle est ouverte en ce moment.",
+      "sourceTitle": "Ordre national des pharmaciens du Bénin",
+      "sourceReference": "Listes du 23 au 29 novembre 2026. Il manque encore des pharmacies.",
+      "sourceTo": "https://www.onpb.bj/category/tour-de-garde/",
+      "sourceLinkText": "Voir qui est de garde"
+    }
+  }
+]

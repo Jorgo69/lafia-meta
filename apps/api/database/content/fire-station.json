@@ -1,0 +1,288 @@
+[
+  {
+    "slug": "banikoara",
+    "checkedOn": "",
+    "data": {
+      "department": "Alibori",
+      "name": "Banikoara",
+      "moov": "01 45 10 02 02",
+      "mtn": "01 51 23 25 84",
+      "celtiis": "01 49 10 76 88"
+    }
+  },
+  {
+    "slug": "malanville",
+    "checkedOn": "",
+    "data": {
+      "department": "Alibori",
+      "name": "Malanville",
+      "moov": "01 45 10 03 03",
+      "mtn": "01 51 17 63 72",
+      "celtiis": "01 49 10 76 97"
+    }
+  },
+  {
+    "slug": "kandi",
+    "checkedOn": "",
+    "data": {
+      "department": "Alibori",
+      "name": "Kandi",
+      "moov": "01 45 10 04 04",
+      "mtn": "01 51 14 59 50",
+      "celtiis": "01 49 67 21 66"
+    }
+  },
+  {
+    "slug": "tanguieta",
+    "checkedOn": "",
+    "data": {
+      "department": "Atacora",
+      "name": "Tanguiéta",
+      "moov": "01 45 10 05 05",
+      "mtn": "01 51 14 12 60",
+      "celtiis": "01 49 67 23 70"
+    }
+  },
+  {
+    "slug": "natitingou",
+    "checkedOn": "",
+    "data": {
+      "department": "Atacora",
+      "name": "Natitingou",
+      "moov": "01 45 10 06 06",
+      "mtn": "01 51 14 24 69",
+      "celtiis": "01 49 67 99 01"
+    }
+  },
+  {
+    "slug": "allada",
+    "checkedOn": "",
+    "data": {
+      "department": "Atlantique",
+      "name": "Allada",
+      "moov": "01 45 10 21 21",
+      "mtn": "01 51 10 79 47",
+      "celtiis": "01 92 75 92 48"
+    }
+  },
+  {
+    "slug": "ouidah",
+    "checkedOn": "",
+    "data": {
+      "department": "Atlantique",
+      "name": "Ouidah",
+      "moov": "01 45 10 22 22",
+      "mtn": "01 52 64 89 78",
+      "celtiis": "01 92 75 94 75"
+    }
+  },
+  {
+    "slug": "abomey-calavi",
+    "checkedOn": "",
+    "data": {
+      "department": "Atlantique",
+      "name": "Abomey-Calavi",
+      "moov": "01 45 10 23 23",
+      "mtn": "01 52 94 06 83",
+      "celtiis": "01 92 75 94 76"
+    }
+  },
+  {
+    "slug": "cococodji",
+    "checkedOn": "",
+    "data": {
+      "department": "Atlantique",
+      "name": "Cococodji",
+      "moov": "01 45 10 24 24",
+      "mtn": "01 52 58 76 98",
+      "celtiis": "01 92 75 95 41"
+    }
+  },
+  {
+    "slug": "ouidah-zone-industrielle-gdiz",
+    "checkedOn": "",
+    "data": {
+      "department": "Atlantique",
+      "name": "Ouidah (zone industrielle GDIZ)",
+      "moov": "01 45 10 25 25",
+      "mtn": "01 52 59 41 29",
+      "celtiis": "01 40 58 06 29"
+    }
+  },
+  {
+    "slug": "parakou",
+    "checkedOn": "",
+    "data": {
+      "department": "Borgou",
+      "name": "Parakou",
+      "moov": "01 45 10 07 07",
+      "mtn": "01 52 98 01 33",
+      "celtiis": "01 43 81 77 02"
+    }
+  },
+  {
+    "slug": "dassa-zoume",
+    "checkedOn": "",
+    "data": {
+      "department": "Collines",
+      "name": "Dassa-Zoumè",
+      "moov": "01 45 10 11 11",
+      "mtn": "01 52 87 59 72",
+      "celtiis": "01 43 81 78 28"
+    }
+  },
+  {
+    "slug": "savalou",
+    "checkedOn": "",
+    "data": {
+      "department": "Collines",
+      "name": "Savalou",
+      "moov": "01 45 10 12 12",
+      "mtn": "01 52 56 76 68",
+      "celtiis": "01 43 81 78 55"
+    }
+  },
+  {
+    "slug": "djougou",
+    "checkedOn": "",
+    "data": {
+      "department": "Donga",
+      "name": "Djougou",
+      "moov": "01 45 10 08 08",
+      "mtn": "01 52 59 00 36",
+      "celtiis": "01 43 81 79 33"
+    }
+  },
+  {
+    "slug": "bassila",
+    "checkedOn": "",
+    "data": {
+      "department": "Donga",
+      "name": "Bassila",
+      "moov": "01 45 10 09 09",
+      "mtn": "01 52 64 11 94",
+      "celtiis": "01 43 81 41 72"
+    }
+  },
+  {
+    "slug": "cotonou-saint-jean",
+    "checkedOn": "",
+    "data": {
+      "department": "Littoral",
+      "name": "Cotonou, Saint-Jean",
+      "moov": "01 45 10 18 18",
+      "mtn": "01 52 41 22 99",
+      "celtiis": "01 43 81 84 19"
+    }
+  },
+  {
+    "slug": "cotonou-sodjatime",
+    "checkedOn": "",
+    "data": {
+      "department": "Littoral",
+      "name": "Cotonou, Sodjatimè",
+      "moov": "01 45 10 19 19",
+      "mtn": "01 52 65 45 82",
+      "celtiis": "01 43 82 04 77"
+    }
+  },
+  {
+    "slug": "cotonou-tokpa",
+    "checkedOn": "",
+    "data": {
+      "department": "Littoral",
+      "name": "Cotonou, Tokpa",
+      "moov": "01 45 10 20 20",
+      "mtn": "01 52 57 10 17",
+      "celtiis": "01 43 82 14 45"
+    }
+  },
+  {
+    "slug": "lokossa",
+    "checkedOn": "",
+    "data": {
+      "department": "Mono et Couffo",
+      "name": "Lokossa",
+      "moov": "01 45 10 26 26",
+      "mtn": "01 52 70 75 07",
+      "celtiis": "01 43 92 14 28"
+    }
+  },
+  {
+    "slug": "dogbo",
+    "checkedOn": "",
+    "data": {
+      "department": "Mono et Couffo",
+      "name": "Dogbo",
+      "moov": "01 45 10 27 27",
+      "mtn": "01 52 55 07 93",
+      "celtiis": "01 43 82 15 25"
+    }
+  },
+  {
+    "slug": "come",
+    "checkedOn": "",
+    "data": {
+      "department": "Mono et Couffo",
+      "name": "Comè",
+      "moov": "01 45 10 28 28",
+      "mtn": "01 52 59 00 37",
+      "celtiis": "01 43 82 42 54"
+    }
+  },
+  {
+    "slug": "porto-novo",
+    "checkedOn": "",
+    "data": {
+      "department": "Ouémé et Plateau",
+      "name": "Porto-Novo",
+      "moov": "01 45 10 15 15",
+      "mtn": "01 52 56 52 45",
+      "celtiis": "01 43 82 45 48"
+    }
+  },
+  {
+    "slug": "seme-krake",
+    "checkedOn": "",
+    "data": {
+      "department": "Ouémé et Plateau",
+      "name": "Sèmè-Kraké",
+      "moov": "01 45 10 16 16",
+      "mtn": "01 52 73 50 97",
+      "celtiis": "01 43 82 33 31"
+    }
+  },
+  {
+    "slug": "pobe",
+    "checkedOn": "",
+    "data": {
+      "department": "Ouémé et Plateau",
+      "name": "Pobè",
+      "moov": "01 45 10 17 17",
+      "mtn": "01 52 71 32 54",
+      "celtiis": "01 43 82 52 42"
+    }
+  },
+  {
+    "slug": "bohicon",
+    "checkedOn": "",
+    "data": {
+      "department": "Zou",
+      "name": "Bohicon",
+      "moov": "01 45 10 13 13",
+      "mtn": "01 52 73 64 72",
+      "celtiis": "01 43 82 52 42"
+    }
+  },
+  {
+    "slug": "cove",
+    "checkedOn": "",
+    "data": {
+      "department": "Zou",
+      "name": "Covè",
+      "moov": "01 45 10 14 14",
+      "mtn": "01 52 88 83 04",
+      "celtiis": "01 43 82 52 62"
+    }
+  }
+]

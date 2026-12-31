@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "emergency",
+    "checkedOn": "",
+    "data": {
+      "title": "Numéros d'urgence",
+      "keywords": "sos secours ambulance incendie urgent",
+      "callTitle": "Quoi dire au téléphone",
+      "callSteps": [
+        {
+          "title": "Dis où tu es",
+          "text": "Ville, quartier, et un endroit connu à côté : école, marché, église, mosquée."
+        },
+        {
+          "title": "Dis ce qui se passe",
+          "text": "Combien de personnes, et si quelqu'un est blessé."
+        },
+        {
+          "title": "Ne raccroche pas le premier",
+          "text": "On peut te dire quoi faire en attendant."
+        }
+      ],
+      "fireTitle": "Pompiers près de chez toi",
+      "fireHint": "Choisis ta commune. On la garde sur ton téléphone.",
+      "fireSource": "Liste publiée par le ministère, à confirmer.",
+      "sourceTitle": "Liste des numéros courts d'urgence et d'assistance",
+      "sourceReference": "ARCEP Bénin, 1er juin 2026",
+      "sourceTo": "https://arcep.bj/les-ressources-en-numerotation/",
+      "sourceLinkText": "Voir la liste officielle"
+    }
+  }
+]

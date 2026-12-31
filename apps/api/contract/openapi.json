@@ -1,0 +1,2626 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "API de Lafia",
+    "version": "1"
+  },
+  "servers": [
+    {
+      "url": "/api/v1"
+    }
+  ],
+  "paths": {
+    "/site": {
+      "get": {
+        "summary": "Réglages communs",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Site"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/home": {
+      "get": {
+        "summary": "Accueil",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HomeContent"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/search": {
+      "get": {
+        "summary": "Pages trouvables",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SearchEntry"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/citizen": {
+      "get": {
+        "summary": "229 Citoyen",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CitizenContent"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/topics/{slug}": {
+      "get": {
+        "summary": "Une rubrique",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TopicContent"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/guides/{slug}": {
+      "get": {
+        "summary": "Une fiche",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Guide"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ussd": {
+      "get": {
+        "summary": "Codes USSD",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UssdContent"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pharmacies": {
+      "get": {
+        "summary": "Pharmacies",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PharmaciesContent"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tips": {
+      "get": {
+        "summary": "Conseils",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TipsContent"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/more": {
+      "get": {
+        "summary": "Plus",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MoreContent"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pages/{slug}": {
+      "get": {
+        "summary": "Page d'information",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageContent"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/offline": {
+      "get": {
+        "summary": "Tout ce que le téléphone garde",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OfflineContent"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/session": {
+      "get": {
+        "summary": "Personne connectée",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TeamUser"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/schema": {
+      "get": {
+        "summary": "Natures de contenu",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/overview": {
+      "get": {
+        "summary": "Tableau de bord",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Overview"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/entries": {
+      "get": {
+        "summary": "Éléments d'une nature",
+        "parameters": [
+          {
+            "name": "type",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EntryRow"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/entries/{id}": {
+      "get": {
+        "summary": "Un élément",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Entry"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/texts": {
+      "get": {
+        "summary": "Textes à traduire",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Langue demandée ; ce qui manque reste en français.",
+            "required": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TextToTranslate"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/laws": {
+      "get": {
+        "summary": "Lois repérées",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/LawAlert"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/team": {
+      "get": {
+        "summary": "Équipe et rôles",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Réponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Team"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Checked": {
+        "type": "object",
+        "properties": {
+          "checkedOn": {
+            "type": "string",
+            "description": "Jour de la confirmation (« 2026-12-31 ») ; vide : pas encore confirmée."
+          }
+        },
+        "required": [
+          "checkedOn"
+        ],
+        "additionalProperties": false,
+        "description": "Information à confirmer par l'équipe ; l'admin pose la date, et la mention disparaît du site."
+      },
+      "SourceInfo": {
+        "type": "object",
+        "properties": {
+          "checkedOn": {
+            "type": "string",
+            "description": "Jour de la confirmation (« 2026-12-31 ») ; vide : pas encore confirmée."
+          },
+          "title": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "linkText": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "checkedOn",
+          "linkText",
+          "reference",
+          "title",
+          "to"
+        ],
+        "additionalProperties": false,
+        "description": "D'où vient une information."
+      },
+      "EmergencyNumber": {
+        "type": "object",
+        "properties": {
+          "checkedOn": {
+            "type": "string",
+            "description": "Jour de la confirmation (« 2026-12-31 ») ; vide : pas encore confirmée."
+          },
+          "number": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "hint": {
+            "type": "string",
+            "description": "Quand l'appeler, en peu de mots."
+          }
+        },
+        "required": [
+          "checkedOn",
+          "label",
+          "number"
+        ],
+        "additionalProperties": false
+      },
+      "FireStation": {
+        "type": "object",
+        "properties": {
+          "checkedOn": {
+            "type": "string",
+            "description": "Jour de la confirmation (« 2026-12-31 ») ; vide : pas encore confirmée."
+          },
+          "department": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "moov": {
+            "type": "string"
+          },
+          "mtn": {
+            "type": "string"
+          },
+          "celtiis": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "celtiis",
+          "checkedOn",
+          "department",
+          "moov",
+          "mtn",
+          "name"
+        ],
+        "additionalProperties": false,
+        "description": "Centre de pompiers : chaque réseau a son numéro."
+      },
+      "Emergency": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "numbers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EmergencyNumber"
+            },
+            "description": "Danger immédiat : le panneau rouge, partout dans le site."
+          },
+          "groups": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "numbers": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EmergencyNumber"
+                  }
+                }
+              },
+              "required": [
+                "title",
+                "numbers"
+              ],
+              "additionalProperties": false
+            },
+            "description": "Les autres numéros, rangés par besoin."
+          },
+          "fireStations": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "hint": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string"
+              },
+              "stations": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/FireStation"
+                }
+              }
+            },
+            "required": [
+              "title",
+              "hint",
+              "source",
+              "stations"
+            ],
+            "additionalProperties": false
+          },
+          "call": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "title"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "title",
+              "steps"
+            ],
+            "additionalProperties": false,
+            "description": "Quoi dire au téléphone."
+          },
+          "source": {
+            "$ref": "#/components/schemas/SourceInfo"
+          }
+        },
+        "required": [
+          "title",
+          "numbers",
+          "groups",
+          "fireStations",
+          "call",
+          "source"
+        ],
+        "additionalProperties": false,
+        "description": "Tout ce qu'il faut pour demander de l'aide."
+      },
+      "Site": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "menu": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/NavEntry"
+            }
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value",
+                "label"
+              ],
+              "additionalProperties": false
+            },
+            "description": "Langues visibles ; la première est celle de l'original."
+          },
+          "language": {
+            "type": "string",
+            "description": "Langue réellement servie : l'original tant que la traduction manque."
+          },
+          "emergency": {
+            "$ref": "#/components/schemas/Emergency"
+          },
+          "texts": {
+            "type": "object",
+            "properties": {
+              "site": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              },
+              "components": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "site",
+              "components"
+            ],
+            "additionalProperties": false,
+            "description": "Textes changés dans l'admin, par nom ; les autres gardent ceux du site."
+          },
+          "colors": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ColorChange"
+            },
+            "description": "Couleurs changées dans l'admin."
+          }
+        },
+        "required": [
+          "name",
+          "menu",
+          "languages",
+          "language",
+          "emergency",
+          "texts",
+          "colors"
+        ],
+        "additionalProperties": false,
+        "description": "Ce que tous les écrans partagent, réglé dans l'admin."
+      },
+      "NavEntry": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string",
+            "description": "Page (« /citoyen »)."
+          },
+          "label": {
+            "type": "string"
+          },
+          "icon": {
+            "$ref": "#/components/schemas/IconName"
+          }
+        },
+        "required": [
+          "to",
+          "label",
+          "icon"
+        ],
+        "additionalProperties": false
+      },
+      "IconName": {
+        "type": "string",
+        "enum": [
+          "house",
+          "scale",
+          "hash",
+          "menu",
+          "arrow-left",
+          "arrow-right",
+          "chevron-right",
+          "chevron-down",
+          "x",
+          "search",
+          "phone",
+          "mic",
+          "volume-2",
+          "pause",
+          "play",
+          "share-2",
+          "send",
+          "download",
+          "copy",
+          "flag",
+          "map-pin",
+          "sliders-horizontal",
+          "printer",
+          "bookmark",
+          "bookmark-check",
+          "undo-2",
+          "external-link",
+          "siren",
+          "shield",
+          "file-text",
+          "house-heart",
+          "baby",
+          "user-search",
+          "car",
+          "key-round",
+          "map",
+          "wallet",
+          "briefcase",
+          "message-square-warning",
+          "shopping-bag",
+          "scroll-text",
+          "landmark",
+          "pill",
+          "hospital",
+          "droplets",
+          "check",
+          "circle-check",
+          "clock",
+          "triangle-alert",
+          "circle-x",
+          "info",
+          "lightbulb",
+          "search-x",
+          "hourglass",
+          "wifi-off",
+          "refresh-cw",
+          "loader-circle",
+          "languages",
+          "sun",
+          "sun-medium",
+          "moon",
+          "sun-moon",
+          "settings",
+          "pencil",
+          "trash-2",
+          "eye",
+          "eye-off",
+          "history",
+          "plus",
+          "minus",
+          "arrow-up",
+          "arrow-down",
+          "arrow-up-down",
+          "list-ordered",
+          "circle-question-mark",
+          "grip-vertical",
+          "users",
+          "lock"
+        ]
+      },
+      "ColorChange": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "light": {
+            "type": "string"
+          },
+          "dark": {
+            "type": "string"
+          },
+          "sun": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "light",
+          "dark",
+          "sun"
+        ],
+        "additionalProperties": false,
+        "description": "Couleur du design system remplacée, dans ses trois modes."
+      },
+      "Topic": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "hint": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "tint": {
+            "$ref": "#/components/schemas/Tint"
+          }
+        },
+        "required": [
+          "to",
+          "title",
+          "hint",
+          "illustration",
+          "tint"
+        ],
+        "additionalProperties": false,
+        "description": "Rubrique de 229 Citoyen."
+      },
+      "IllustrationName": {
+        "type": "string",
+        "enum": [
+          "hello",
+          "police",
+          "home",
+          "work",
+          "family",
+          "scam",
+          "health",
+          "empty",
+          "cut",
+          "lost"
+        ]
+      },
+      "Tint": {
+        "type": "string",
+        "enum": [
+          "indigo",
+          "yellow",
+          "green",
+          "red",
+          "violet"
+        ]
+      },
+      "GuideSummary": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "hint": {
+            "type": "string"
+          },
+          "icon": {
+            "$ref": "#/components/schemas/IconName"
+          }
+        },
+        "required": [
+          "to",
+          "title",
+          "hint",
+          "icon"
+        ],
+        "additionalProperties": false,
+        "description": "Fiche dans une liste."
+      },
+      "TopicContent": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "hint": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "tint": {
+            "$ref": "#/components/schemas/Tint"
+          },
+          "guides": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GuideSummary"
+            }
+          }
+        },
+        "required": [
+          "guides",
+          "hint",
+          "illustration",
+          "tint",
+          "title",
+          "to"
+        ],
+        "additionalProperties": false
+      },
+      "Law": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Ce qu'elle règle, en mots simples."
+          },
+          "reference": {
+            "type": "string",
+            "description": "Titre officiel abrégé et date (« Loi n° 2026-18 du 10 novembre 2026 »)."
+          },
+          "to": {
+            "type": "string",
+            "description": "Page du texte sur le site officiel."
+          }
+        },
+        "required": [
+          "title",
+          "reference",
+          "to"
+        ],
+        "additionalProperties": false
+      },
+      "CitizenContent": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "topicsTitle": {
+            "type": "string"
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Topic"
+            }
+          },
+          "lawsTitle": {
+            "type": "string"
+          },
+          "lawsHint": {
+            "type": "string"
+          },
+          "laws": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Law"
+            }
+          }
+        },
+        "required": [
+          "title",
+          "illustration",
+          "topicsTitle",
+          "topics",
+          "lawsTitle",
+          "lawsHint",
+          "laws"
+        ],
+        "additionalProperties": false,
+        "description": "Accueil de 229 Citoyen."
+      },
+      "Guide": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "topic": {
+            "type": "object",
+            "properties": {
+              "to": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "to",
+              "title"
+            ],
+            "additionalProperties": false
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Block"
+            },
+            "description": "Vide : la fiche s'écrit encore ; seuls les numéros utiles s'affichent."
+          },
+          "numbers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EmergencyNumber"
+            },
+            "description": "Qui appeler pour cette situation."
+          },
+          "verified": {
+            "type": "boolean",
+            "description": "Relue par un juriste."
+          },
+          "sensitive": {
+            "type": "boolean",
+            "description": "Situation dangereuse à montrer : la page propose de partir vite."
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GuideSummary"
+            }
+          }
+        },
+        "required": [
+          "title",
+          "illustration",
+          "topic",
+          "blocks",
+          "numbers",
+          "verified",
+          "sensitive",
+          "related"
+        ],
+        "additionalProperties": false
+      },
+      "Block": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/TextBlock"
+          },
+          {
+            "$ref": "#/components/schemas/StepsBlock"
+          },
+          {
+            "$ref": "#/components/schemas/NoteBlock"
+          },
+          {
+            "$ref": "#/components/schemas/DoDontBlock"
+          },
+          {
+            "$ref": "#/components/schemas/FactsBlock"
+          },
+          {
+            "$ref": "#/components/schemas/QuestionBlock"
+          },
+          {
+            "$ref": "#/components/schemas/CallBlock"
+          },
+          {
+            "$ref": "#/components/schemas/SourceBlock"
+          }
+        ]
+      },
+      "TextBlock": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "const": "text"
+          },
+          "title": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "text",
+          "title"
+        ],
+        "additionalProperties": false
+      },
+      "StepsBlock": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "const": "steps"
+          },
+          "title": {
+            "type": "string"
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StepDraft"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "steps",
+          "title"
+        ],
+        "additionalProperties": false
+      },
+      "StepDraft": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "text"
+        ],
+        "additionalProperties": false
+      },
+      "NoteBlock": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "const": "note"
+          },
+          "note": {
+            "$ref": "#/components/schemas/NoteKind"
+          },
+          "title": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "note",
+          "text",
+          "title"
+        ],
+        "additionalProperties": false
+      },
+      "NoteKind": {
+        "type": "string",
+        "enum": [
+          "law",
+          "tip",
+          "warning",
+          "danger"
+        ]
+      },
+      "DoDontBlock": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "const": "doDont"
+          },
+          "dos": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "donts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "donts",
+          "dos",
+          "id",
+          "kind"
+        ],
+        "additionalProperties": false
+      },
+      "FactsBlock": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "const": "facts"
+          },
+          "facts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FactDraft"
+            }
+          }
+        },
+        "required": [
+          "facts",
+          "id",
+          "kind"
+        ],
+        "additionalProperties": false
+      },
+      "FactDraft": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "value",
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "QuestionBlock": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "const": "question"
+          },
+          "title": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "text",
+          "title"
+        ],
+        "additionalProperties": false
+      },
+      "CallBlock": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "const": "call"
+          },
+          "number": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "label",
+          "number"
+        ],
+        "additionalProperties": false
+      },
+      "SourceBlock": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "const": "source"
+          },
+          "title": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "checkedOn": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "checkedOn",
+          "id",
+          "kind",
+          "reference",
+          "title",
+          "to"
+        ],
+        "additionalProperties": false
+      },
+      "Service": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "hint": {
+            "type": "string"
+          },
+          "icon": {
+            "$ref": "#/components/schemas/IconName"
+          },
+          "tint": {
+            "$ref": "#/components/schemas/Tint"
+          }
+        },
+        "required": [
+          "to",
+          "title",
+          "hint",
+          "icon",
+          "tint"
+        ],
+        "additionalProperties": false
+      },
+      "HomeContent": {
+        "type": "object",
+        "properties": {
+          "seo": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "description"
+            ],
+            "additionalProperties": false,
+            "description": "Titre de l'onglet et résumé pour les moteurs de recherche."
+          },
+          "title": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "searchPlaceholder": {
+            "type": "string"
+          },
+          "topicsTitle": {
+            "type": "string"
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Topic"
+            }
+          },
+          "servicesTitle": {
+            "type": "string"
+          },
+          "services": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Service"
+            }
+          }
+        },
+        "required": [
+          "seo",
+          "title",
+          "illustration",
+          "searchPlaceholder",
+          "topicsTitle",
+          "topics",
+          "servicesTitle",
+          "services"
+        ],
+        "additionalProperties": false
+      },
+      "UssdCode": {
+        "type": "object",
+        "properties": {
+          "checkedOn": {
+            "type": "string",
+            "description": "Jour de la confirmation (« 2026-12-31 ») ; vide : pas encore confirmée."
+          },
+          "code": {
+            "type": "string",
+            "description": "Ce qu'on lit (« *126*code# »)."
+          },
+          "dial": {
+            "type": "string",
+            "description": "Ce qu'on compose, quand la personne doit finir elle-même (« *126* »)."
+          },
+          "label": {
+            "type": "string"
+          },
+          "hint": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "checkedOn",
+          "code",
+          "hint",
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "UssdContent": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "warning": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "text"
+            ],
+            "additionalProperties": false
+          },
+          "networks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "groups": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "title": {
+                        "type": "string"
+                      },
+                      "codes": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/UssdCode"
+                        }
+                      }
+                    },
+                    "required": [
+                      "title",
+                      "codes"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "value",
+                "label",
+                "groups"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "source": {
+            "$ref": "#/components/schemas/SourceInfo"
+          }
+        },
+        "required": [
+          "title",
+          "illustration",
+          "warning",
+          "networks",
+          "source"
+        ],
+        "additionalProperties": false,
+        "description": "Codes USSD, réseau par réseau."
+      },
+      "Pharmacy": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "commune": {
+            "type": "string"
+          },
+          "area": {
+            "type": "string",
+            "description": "Quartier ou repère ; vide si la liste ne le dit pas."
+          },
+          "phones": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "mapTo": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "commune",
+          "area",
+          "phones",
+          "mapTo"
+        ],
+        "additionalProperties": false
+      },
+      "PharmaciesContent": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "notice": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "text"
+            ],
+            "additionalProperties": false
+          },
+          "pharmacies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Pharmacy"
+            }
+          },
+          "source": {
+            "$ref": "#/components/schemas/SourceInfo"
+          }
+        },
+        "required": [
+          "title",
+          "illustration",
+          "notice",
+          "pharmacies",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "Tip": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "description": "Un des thèmes de la page."
+          },
+          "title": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string",
+            "description": "Page qui aide à aller plus loin."
+          },
+          "linkText": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "category",
+          "title",
+          "text"
+        ],
+        "additionalProperties": false
+      },
+      "TipsContent": {
+        "type": "object",
+        "properties": {
+          "checkedOn": {
+            "type": "string",
+            "description": "Jour de la confirmation (« 2026-12-31 ») ; vide : pas encore confirmée."
+          },
+          "title": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChoiceOption"
+            }
+          },
+          "tips": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Tip"
+            }
+          }
+        },
+        "required": [
+          "categories",
+          "checkedOn",
+          "illustration",
+          "tips",
+          "title"
+        ],
+        "additionalProperties": false
+      },
+      "ChoiceOption": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "hint": {
+            "type": "string",
+            "description": "Précision sous le libellé."
+          },
+          "icon": {
+            "$ref": "#/components/schemas/IconName"
+          },
+          "keywords": {
+            "type": "string",
+            "description": "Autres mots qui mènent à ce choix, jamais affichés (« patron, paie »)."
+          },
+          "count": {
+            "type": "number",
+            "description": "Nombre de résultats derrière ce choix."
+          },
+          "disabled": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "value",
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "MoreContent": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "groups": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "links": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Service"
+                  }
+                }
+              },
+              "required": [
+                "title",
+                "links"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "title",
+          "illustration",
+          "groups"
+        ],
+        "additionalProperties": false,
+        "description": "Page « Plus » : des liens rangés par groupe."
+      },
+      "PageContent": {
+        "type": "object",
+        "properties": {
+          "checkedOn": {
+            "type": "string",
+            "description": "Jour de la confirmation (« 2026-12-31 ») ; vide : pas encore confirmée."
+          },
+          "title": {
+            "type": "string"
+          },
+          "illustration": {
+            "$ref": "#/components/schemas/IllustrationName"
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Block"
+            }
+          }
+        },
+        "required": [
+          "blocks",
+          "checkedOn",
+          "illustration",
+          "title"
+        ],
+        "additionalProperties": false,
+        "description": "Page d'information, écrite avec les mêmes blocs qu'une fiche."
+      },
+      "OfflineContent": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "string",
+            "description": "Change dès qu'un contenu change : le téléphone ne retélécharge que dans ce cas."
+          },
+          "savedOn": {
+            "type": "string",
+            "description": "Jour de cette version (« 2026-12-31 »)."
+          },
+          "paths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Toutes les adresses de contenu (« guides/louer »)."
+          }
+        },
+        "required": [
+          "version",
+          "savedOn",
+          "paths"
+        ],
+        "additionalProperties": false,
+        "description": "Ce que le téléphone garde pour lire sans internet."
+      },
+      "SearchEntry": {
+        "$ref": "#/components/schemas/ChoiceOption",
+        "description": "Page trouvable par la recherche ; `value` est son adresse."
+      },
+      "Permission": {
+        "type": "string",
+        "enum": [
+          "edit",
+          "publish",
+          "confirm",
+          "translate",
+          "laws",
+          "settings",
+          "team"
+        ],
+        "description": "Droits qu'un rôle peut donner."
+      },
+      "Role": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "permissions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Permission"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "permissions"
+        ],
+        "additionalProperties": false
+      },
+      "TeamUser": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "active": {
+            "type": "boolean"
+          },
+          "lastLoginAt": {
+            "type": "string",
+            "description": "Dernière connexion ; vide : jamais."
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "email",
+          "active",
+          "lastLoginAt",
+          "role"
+        ],
+        "additionalProperties": false
+      },
+      "Team": {
+        "type": "object",
+        "properties": {
+          "users": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TeamUser"
+            }
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Role"
+            }
+          },
+          "permissions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "$ref": "#/components/schemas/Permission"
+                },
+                "label": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value",
+                "label"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "users",
+          "roles",
+          "permissions"
+        ],
+        "additionalProperties": false
+      },
+      "FieldKind": {
+        "type": "string",
+        "enum": [
+          "text",
+          "longText",
+          "choice",
+          "icon",
+          "illustration",
+          "tint",
+          "color",
+          "path",
+          "url",
+          "phone",
+          "phones",
+          "dial",
+          "boolean",
+          "reference",
+          "references",
+          "rows",
+          "lines",
+          "blocks",
+          "map"
+        ]
+      },
+      "ContentField": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/FieldKind"
+          },
+          "label": {
+            "type": "string"
+          },
+          "help": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "translated": {
+            "type": "boolean"
+          },
+          "of": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Nature des éléments à choisir, pour un lien."
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ContentField"
+            },
+            "description": "Champs de chaque ligne."
+          }
+        },
+        "required": [
+          "name",
+          "kind",
+          "label",
+          "help",
+          "required",
+          "translated",
+          "of",
+          "fields"
+        ],
+        "additionalProperties": false,
+        "description": "Un champ d'un contenu : l'admin en tire son formulaire."
+      },
+      "ContentType": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "group": {
+            "type": "string",
+            "description": "Rubrique de l'admin."
+          },
+          "label": {
+            "type": "string"
+          },
+          "help": {
+            "type": "string"
+          },
+          "single": {
+            "type": "boolean",
+            "description": "Un seul élément, jamais ajouté ni retiré."
+          },
+          "confirmed": {
+            "type": "boolean",
+            "description": "Porte une date de confirmation."
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ContentField"
+            }
+          }
+        },
+        "required": [
+          "type",
+          "group",
+          "label",
+          "help",
+          "single",
+          "confirmed",
+          "fields"
+        ],
+        "additionalProperties": false,
+        "description": "Une nature de contenu."
+      },
+      "Schema": {
+        "type": "object",
+        "properties": {
+          "types": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ContentType"
+            }
+          },
+          "blocks": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ContentField"
+              }
+            }
+          },
+          "texts": {
+            "type": "object",
+            "properties": {
+              "site": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              },
+              "components": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "site",
+              "components"
+            ],
+            "additionalProperties": false,
+            "description": "Boutons et messages d'origine, par nom."
+          }
+        },
+        "required": [
+          "types",
+          "blocks",
+          "texts"
+        ],
+        "additionalProperties": false
+      },
+      "EntryData": {
+        "type": "object",
+        "additionalProperties": {},
+        "description": "Valeurs d'un élément, par nom de champ."
+      },
+      "EntryStatus": {
+        "type": "string",
+        "enum": [
+          "draft",
+          "published",
+          "changed",
+          "archived"
+        ]
+      },
+      "EntryRow": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/EntryStatus"
+          },
+          "checkedOn": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "edition": {
+            "type": "string",
+            "description": "Empreinte de ce qu'on voit, à renvoyer avec chaque action : l'API refuse si quelqu'un a changé l'élément entre-temps."
+          },
+          "data": {
+            "$ref": "#/components/schemas/EntryData"
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "slug",
+          "status",
+          "checkedOn",
+          "updatedAt",
+          "edition",
+          "data"
+        ],
+        "additionalProperties": false,
+        "description": "Un élément dans une liste."
+      },
+      "EntryRevision": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "created",
+              "published",
+              "archived",
+              "unarchived",
+              "confirmed",
+              "unconfirmed"
+            ]
+          },
+          "by": {
+            "type": "string",
+            "description": "Qui ; vide : le système."
+          },
+          "at": {
+            "type": "string"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EntryData"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "action",
+          "by",
+          "at",
+          "data"
+        ],
+        "additionalProperties": false
+      },
+      "Entry": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/EntryStatus"
+          },
+          "checkedOn": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "edition": {
+            "type": "string",
+            "description": "Empreinte de ce qu'on voit, à renvoyer avec chaque action : l'API refuse si quelqu'un a changé l'élément entre-temps."
+          },
+          "data": {
+            "$ref": "#/components/schemas/EntryData"
+          },
+          "published": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EntryData"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Ce que le site montre ; null : jamais publié."
+          },
+          "revisions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EntryRevision"
+            }
+          }
+        },
+        "required": [
+          "checkedOn",
+          "data",
+          "edition",
+          "id",
+          "published",
+          "revisions",
+          "slug",
+          "status",
+          "type",
+          "updatedAt"
+        ],
+        "additionalProperties": false
+      },
+      "TextStatus": {
+        "type": "string",
+        "enum": [
+          "missing",
+          "draft",
+          "valid",
+          "stale"
+        ]
+      },
+      "TextToTranslate": {
+        "type": "object",
+        "properties": {
+          "entryId": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/TextStatus"
+          }
+        },
+        "required": [
+          "entryId",
+          "type",
+          "path",
+          "label",
+          "source",
+          "text",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      "Overview": {
+        "type": "object",
+        "properties": {
+          "unconfirmed": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "count": {
+                  "type": "number"
+                },
+                "total": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "type",
+                "label",
+                "count",
+                "total"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "waiting": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "count": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "type",
+                "label",
+                "count"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "valid": {
+                  "type": "number"
+                },
+                "total": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "code",
+                "label",
+                "valid",
+                "total"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "laws": {
+            "type": "number",
+            "description": "Textes officiels qui attendent une décision."
+          }
+        },
+        "required": [
+          "unconfirmed",
+          "waiting",
+          "languages",
+          "laws"
+        ],
+        "additionalProperties": false
+      },
+      "LawAlert": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "new",
+              "kept",
+              "ignored"
+            ]
+          },
+          "foundAt": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "reference",
+          "title",
+          "url",
+          "status",
+          "foundAt"
+        ],
+        "additionalProperties": false
+      },
+      "Refusal": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string"
+          },
+          "errors": {
+            "type": "object",
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "required": [
+          "message"
+        ],
+        "additionalProperties": false,
+        "description": "Refus de l'API : un message, et les champs en cause (« blocks.0.title »)."
+      }
+    }
+  }
+}

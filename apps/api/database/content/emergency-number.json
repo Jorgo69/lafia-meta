@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "118",
+    "checkedOn": "",
+    "data": {
+      "number": "118",
+      "label": "Pompiers",
+      "hint": "Feu, accident",
+      "group": ""
+    }
+  },
+  {
+    "slug": "117",
+    "checkedOn": "",
+    "data": {
+      "number": "117",
+      "label": "Police",
+      "hint": "Vol, agression",
+      "group": ""
+    }
+  },
+  {
+    "slug": "112",
+    "checkedOn": "",
+    "data": {
+      "number": "112",
+      "label": "SAMU",
+      "hint": "Malade, blessé",
+      "group": ""
+    }
+  },
+  {
+    "slug": "138",
+    "checkedOn": "",
+    "data": {
+      "number": "138",
+      "label": "Aide aux enfants",
+      "hint": "Enfant battu, abusé ou forcé. Gratuit, jour et nuit",
+      "group": "enfants-et-femmes-en-danger"
+    }
+  },
+  {
+    "slug": "160",
+    "checkedOn": "",
+    "data": {
+      "number": "160",
+      "label": "Brigade des mineurs",
+      "hint": "La police qui protège les enfants",
+      "group": "enfants-et-femmes-en-danger"
+    }
+  },
+  {
+    "slug": "114",
+    "checkedOn": "",
+    "data": {
+      "number": "114",
+      "label": "Institut national de la femme",
+      "hint": "Violences contre une femme ou une fille",
+      "group": "enfants-et-femmes-en-danger"
+    }
+  },
+  {
+    "slug": "116",
+    "checkedOn": "",
+    "data": {
+      "number": "116",
+      "label": "Police républicaine",
+      "hint": "L'autre numéro de la police",
+      "group": "autres-services"
+    }
+  },
+  {
+    "slug": "136",
+    "checkedOn": "",
+    "data": {
+      "number": "136",
+      "label": "Ministère de la Santé",
+      "hint": "Une question de santé",
+      "group": "autres-services"
+    }
+  },
+  {
+    "slug": "150",
+    "checkedOn": "",
+    "data": {
+      "number": "150",
+      "label": "Protection des données (APDP)",
+      "hint": "Tes photos ou tes informations utilisées sans ton accord",
+      "group": "autres-services"
+    }
+  },
+  {
+    "slug": "131",
+    "checkedOn": "",
+    "data": {
+      "number": "131",
+      "label": "ARCEP",
+      "hint": "Un souci avec ton opérateur de téléphone",
+      "group": "autres-services"
+    }
+  }
+]

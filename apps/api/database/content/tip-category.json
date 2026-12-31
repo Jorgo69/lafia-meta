@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "phone",
+    "checkedOn": "",
+    "data": {
+      "label": "Téléphone",
+      "icon": "phone"
+    }
+  },
+  {
+    "slug": "home",
+    "checkedOn": "",
+    "data": {
+      "label": "Maison",
+      "icon": "house"
+    }
+  },
+  {
+    "slug": "health",
+    "checkedOn": "",
+    "data": {
+      "label": "Santé",
+      "icon": "pill"
+    }
+  },
+  {
+    "slug": "outside",
+    "checkedOn": "",
+    "data": {
+      "label": "Dehors",
+      "icon": "map-pin"
+    }
+  }
+]

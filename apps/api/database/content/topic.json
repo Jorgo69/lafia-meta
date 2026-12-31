@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "police-justice",
+    "checkedOn": "",
+    "data": {
+      "title": "Police et justice",
+      "hint": "Contrôle, garde à vue, plainte",
+      "illustration": "police",
+      "tint": "indigo"
+    }
+  },
+  {
+    "slug": "famille-violences",
+    "checkedOn": "",
+    "data": {
+      "title": "Famille et violences",
+      "hint": "Coups, viol, enfant, disparu",
+      "illustration": "family",
+      "tint": "red"
+    }
+  },
+  {
+    "slug": "maison-terrain",
+    "checkedOn": "",
+    "data": {
+      "title": "Maison et terrain",
+      "hint": "Loyer, caution, parcelle",
+      "illustration": "home",
+      "tint": "yellow"
+    }
+  },
+  {
+    "slug": "travail",
+    "checkedOn": "",
+    "data": {
+      "title": "Travail",
+      "hint": "Salaire, renvoi, grossesse",
+      "illustration": "work",
+      "tint": "green"
+    }
+  },
+  {
+    "slug": "argent-arnaques",
+    "checkedOn": "",
+    "data": {
+      "title": "Argent et arnaques",
+      "hint": "Mobile Money, chantage, achat",
+      "illustration": "scam",
+      "tint": "violet"
+    }
+  },
+  {
+    "slug": "accident-sante",
+    "checkedOn": "",
+    "data": {
+      "title": "Accident et santé",
+      "hint": "Les premiers gestes",
+      "illustration": "health",
+      "tint": "green"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "mtn",
+    "checkedOn": "",
+    "data": {
+      "label": "MTN"
+    }
+  },
+  {
+    "slug": "moov",
+    "checkedOn": "",
+    "data": {
+      "label": "Moov"
+    }
+  },
+  {
+    "slug": "celtiis",
+    "checkedOn": "",
+    "data": {
+      "label": "Celtiis"
+    }
+  }
+]

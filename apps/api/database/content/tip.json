@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "dix-chiffres",
+    "checkedOn": "",
+    "data": {
+      "category": "phone",
+      "title": "Un ancien numéro à 8 chiffres",
+      "text": "Ajoute 01 devant. Depuis le 30 novembre 2024, tous les numéros du Bénin ont 10 chiffres.",
+      "to": "",
+      "linkText": ""
+    }
+  },
+  {
+    "slug": "argent-erreur",
+    "checkedOn": "",
+    "data": {
+      "category": "phone",
+      "title": "« Je t'ai envoyé de l'argent par erreur »",
+      "text": "Regarde ton solde toi-même avant de rendre quoi que ce soit. Un SMS ne prouve rien : il peut être faux.",
+      "to": "/citoyen/argent-arnaques/arnaque-mobile-money",
+      "linkText": "On m'a arnaqué, que faire ?"
+    }
+  },
+  {
+    "slug": "telephone-vole",
+    "checkedOn": "",
+    "data": {
+      "category": "phone",
+      "title": "On a volé mon téléphone",
+      "text": "Appelle ton réseau avec un autre téléphone. Demande de bloquer ta carte SIM et ton compte d'argent.",
+      "to": "",
+      "linkText": ""
+    }
+  },
+  {
+    "slug": "coupure",
+    "checkedOn": "",
+    "data": {
+      "category": "home",
+      "title": "Le courant est coupé",
+      "text": "Débranche les appareils. Quand le courant revient d'un coup, il peut les abîmer.",
+      "to": "",
+      "linkText": ""
+    }
+  },
+  {
+    "slug": "fil",
+    "checkedOn": "",
+    "data": {
+      "category": "home",
+      "title": "Un fil électrique est par terre",
+      "text": "Ne le touche pas et éloigne tout le monde. Appelle les pompiers.",
+      "to": "/urgences",
+      "linkText": "Voir les numéros d'urgence"
+    }
+  },
+  {
+    "slug": "gaz",
+    "checkedOn": "",
+    "data": {
+      "category": "home",
+      "title": "Ça sent le gaz",
+      "text": "Ouvre portes et fenêtres. N'allume rien, ni feu ni lumière. Sors, puis appelle les pompiers.",
+      "to": "/urgences",
+      "linkText": "Voir les numéros d'urgence"
+    }
+  },
+  {
+    "slug": "medicaments",
+    "checkedOn": "",
+    "data": {
+      "category": "health",
+      "title": "Où acheter mes médicaments",
+      "text": "En pharmacie, jamais dans la rue : un faux médicament peut tuer.",
+      "to": "/pharmacies",
+      "linkText": "Trouver une pharmacie"
+    }
+  },
+  {
+    "slug": "eau",
+    "checkedOn": "",
+    "data": {
+      "category": "health",
+      "title": "Je ne suis pas sûr de l'eau",
+      "text": "Fais-la bouillir à gros bouillons, laisse-la refroidir, et garde-la dans un récipient propre et fermé.",
+      "to": "",
+      "linkText": ""
+    }
+  },
+  {
+    "slug": "inondation",
+    "checkedOn": "",
+    "data": {
+      "category": "outside",
+      "title": "La route est inondée",
+      "text": "Ne traverse pas, ni à pied ni à moto. On ne voit pas les trous, et l'eau emporte vite.",
+      "to": "",
+      "linkText": ""
+    }
+  },
+  {
+    "slug": "orage",
+    "checkedOn": "",
+    "data": {
+      "category": "outside",
+      "title": "L'orage arrive",
+      "text": "Mets-toi dans une maison ou une voiture. Ne reste pas sous un arbre.",
+      "to": "",
+      "linkText": ""
+    }
+  }
+]
